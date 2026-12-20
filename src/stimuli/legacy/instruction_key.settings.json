@@ -1,0 +1,16 @@
+{
+  "provenance": {
+    "copiedFrom": "legacy_python/activities/cheonggi_baekgi/config.py",
+    "provisional": true,
+    "note": "Values copied from the legacy app (most are marked [가정] there). PROVISIONAL: passed into the activity as a settings object, never hard-coded in logic. The COR / LAT time criteria are NOT here: they are in src/config/instructionKeyJudgement.json (null = not set)."
+  },
+  "itiMs": 1000,
+  "minResponseS": 5,
+  "endIdleMs": 500,
+  "maxResponseS": 8,
+  "enterToFinish": true,
+  "chatterMs": 30,
+  "practiceDsls": ["F1,J2", "~F1,J2"],
+  "practiceFeedback": false,
+  "balance": { "negPositionMaxDiff": 1, "balanceMaxDiff": 2, "assemblyMaxAttempts": 3000 }
+}

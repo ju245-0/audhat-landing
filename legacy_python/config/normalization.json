@@ -1,0 +1,20 @@
+{
+  "_comment": "v2 정규화 설정. 단위가 다른 지표(%, ms, 횟수)를 요소 점수로 합치기 전에 활동 안에서 0~100으로 바꾼다. 방향은 config/activity_indicators.json의 direction(higher_better, lower_better)을 따라 '높을수록 좋게' 맞춘다. direction이 neutral인 지표는 요소 점수에 넣지 않는다(원자료로만 보인다). 요소 점수 = 정규화한 값의 가중 평균(가중치는 config/construct_weights.json). 값은 [TBD] 임시 기본값이다.",
+  "version": 1,
+  "by_unit": {
+    "percent": {"method": "linear", "min": 0, "max": 100},
+    "ms": {"method": "linear", "min": 0, "max": 2000},
+    "count": {"method": "linear", "min": 0, "max": 10},
+    "ratio": {"method": "linear", "min": 0, "max": 1}
+  },
+  "by_indicator": {
+    "rt_mean": {"method": "linear", "min": 150, "max": 1500},
+    "rt_median": {"method": "linear", "min": 150, "max": 1500},
+    "rt_sd": {"method": "linear", "min": 0, "max": 600},
+    "rt_hit_median": {"method": "linear", "min": 150, "max": 1500},
+    "rt_late_median": {"method": "linear", "min": 150, "max": 1500},
+    "switch_cost_rt_ms": {"method": "linear", "min": 0, "max": 600}
+  },
+  "by_activity_indicator": {},
+  "_by_activity_indicator_note": "'<활동 id>/<지표 id>': {...} 형태로 활동별 덮어쓰기. 없으면 by_indicator, by_unit 순서로 찾는다."
+}

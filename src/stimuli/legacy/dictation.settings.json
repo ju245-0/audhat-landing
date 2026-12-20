@@ -1,0 +1,11 @@
+{
+  "_comment": "Step 7. Timing of 받아 말하기 copied from legacy_python/activities/dictation/pipeline.py (cue tone 600 Hz / 120 ms, 0.5 s gap, sentence, signal tone 1000 Hz / 300 ms). The answer window ends with Enter or the screen button (legacy: Enter; safety 60 s -> here maxListenS from src/config/inputMethod.json). betweenTrialsMs and afterSignalMs are ASSUMPTIONS. There is NO practice (the legacy activity had none).",
+  "cueHz": 600,
+  "cueMs": 120,
+  "cueGapMs": 500,
+  "signalHz": 1000,
+  "signalMs": 300,
+  "afterSignalMs": 100,
+  "betweenTrialsMs": 1000,
+  "settingsSource": "legacy_python/activities/dictation/pipeline.py"
+}

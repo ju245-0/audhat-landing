@@ -1,0 +1,13 @@
+{
+  "_comment": "Skeleton for the instruction-key judgment. The user fills in the numbers later. null = NOT SET (code must treat it as 'not set', never as 0).",
+  "cor": {
+    "windowStartMs": null,
+    "windowEndMs": null,
+    "comment": "Time window (from the end of the instruction audio) in which all required presses must happen for the instruction to count as correct (COR). Not decided."
+  },
+  "lat": {
+    "windowStartMs": null,
+    "windowEndMs": null,
+    "comment": "Time window in which a late-but-right response is tagged LAT. Not decided."
+  }
+}

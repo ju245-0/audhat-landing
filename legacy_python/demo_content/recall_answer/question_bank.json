@@ -1,0 +1,379 @@
+{
+  "stories": [
+    {
+      "story_id": "DEMO_S01",
+      "text": "하린은 일요일 오후에 도서관에 갔다. 도서관에서 초록색 표지의 동화책을 두 권 빌렸다. 돌아오는 길에 빵집에 들러 식빵을 하나 샀다. 집에 온 하린은 책을 침대 옆에 두었다.",
+      "info_units": [
+        "하린",
+        "일요일",
+        "오후",
+        "도서관",
+        "초록색",
+        "표지",
+        "동화책",
+        {
+          "forms": [
+            "두권",
+            "2권",
+            "두",
+            "2"
+          ]
+        },
+        "빵집",
+        "식빵",
+        {
+          "forms": [
+            "하나",
+            "1개",
+            "한",
+            "1"
+          ]
+        },
+        "침대"
+      ],
+      "audio_id": null,
+      "duration_ms": null,
+      "word_count": 26,
+      "sentence_count": 4,
+      "difficulty_metadata": {}
+    },
+    {
+      "story_id": "DEMO_S02",
+      "text": "준호는 금요일 저녁에 친구와 공원에서 만났다. 준호와 도윤은 빨간색 연을 함께 날렸다. 바람이 세게 불어서 연이 나무에 걸렸다. 준호는 긴 막대기로 연을 겨우 꺼냈다.",
+      "info_units": [
+        "준호",
+        "금요일",
+        "저녁",
+        "친구",
+        "공원",
+        "도윤",
+        "빨간색",
+        "연",
+        "바람",
+        "나무",
+        {
+          "forms": [
+            "막대기",
+            "긴막대기",
+            "막대",
+            "긴막대"
+          ]
+        }
+      ],
+      "audio_id": null,
+      "duration_ms": null,
+      "word_count": 24,
+      "sentence_count": 4,
+      "difficulty_metadata": {}
+    },
+    {
+      "story_id": "DEMO_S03",
+      "text": "수아는 화요일 아침에 엄마와 꽃집에 갔다. 꽃집에서 노란색 장미를 다섯 송이 샀다. 수아는 꽃을 하얀 꽃병에 꽂았다. 그 꽃병은 거실 창가에 놓여 있다.",
+      "info_units": [
+        "수아",
+        "화요일",
+        "아침",
+        "엄마",
+        "꽃집",
+        "노란색",
+        "장미",
+        {
+          "forms": [
+            "다섯송이",
+            "5송이",
+            "다섯",
+            "5"
+          ]
+        },
+        "하얀",
+        "꽃병",
+        "거실",
+        "창가"
+      ],
+      "audio_id": null,
+      "duration_ms": null,
+      "word_count": 23,
+      "sentence_count": 4,
+      "difficulty_metadata": {}
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "DEMO_S01Q1",
+      "story_id": "DEMO_S01",
+      "order_in_block": 1,
+      "question_type": "basic",
+      "answer_category": "object",
+      "question_text": "하린이 빵집에서 산 것은 무엇인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "식빵",
+          "accepted": [
+            "식빵"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "식당",
+        "식초"
+      ]
+    },
+    {
+      "question_id": "DEMO_S01Q2",
+      "story_id": "DEMO_S01",
+      "order_in_block": 2,
+      "question_type": "attribute",
+      "answer_category": "attribute",
+      "question_text": "하린이 빌린 동화책의 표지는 무슨 색인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "초록색",
+          "accepted": [
+            "초록색",
+            "초록",
+            "녹색"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "연두색",
+        "파란색"
+      ]
+    },
+    {
+      "question_id": "DEMO_S01Q3",
+      "story_id": "DEMO_S01",
+      "order_in_block": 3,
+      "question_type": "attribute",
+      "answer_category": "number",
+      "question_text": "하린은 동화책을 몇 권 빌렸나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "두 권",
+          "accepted": [
+            "두 권",
+            "두권",
+            "2권",
+            "두",
+            "2"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": []
+    },
+    {
+      "question_id": "DEMO_S01Q4",
+      "story_id": "DEMO_S01",
+      "order_in_block": 4,
+      "question_type": "basic",
+      "answer_category": "time",
+      "question_text": "하린이 도서관에 간 날은 무슨 요일인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "일요일",
+          "accepted": [
+            "일요일"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "월요일"
+      ]
+    },
+    {
+      "question_id": "DEMO_S02Q1",
+      "story_id": "DEMO_S02",
+      "order_in_block": 1,
+      "question_type": "basic",
+      "answer_category": "object",
+      "question_text": "준호가 공원에서 친구와 함께 날린 것은 무엇인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "연",
+          "accepted": [
+            "연"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "엽",
+        "면"
+      ]
+    },
+    {
+      "question_id": "DEMO_S02Q2",
+      "story_id": "DEMO_S02",
+      "order_in_block": 2,
+      "question_type": "attribute",
+      "answer_category": "attribute",
+      "question_text": "연은 무슨 색인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "빨간색",
+          "accepted": [
+            "빨간색",
+            "빨강",
+            "빨강색",
+            "빨간"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "분홍색"
+      ]
+    },
+    {
+      "question_id": "DEMO_S02Q3",
+      "story_id": "DEMO_S02",
+      "order_in_block": 3,
+      "question_type": "basic",
+      "answer_category": "person",
+      "question_text": "준호의 친구 이름은 무엇인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "도윤",
+          "accepted": [
+            "도윤",
+            "도윤이"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "도운",
+        "동윤"
+      ]
+    },
+    {
+      "question_id": "DEMO_S02Q4",
+      "story_id": "DEMO_S02",
+      "order_in_block": 4,
+      "question_type": "basic",
+      "answer_category": "object",
+      "question_text": "준호는 무엇으로 연을 꺼냈나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "막대기",
+          "accepted": [
+            "막대기",
+            "긴 막대기",
+            "막대",
+            "긴 막대"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "지팡이"
+      ]
+    },
+    {
+      "question_id": "DEMO_S03Q1",
+      "story_id": "DEMO_S03",
+      "order_in_block": 1,
+      "question_type": "basic",
+      "answer_category": "object",
+      "question_text": "수아가 꽃집에서 산 꽃은 무엇인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "장미",
+          "accepted": [
+            "장미",
+            "장미꽃"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "장비",
+        "잔디"
+      ]
+    },
+    {
+      "question_id": "DEMO_S03Q2",
+      "story_id": "DEMO_S03",
+      "order_in_block": 2,
+      "question_type": "attribute",
+      "answer_category": "attribute",
+      "question_text": "수아가 산 장미는 무슨 색인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "노란색",
+          "accepted": [
+            "노란색",
+            "노랑",
+            "노랑색",
+            "노란"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "누런색"
+      ]
+    },
+    {
+      "question_id": "DEMO_S03Q3",
+      "story_id": "DEMO_S03",
+      "order_in_block": 3,
+      "question_type": "attribute",
+      "answer_category": "number",
+      "question_text": "수아는 장미를 몇 송이 샀나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "다섯 송이",
+          "accepted": [
+            "다섯 송이",
+            "다섯송이",
+            "5송이",
+            "다섯",
+            "5"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": []
+    },
+    {
+      "question_id": "DEMO_S03Q4",
+      "story_id": "DEMO_S03",
+      "order_in_block": 4,
+      "question_type": "basic",
+      "answer_category": "place",
+      "question_text": "꽃병은 어디에 놓여 있나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "창가",
+          "accepted": [
+            "창가",
+            "거실 창가",
+            "거실"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [
+        "창고",
+        "장가"
+      ]
+    }
+  ]
+}

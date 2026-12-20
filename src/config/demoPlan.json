@@ -1,0 +1,99 @@
+{
+  "_comment": "DEMO ONLY (docs/demo_spec.md section 3). 7-day beginner plan, used only by the demo build (VITE_AUDHAT_DEMO). Slots: A = listening_in_noise, B = instruction_key, C = song_word OR voice_reaction (undecided, [TBD]: see slotC), D = shape_direction_switch, E = cheongbaek_flags. Day 1 and day 7: all five, 20 min total (4 min each). Days 2-6: three activities, 15 min total (5 min each). No weight or connection number.",
+  "slotC": "song_word",
+  "slots": { "A": "listening_in_noise", "B": "instruction_key", "D": "shape_direction_switch", "E": "cheongbaek_flags" },
+  "days": [
+    { "day": 1, "slots": ["A", "B", "C", "D", "E"], "totalMinutes": 20 },
+    { "day": 2, "slots": ["A", "D", "C"], "totalMinutes": 15 },
+    { "day": 3, "slots": ["E", "B", "D"], "totalMinutes": 15 },
+    { "day": 4, "slots": ["B", "A", "E"], "totalMinutes": 15 },
+    { "day": 5, "slots": ["C", "D", "B"], "totalMinutes": 15 },
+    { "day": 6, "slots": ["E", "C", "A"], "totalMinutes": 15 },
+    { "day": 7, "slots": ["A", "B", "C", "D", "E"], "totalMinutes": 20 }
+  ],
+  "activityBlocks": {
+    "_comment": "DEMO ONLY. Blocks per activity: days 1 and 7 use \"short\", days 2-6 use \"long\". items = what one block holds. No block-time fitting: these counts are played as given (minutes per bundle: docs/demo_spec.md).",
+    "instruction_key": {"short": 3, "long": 4, "items": "6 DSLs"},
+    "shape_direction_switch": {"short": 3, "long": 4, "items": "10 items"},
+    "cheongbaek_flags": {"short": 3, "long": 4, "items": "8 items"},
+    "listening_in_noise": {"short": 3, "long": 4, "perBlock": 1, "items": "1 story + 2 questions (Q1 has_change always, fixed order)"},
+    "recall_answer": {"short": 3, "long": 4, "perBlock": 1, "items": "1 story + 2 questions"},
+    "voice_reaction": {"short": 2, "long": 3, "perBlock": 2, "items": "2 scripts"},
+    "dictation": {"short": 2, "long": 3, "perBlock": 4, "items": "4 sentences"}
+  },
+  "songBundles": {
+    "_comment": "DEMO ONLY. song_word (slot ㄷ) on days 1, 2, 5, 6, 7: the same 3 songs in the same order every time, 2 blocks (block 1 = apple_like; block 2 = blue_whale, duck_family). Blocks may differ in size. Songs may repeat across bundles (exempt from the distinct rule). Not dev_rabbit_play. No shuffle, no time fitting.",
+    "bundles": {
+      "day1_ㄷ": [["apple_like"], ["blue_whale", "duck_family"]],
+      "day2_ㄷ": [["apple_like"], ["blue_whale", "duck_family"]],
+      "day5_ㄷ": [["apple_like"], ["blue_whale", "duck_family"]],
+      "day6_ㄷ": [["apple_like"], ["blue_whale", "duck_family"]],
+      "day7_ㄷ": [["apple_like"], ["blue_whale", "duck_family"]]
+    }
+  },
+  "storyBundles": {
+    "_comment": "DEMO ONLY. Ids in file order, played as given. listening_in_noise (slot ㄱ) is in the 7-day plan: days 1,2,4,6,7. recall_answer, voice_reaction and dictation are NOT in the plan: the extra_* bundles (1st and 5th use the short block count) make them playable in test/demo mode.",
+    "listening_in_noise": {
+      "day1_ㄱ": ["LIN_D01", "LIN_D02", "LIN_D03"],
+      "day2_ㄱ": ["LIN_D04", "LIN_D05", "LIN_D06", "LIN_D07"],
+      "day4_ㄱ": ["LIN_D08", "LIN_D09", "LIN_D10", "LIN_D11"],
+      "day6_ㄱ": ["LIN_D12", "LIN_D13", "LIN_D14", "LIN_D15"],
+      "day7_ㄱ": ["LIN_D16", "LIN_D17", "LIN_D18"]
+    },
+    "recall_answer": {
+      "extra_recall_1": ["DEMO_R01", "DEMO_R02", "DEMO_R03"],
+      "extra_recall_2": ["DEMO_R04", "DEMO_R05", "DEMO_R06", "DEMO_R07"],
+      "extra_recall_3": ["DEMO_R08", "DEMO_R09", "DEMO_R10", "DEMO_R11"],
+      "extra_recall_4": ["DEMO_R12", "DEMO_R13", "DEMO_R14", "DEMO_R15"],
+      "extra_recall_5": ["DEMO_R16", "DEMO_R17", "DEMO_R18"]
+    },
+    "voice_reaction": {
+      "extra_voice_1": ["demo_v01", "demo_v02", "demo_v03", "demo_v04"],
+      "extra_voice_2": ["demo_v05", "demo_v06", "demo_v07", "demo_v08", "demo_v09", "demo_v10"],
+      "extra_voice_3": ["demo_v11", "demo_v12", "demo_v13", "demo_v14", "demo_v15", "demo_v16"],
+      "extra_voice_4": ["demo_v17", "demo_v18", "demo_v19", "demo_v20", "demo_v21", "demo_v22"],
+      "extra_voice_5": ["demo_v23", "demo_v24", "demo_v25", "demo_v26"]
+    },
+    "dictation": {
+      "extra_dict_1": ["DEMO_D01", "DEMO_D02", "DEMO_D03", "DEMO_D04", "DEMO_D05", "DEMO_D06", "DEMO_D07", "DEMO_D08"],
+      "extra_dict_2": ["DEMO_D09", "DEMO_D10", "DEMO_D11", "DEMO_D12", "DEMO_D13", "DEMO_D14", "DEMO_D15", "DEMO_D16", "DEMO_D17", "DEMO_D18", "DEMO_D19", "DEMO_D20"],
+      "extra_dict_3": ["DEMO_D21", "DEMO_D22", "DEMO_D23", "DEMO_D24", "DEMO_D25", "DEMO_D26", "DEMO_D27", "DEMO_D28", "DEMO_D29", "DEMO_D30", "DEMO_D31", "DEMO_D32"],
+      "extra_dict_4": ["DEMO_D33", "DEMO_D34", "DEMO_D35", "DEMO_D36", "DEMO_D37", "DEMO_D38", "DEMO_D39", "DEMO_D40", "DEMO_D41", "DEMO_D42", "DEMO_D43", "DEMO_D44"],
+      "extra_dict_5": ["DEMO_D45", "DEMO_D46", "DEMO_D47", "DEMO_D48", "DEMO_D49", "DEMO_D50", "DEMO_D51", "DEMO_D52"]
+    }
+  },
+  "instructionKeyBundles": {
+    "_comment": "DEMO ONLY. Instruction-key (지시키 누르기) problem sets of the slot-B days: 108 distinct DSLs of the regular cheonggi_baekgi manifest (practice DSLs F1,J2 and ~F1,J2 excluded), 6 per block, none used twice. Per block: 2-3 two-clause + 3-4 three-clause DSLs, negated and positive CLAUSES about half each, F/J clauses balanced, no two neighbors with the same structure. Made once by a seeded script; no new audio.",
+    "blocksPerBundle": {"day1_ㄴ": 3, "day7_ㄴ": 3, "day3_ㄴ": 4, "day4_ㄴ": 4, "day5_ㄴ": 4},
+    "bundles": {
+      "day1_ㄴ": [
+        ["~J2,J3", "~F1,~J1,J2", "F3,~J3", "~F2,F1,F3", "J2,~F2,J2", "~F1,~F2,J3"],
+        ["~J1,F1,~F1", "F3,~J1,~J1", "J2,~J2", "J3,F1", "F2,~F1", "F1,~F3,~J2"],
+        ["J1,~F1", "~J3,F2", "F2,F2,~F3", "J1,~J2,~J2", "~F1,F3", "J3,~J3,~F1"]
+      ],
+      "day7_ㄴ": [
+        ["J3,~F1", "F1,J3,~J1", "F2,~J2,F2", "F2,~F2,~F1", "~J2,J2", "J3,~J1,~F1"],
+        ["~F1,J1", "F1,~F2,~J2", "~J1,F1,J1", "~F2,F3,~J3", "~J1,J1,J2", "F3,~F3"],
+        ["F2,J1", "~J2,F2,F1", "J2,~F2", "~J3,~J1,F3", "F3,~F2,~J2", "F3,~J2"]
+      ],
+      "day3_ㄴ": [
+        ["F1,~F3", "~F3,F3", "J3,~J1,~J2", "F2,J3,~F1", "F2,J2", "F2,~J3,~J3"],
+        ["~F3,~J3,F3", "J1,~J3,~F1", "~J1,~F1,J2", "J1,~F2", "F3,J3", "F1,~F3,J1"],
+        ["J3,~J1", "F3,~J2,F2", "~F3,F1", "~F1,J3,~F2", "J1,J3,~J2", "F2,~F3"],
+        ["~J2,F3,~F3", "J2,J1", "~F3,F2,~J2", "F2,~J2,F3", "~J3,J1", "F2,~F1,~J2"]
+      ],
+      "day4_ㄴ": [
+        ["~F2,F2", "~J3,J2,~J1", "~J2,J1,F2", "~F2,J1", "~F1,J3,J1", "~F1,F1"],
+        ["~F3,J2,~J2", "J1,F2", "J3,~F2,F1", "~J1,F2", "~J1,F1,~J1", "~F2,~F1,J1"],
+        ["F3,J2,~F2", "~J3,J3,~F3", "~J3,J2", "F2,J3", "F1,~F2", "~J2,~F1,F2"],
+        ["J2,~J3,~F1", "~J1,F1", "~J3,~F1,J1", "~F2,F3,J2", "F1,J1", "~J3,~F1,F2"]
+      ],
+      "day5_ㄴ": [
+        ["J3,J2,~F2", "F1,F2", "~F1,F2,~J3", "~F2,~J2,F2", "~F2,J3,~J1", "J2,~J1"],
+        ["~F3,~F2,F2", "J1,J1", "F1,~J1", "~J1,J1,~J3", "F3,F2", "~F1,~J3,F2"],
+        ["J2,F1", "~J2,F3", "~F1,F1,~J1", "J3,F3", "~J2,J1,~F2", "~J1,~F2,J3"],
+        ["J2,~F1,~J2", "J2,J3", "J1,~F1,~F1", "~J2,~J2,J2", "F1,F1", "~F3,F2,~F3"]
+      ]
+    }
+  }
+}

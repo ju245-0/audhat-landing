@@ -1,0 +1,14 @@
+{
+  "pack_id": "dev_placeholder",
+  "version": "dev-0.1",
+  "title": "임시 값, 점수 의미 없음",
+  "audio_file": null,
+  "duration_ms": 24000,
+  "target_word": "단어",
+  "target_onsets_ms": [3000, 7000, 11000, 15000, 19000],
+  "nontarget_opportunities_ms": [5000, 9000, 13000, 17000, 21000],
+  "actual_count": 5,
+  "verified": false,
+  "placeholder": true,
+  "note": "음원 없이 시간만 흐르는 임시 팩. 점수 의미 없음."
+}

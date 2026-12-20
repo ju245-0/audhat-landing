@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 7: activities ADDED to the stub list (todaysActivities.json and todaysActivitiesExtra.json are left as they were): 받아 말하기, 기억하고 답변하기, 소음 속 듣기. NOTE: the stub returns only the FIRST dailyActivityCount (3, src/config/dailyActivities.json) of the list, so in regular mode these three appear only when that count is raised or the real personalization chooses them; test, demo and check mode offer every ready activity.",
+  "add": ["dictation", "recall_answer", "listening_in_noise"]
+}

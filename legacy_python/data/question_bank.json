@@ -1,0 +1,960 @@
+[
+  {
+    "sentence_id": "S001",
+    "text": "노란 나비가 날아간다.",
+    "word_count": 3,
+    "difficulty_level": 1,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "노란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "나비가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "날아간다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S002",
+    "text": "작은 강아지가 크게 짖는다.",
+    "word_count": 4,
+    "difficulty_level": 1,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "작은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "강아지가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "크게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "짖는다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S003",
+    "text": "빨간 사과를 맛있게 먹었다.",
+    "word_count": 4,
+    "difficulty_level": 1,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "빨간",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "사과를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "맛있게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "먹었다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S004",
+    "text": "하얀 눈이 조용히 내린다.",
+    "word_count": 4,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "하얀",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "눈이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "조용히",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "내린다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S005",
+    "text": "아이가 크게 웃었다.",
+    "word_count": 3,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "아이가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "크게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "웃었다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S006",
+    "text": "예쁜 꽃이 활짝 피었다.",
+    "word_count": 4,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "예쁜",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "꽃이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "활짝",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "피었다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S007",
+    "text": "동생이 우유를 마셨다.",
+    "word_count": 3,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "동생이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "우유를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "마셨다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S008",
+    "text": "노란 모자를 쓴 아이가 뛰어간다.",
+    "word_count": 5,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "노란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "모자를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "쓴",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "아이가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "뛰어간다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S009",
+    "text": "커다란 강아지가 공원에서 신나게 뛰었다.",
+    "word_count": 5,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "커다란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "강아지가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "공원에서",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "신나게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "뛰었다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S010",
+    "text": "작은 새 한 마리가 나뭇가지에 앉았다.",
+    "word_count": 6,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "작은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "새",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "마리가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "나뭇가지에",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "앉았다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S011",
+    "text": "엄마가 따뜻한 수프를 맛있게 끓였다.",
+    "word_count": 5,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "엄마가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "따뜻한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "수프를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "맛있게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "끓였다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S012",
+    "text": "파란 하늘 위로 하얀 구름이 흘러간다.",
+    "word_count": 6,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "파란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "하늘",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "위로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "하얀",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "구름이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "흘러간다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S013",
+    "text": "아이들이 운동장에서 즐겁게 축구를 했다.",
+    "word_count": 5,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "아이들이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "운동장에서",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "즐겁게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "축구를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "했다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S014",
+    "text": "할머니가 오래된 사진첩을 천천히 넘겼다.",
+    "word_count": 5,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "할머니가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "오래된",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "사진첩을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "천천히",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "넘겼다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S015",
+    "text": "노란 우산을 든 소녀가 비 오는 거리를 천천히 걸어갔다.",
+    "word_count": 9,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "노란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "우산을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "든",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "소녀가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "비",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "오는",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "거리를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w8",
+        "surface_form": "천천히",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w9",
+        "surface_form": "걸어갔다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S016",
+    "text": "커다란 배낭을 멘 등산객이 가파른 산길을 조심스럽게 올라갔다.",
+    "word_count": 8,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "커다란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "배낭을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "멘",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "등산객이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "가파른",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "산길을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "조심스럽게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w8",
+        "surface_form": "올라갔다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S017",
+    "text": "작은 마을에 살던 소년이 처음으로 기차를 타고 도시로 떠났다.",
+    "word_count": 9,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "작은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "마을에",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "살던",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "소년이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "처음으로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "기차를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "타고",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w8",
+        "surface_form": "도시로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w9",
+        "surface_form": "떠났다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S018",
+    "text": "따뜻한 봄바람이 불자 아이들이 공원으로 나와 신나게 뛰어놀았다.",
+    "word_count": 8,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "따뜻한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "봄바람이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "불자",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "아이들이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "공원으로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "나와",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "신나게",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w8",
+        "surface_form": "뛰어놀았다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S019",
+    "text": "늙은 어부가 낡은 배를 타고 이른 아침 바다로 나갔다.",
+    "word_count": 9,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "늙은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "어부가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "낡은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "배를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "타고",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "이른",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "아침",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w8",
+        "surface_form": "바다로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w9",
+        "surface_form": "나갔다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "S020",
+    "text": "빨간 지붕 아래 살던 가족이 새로운 집으로 이사를 갔다.",
+    "word_count": 9,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "빨간",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "지붕",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "아래",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "살던",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "가족이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "새로운",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "집으로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w8",
+        "surface_form": "이사를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w9",
+        "surface_form": "갔다",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+// Everything that is still UNDECIDED, in one list. The code does not decide these: each one is a typed stub or a setting.
+export const UNDECIDED_ITEMS = Object.freeze([
+  { id: 'dprime', where: "value kind 'stub' (stub: 'dprime')", note: "d' definition; result status is always 'undecided'" },
+  { id: 'beta', where: "value kind 'stub' (stub: 'beta')", note: 'beta definition; result status is always undecided' },
+  { id: 'pcot', where: "value kind 'stub' (stub: 'pcot')", note: 'PCoT definition; result status is always undecided' },
+  { id: 'switch_cost_accuracy', where: "value kind 'stub' (stub: 'switch_cost_accuracy')", note: 'switch cost (accuracy) definition; result status is always undecided' },
+  { id: 'activity_element_connections', where: 'defaults.js: activities[*].elements', note: 'which values feed which element; empty by default, so every element is "unset"' },
+  { id: 'rt_element', where: 'settings.rtElementId', note: 'which element receives RT-type (time_ms) values (정보처리속도 or not); null = undecided, validation only warns' },
+  { id: 'time_weights', where: 'aggregateOverTime options.weightFn', note: 'activity / session weights; equal weights (1) by default' },
+  { id: 'missing_days', where: 'aggregateOverTime', note: 'values that are not "ok" are left out and the rest renormalized' },
+  { id: 'count_aggregation', where: 'aggregateOverTime', note: 'count values are averaged over time like every other value' },
+  { id: 'missing_value_policy', where: 'settings.missingValue', note: "an item with weight > 0 but no value: 'insufficient' (default) or 'skip'" },
+  { id: 'overlap_rule', where: 'settings.overlapRule', note: "[PROVISIONAL] several error tags on one unit (activity score): deductions are added ('sum', default); 'min' / 'max' / 'mean' are optional, off by default" },
+  { id: 'activity_score_unit_floor', where: 'settings.activityScoreUnitFloor', note: '[PROVISIONAL] optional per-unit floor (one unit can lose at most the correct-tag weight); default OFF' },
+  { id: 'correct_tag_weights', where: 'activityScore.tagWeights', note: '[ASSUMPTION] the correct tags (HIT, COR, CRJ) share one weight; non-zero entries must agree' },
+  { id: 'element_names', where: 'constants.js ELEMENTS vs src/config/constructs.json and CLAUDE.md', note: 'NAMING MISMATCH (step 8 audit): scoring_v3 ELEMENTS uses the short names (청각적 선택적 주의, …, 청각 기반 억제, 청각적 작업기억; auxiliary = 정보처리속도, tier "auxiliary"); constructs.json and CLAUDE.md use the longer names (…주의력, …억제력, …작업기억력; tier "supporting", 보조 요소). The element ids are identical in both. src/config/elementNames.json maps one to the other; nothing reads it yet. Which spelling the screens should show is for the user to decide; no value was changed' },
+  { id: 'activity_score_form', where: 'activityScore.js', note: '[CONFIRMED 2026-11-18] the activity score comes from the judgment-unit TAGS (stage 1, raw data) in the deduction form: 100 x (max - total deduction) / max. The real tag weights are all 0, so the real result is "가중치 미설정"; PROVISIONAL demo weights only through src/config/activityScoreFlags.json' },
+  { id: 'time_aggregation_stage', where: 'timeAggregation.js', note: 'stage 5: values / indicators / elements / activity scores are aggregated over a period chosen afterwards (1 day, 2 days, 1 week, custom; day boundary Korea time). Nothing is aggregated or stored at record time' },
+  { id: 'rescoring_principle', where: 'src/activities/*/activity.js rescoreUnits', note: 'only raw data is the source of truth (raw events, presented sounds, settings, transcripts). Units are derived from it and every activity can re-make them from a saved record; derived scores are never stored (the storage contract rejects them)' },
+  { id: 'tag_mappings', where: 'src/activities/*/tagging.js', note: '[PROVISIONAL] every activity maps its raw events to the tags of constants.js in ONE small tagging module (rulebook ch.12.3 is the reference: not available in this repository, so the mappings follow the legacy Python rules). No tag was added; details such as error types are unit attrs' },
+  { id: 'code_definitions', where: 'constants.js CORRECT_TAGS / AUXILIARY_TAGS', note: 'CRJ, CRY, MUL, ADI: only the code names exist; the designer will supply their definitions later' },
+]);

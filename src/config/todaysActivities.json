@@ -1,0 +1,4 @@
+{
+  "_comment": "What the STUB personalization returns for 'today's activities' (the real personalization system comes later). Used by the regular-mode 오늘의 활동 screen. ASSUMPTION: the four finished activities; song_word waits for songs and is left out.",
+  "stubActivities": ["voice_reaction", "instruction_key", "cheongbaek_flags", "shape_direction_switch"]
+}

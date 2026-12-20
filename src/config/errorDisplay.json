@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 5 part 6. Modes whose activity-failure screen also shows the error STACK TRACE (small, collapsible) and logs it with console.error. Regular mode keeps the short message only. The stack is saved in data.error of the partial record in every mode.",
+  "showStack": { "regular": false, "test": true, "demo": true, "check": true }
+}

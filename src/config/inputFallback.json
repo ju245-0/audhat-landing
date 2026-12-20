@@ -1,0 +1,11 @@
+{
+  "_comment": "Speech -> keyboard fallback during a session. consecutiveErrorLimit: after this many recognition errors in a row (no words heard in between) the rest of the session uses the keyboard. notices: what the participant reads once when the keyboard takes over (plain words, no technical terms).",
+  "consecutiveErrorLimit": 2,
+  "notices": {
+    "permission_denied": "마이크를 사용할 수 없어 키보드로 입력합니다.",
+    "unsupported": "이 기기에서는 음성으로 답할 수 없어 키보드로 입력합니다.",
+    "on_device_unavailable": "이 기기에서는 음성으로 답할 수 없어 키보드로 입력합니다.",
+    "repeated_errors": "목소리가 잘 들리지 않아 키보드로 입력합니다."
+  },
+  "listening": "목소리가 잘 들리지 않았어요. 다시 말씀해 주세요."
+}

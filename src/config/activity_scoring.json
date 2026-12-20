@@ -1,0 +1,93 @@
+{
+ "_comment": "활동별 채점 상수. tools/py/export_config.py가 파이썬 config에서 옮긴 값이다(직접 고치지 않는다). 값의 원래 위치는 각 키의 source.",
+ "cheongbaek_flags": {
+  "source": "activities/cheongbaek_flags/config.py, items.py",
+  "scoring_version": "cbf-0.1",
+  "kinds": [
+   "single",
+   "compound",
+   "neg_action",
+   "pure_neg"
+  ],
+  "chatter_ms": 30,
+  "action_parts": {
+   "bu": [
+    "blue",
+    "up"
+   ],
+   "bd": [
+    "blue",
+    "down"
+   ],
+   "wu": [
+    "white",
+    "up"
+   ],
+   "wd": [
+    "white",
+    "down"
+   ]
+  }
+ },
+ "shape_direction_switch": {
+  "source": "activities/shape_direction_switch/config.py",
+  "scoring_version": "sds-0.1",
+  "rules": [
+   "shape",
+   "direction"
+  ],
+  "response_window_ms": [
+   150,
+   2000
+  ],
+  "rule_of_key": {
+   "t": "shape",
+   "s": "shape",
+   "wu": "direction",
+   "wd": "direction"
+  },
+  "key_of_shape": {
+   "triangle": "t",
+   "square": "s"
+  },
+  "key_of_direction": {
+   "up": "wu",
+   "down": "wd"
+  },
+  "shape_word": {
+   "square": "네모",
+   "triangle": "세모"
+  },
+  "direction_word": {
+   "up": "위",
+   "down": "아래"
+  }
+ },
+ "recall_answer": {
+  "source": "activities/recall_answer/config.py",
+  "scoring_version": "rc-0.1",
+  "correct_score": 1.0,
+  "partial_score": 0.5,
+  "error_score": 0.0,
+  "contains_match_enabled": true,
+  "contains_match_flag": "contains_accepted",
+  "contains_match_min_len": 2,
+  "dont_know_answers": [
+   "기억나지않아요",
+   "기억안나요",
+   "기억이안나요",
+   "모르겠습니다",
+   "모르겠어요",
+   "모름",
+   "생각안나요",
+   "잘모르겠어요"
+  ],
+  "input_error_max_dist": 1,
+  "spelling_similar_max_dist": 2,
+  "spelling_similar_max_ratio": 0.34
+ },
+ "listening_in_noise": {
+  "source": "activities/listening_in_noise/config.py",
+  "scoring_version": "lin-0.1"
+ }
+}

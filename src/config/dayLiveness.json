@@ -1,0 +1,8 @@
+{
+  "_comment": "Phase 3B two-tab guard. A running day writes a heartbeat (data.heartbeatAt) every heartbeatIntervalMs. Recovery may mark an in-progress day 'interrupted' only when its heartbeat is older than staleAfterMs AND no other tab holds the day lock. Where Web Locks exist a running day also holds the lock `lockPrefix + userId`; a tab that cannot get it must not start a day.",
+  "heartbeatIntervalMs": 10000,
+  "staleAfterMs": 30000,
+  "lockPrefix": "audhat-day:",
+  "blockedMessage": "다른 창에서 진행 중이에요",
+  "blockedHelp": "다른 창(또는 탭)에서 오늘의 활동이 진행 중이에요. 그 창에서 마치거나 닫은 뒤에 다시 시도해 주세요."
+}

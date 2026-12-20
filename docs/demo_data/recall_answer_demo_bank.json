@@ -1,0 +1,1295 @@
+{
+ "demo": {
+  "stories": [
+   {
+    "story_id": "DEMO_R01",
+    "text": "민수는 일요일 오후에 공원에 갔다. 공원에서 빨간 연을 날리는 아이를 만났다. 그 아이는 민수에게 사탕을 두 개 주었다. 민수는 사탕을 주머니에 넣고 집으로 돌아왔다.",
+    "info_units": [
+     {
+      "forms": [
+       "일요일"
+      ]
+     },
+     {
+      "forms": [
+       "공원"
+      ]
+     },
+     {
+      "forms": [
+       "빨간 연"
+      ]
+     },
+     {
+      "forms": [
+       "사탕 두 개"
+      ]
+     }
+    ],
+    "word_count": 24,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R02",
+    "text": "지우는 금요일 저녁에 시장에서 배를 샀다. 가게 아저씨는 초록색 앞치마를 입고 있었다. 지우는 배를 네 개 사서 가방에 담았다. 집에 와서 동생과 나누어 먹었다.",
+    "info_units": [
+     {
+      "forms": [
+       "금요일"
+      ]
+     },
+     {
+      "forms": [
+       "배"
+      ]
+     },
+     {
+      "forms": [
+       "초록색 앞치마"
+      ]
+     },
+     {
+      "forms": [
+       "네 개"
+      ]
+     },
+     {
+      "forms": [
+       "동생"
+      ]
+     }
+    ],
+    "word_count": 24,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R03",
+    "text": "하은은 화요일 아침에 도서관에서 동화책을 빌렸다. 사서 선생님은 안경을 쓴 아주머니였다. 하은은 책을 노란 가방에 넣었다. 점심시간에 친구와 함께 읽었다.",
+    "info_units": [
+     {
+      "forms": [
+       "화요일"
+      ]
+     },
+     {
+      "forms": [
+       "동화책"
+      ]
+     },
+     {
+      "forms": [
+       "안경"
+      ]
+     },
+     {
+      "forms": [
+       "노란 가방"
+      ]
+     }
+    ],
+    "word_count": 20,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R04",
+    "text": "태양은 토요일에 할머니 댁에 기차를 타고 갔다. 할머니는 마당에서 감을 따고 계셨다. 태양은 감을 다섯 개 받았다. 저녁에는 할머니와 함께 국수를 먹었다.",
+    "info_units": [
+     {
+      "forms": [
+       "토요일"
+      ]
+     },
+     {
+      "forms": [
+       "기차"
+      ]
+     },
+     {
+      "forms": [
+       "감"
+      ]
+     },
+     {
+      "forms": [
+       "다섯 개"
+      ]
+     },
+     {
+      "forms": [
+       "국수"
+      ]
+     }
+    ],
+    "word_count": 22,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R05",
+    "text": "서윤은 수요일 오후에 미술관에 갔다. 큰 그림 앞에서 파란 모자를 쓴 남자를 만났다. 남자는 서윤에게 길을 물어보았다. 서윤은 출구가 왼쪽에 있다고 알려 주었다.",
+    "info_units": [
+     {
+      "forms": [
+       "수요일"
+      ]
+     },
+     {
+      "forms": [
+       "미술관"
+      ]
+     },
+     {
+      "forms": [
+       "파란 모자"
+      ]
+     },
+     {
+      "forms": [
+       "왼쪽"
+      ]
+     }
+    ],
+    "word_count": 23,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R06",
+    "text": "도윤은 목요일 점심에 식당에서 국수를 먹었다. 옆자리에는 강아지를 안은 할아버지가 앉아 있었다. 할아버지는 도윤에게 단무지를 건네주었다. 도윤은 고맙다고 인사했다.",
+    "info_units": [
+     {
+      "forms": [
+       "목요일"
+      ]
+     },
+     {
+      "forms": [
+       "국수"
+      ]
+     },
+     {
+      "forms": [
+       "강아지"
+      ]
+     },
+     {
+      "forms": [
+       "단무지"
+      ]
+     }
+    ],
+    "word_count": 19,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R07",
+    "text": "예린은 월요일 아침에 버스를 타고 학교에 갔다. 버스 안에서 친구 소희를 만났다. 둘은 수학 숙제 이야기를 했다. 소희는 숙제를 집에 두고 왔다고 말했다.",
+    "info_units": [
+     {
+      "forms": [
+       "월요일"
+      ]
+     },
+     {
+      "forms": [
+       "버스"
+      ]
+     },
+     {
+      "forms": [
+       "소희"
+      ]
+     },
+     {
+      "forms": [
+       "수학 숙제"
+      ]
+     }
+    ],
+    "word_count": 23,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R08",
+    "text": "준호는 일요일 저녁에 마트에서 우유를 샀다. 계산대 직원은 키가 큰 청년이었다. 준호는 카드로 계산하고 봉투를 받았다. 집에 돌아와 냉장고에 우유를 넣었다.",
+    "info_units": [
+     {
+      "forms": [
+       "일요일"
+      ]
+     },
+     {
+      "forms": [
+       "우유"
+      ]
+     },
+     {
+      "forms": [
+       "카드"
+      ]
+     },
+     {
+      "forms": [
+       "냉장고"
+      ]
+     }
+    ],
+    "word_count": 21,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R09",
+    "text": "수아는 금요일 오전에 병원에서 주사를 맞았다. 간호사 선생님이 곰 인형을 주셨다. 수아는 인형을 안고 씩씩하게 나왔다. 엄마는 아이스크림을 사 주셨다.",
+    "info_units": [
+     {
+      "forms": [
+       "금요일"
+      ]
+     },
+     {
+      "forms": [
+       "주사"
+      ]
+     },
+     {
+      "forms": [
+       "곰 인형"
+      ]
+     },
+     {
+      "forms": [
+       "아이스크림"
+      ]
+     }
+    ],
+    "word_count": 20,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R10",
+    "text": "현우는 화요일 오후에 운동장에서 축구를 했다. 같은 반 친구 열 명이 함께 모였다. 현우는 골을 두 번 넣었다. 경기가 끝나고 시원한 물을 마셨다.",
+    "info_units": [
+     {
+      "forms": [
+       "화요일"
+      ]
+     },
+     {
+      "forms": [
+       "축구"
+      ]
+     },
+     {
+      "forms": [
+       "열 명"
+      ]
+     },
+     {
+      "forms": [
+       "두 번"
+      ]
+     }
+    ],
+    "word_count": 23,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R11",
+    "text": "나연은 수요일 아침에 꽃집에서 장미를 샀다. 꽃집 주인은 다정한 아주머니였다. 나연은 장미를 선생님께 드릴 선물로 포장했다. 리본은 분홍색으로 골랐다.",
+    "info_units": [
+     {
+      "forms": [
+       "수요일"
+      ]
+     },
+     {
+      "forms": [
+       "장미"
+      ]
+     },
+     {
+      "forms": [
+       "선생님"
+      ]
+     },
+     {
+      "forms": [
+       "분홍색"
+      ]
+     }
+    ],
+    "word_count": 19,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R12",
+    "text": "시우는 토요일 오전에 바닷가에서 조개를 주웠다. 파도가 높아서 아빠가 손을 꼭 잡아 주었다. 시우는 조개를 세 개 주워 통에 담았다. 점심으로는 김밥을 먹었다.",
+    "info_units": [
+     {
+      "forms": [
+       "토요일"
+      ]
+     },
+     {
+      "forms": [
+       "조개"
+      ]
+     },
+     {
+      "forms": [
+       "아빠"
+      ]
+     },
+     {
+      "forms": [
+       "세 개"
+      ]
+     },
+     {
+      "forms": [
+       "김밥"
+      ]
+     }
+    ],
+    "word_count": 23,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R13",
+    "text": "아린은 목요일 저녁에 방에서 피아노를 쳤다. 선생님이 알려 준 새 곡을 연습했다. 한 시간 뒤에 동생이 박수를 쳐 주었다. 아린은 기분이 좋아서 웃었다.",
+    "info_units": [
+     {
+      "forms": [
+       "목요일"
+      ]
+     },
+     {
+      "forms": [
+       "피아노"
+      ]
+     },
+     {
+      "forms": [
+       "한 시간"
+      ]
+     },
+     {
+      "forms": [
+       "동생"
+      ]
+     }
+    ],
+    "word_count": 23,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R14",
+    "text": "건우는 일요일 아침에 산에 올랐다. 산 중턱에서 다람쥐를 보았다. 건우는 가방에서 도토리를 꺼내 바닥에 놓았다. 정상에 도착하니 구름이 가득했다.",
+    "info_units": [
+     {
+      "forms": [
+       "일요일"
+      ]
+     },
+     {
+      "forms": [
+       "산"
+      ]
+     },
+     {
+      "forms": [
+       "다람쥐"
+      ]
+     },
+     {
+      "forms": [
+       "도토리"
+      ]
+     }
+    ],
+    "word_count": 19,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R15",
+    "text": "소미는 월요일 저녁에 부엌에서 엄마와 빵을 구웠다. 반죽에 우유와 계란을 넣었다. 빵은 삼십 분 뒤에 노릇하게 익었다. 소미는 첫 번째 빵을 아빠에게 드렸다.",
+    "info_units": [
+     {
+      "forms": [
+       "월요일"
+      ]
+     },
+     {
+      "forms": [
+       "빵"
+      ]
+     },
+     {
+      "forms": [
+       "우유와 계란"
+      ]
+     },
+     {
+      "forms": [
+       "삼십 분"
+      ]
+     },
+     {
+      "forms": [
+       "아빠"
+      ]
+     }
+    ],
+    "word_count": 23,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R16",
+    "text": "주원은 금요일 오후에 우체국에서 편지를 부쳤다. 편지는 제주도에 사는 이모에게 보내는 것이었다. 우표는 파란색 고래 그림이었다. 직원은 일주일 뒤에 도착한다고 알려 주었다.",
+    "info_units": [
+     {
+      "forms": [
+       "금요일"
+      ]
+     },
+     {
+      "forms": [
+       "편지"
+      ]
+     },
+     {
+      "forms": [
+       "이모"
+      ]
+     },
+     {
+      "forms": [
+       "고래"
+      ]
+     },
+     {
+      "forms": [
+       "일주일"
+      ]
+     }
+    ],
+    "word_count": 22,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R17",
+    "text": "다은은 화요일 아침에 교실에서 화분에 물을 주었다. 화분에는 작은 해바라기가 자라고 있었다. 선생님이 칭찬해 주셔서 다은은 기뻤다. 점심에는 친구와 도서관에 갔다.",
+    "info_units": [
+     {
+      "forms": [
+       "화요일"
+      ]
+     },
+     {
+      "forms": [
+       "화분"
+      ]
+     },
+     {
+      "forms": [
+       "해바라기"
+      ]
+     },
+     {
+      "forms": [
+       "선생님"
+      ]
+     },
+     {
+      "forms": [
+       "도서관"
+      ]
+     }
+    ],
+    "word_count": 21,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   },
+   {
+    "story_id": "DEMO_R18",
+    "text": "이준은 수요일 저녁에 집에서 라면을 끓였다. 냄비에 물을 넣고 파를 썰어 넣었다. 동생이 젓가락을 꺼내 식탁에 놓았다. 둘은 함께 맛있게 먹었다.",
+    "info_units": [
+     {
+      "forms": [
+       "수요일"
+      ]
+     },
+     {
+      "forms": [
+       "라면"
+      ]
+     },
+     {
+      "forms": [
+       "파"
+      ]
+     },
+     {
+      "forms": [
+       "젓가락"
+      ]
+     }
+    ],
+    "word_count": 21,
+    "sentence_count": 4,
+    "difficulty_metadata": {}
+   }
+  ],
+  "questions": [
+   {
+    "question_id": "DEMO_R01Q1",
+    "story_id": "DEMO_R01",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "place",
+    "question_text": "민수가 일요일에 간 곳은 어디인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "공원",
+      "accepted": [
+       "공원에"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "공연"
+    ]
+   },
+   {
+    "question_id": "DEMO_R01Q2",
+    "story_id": "DEMO_R01",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "attribute",
+    "question_text": "아이가 날린 연은 무슨 색인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "빨간색",
+      "accepted": [
+       "빨강",
+       "빨강색",
+       "빨간"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R02Q1",
+    "story_id": "DEMO_R02",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "지우가 산 과일은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "배",
+      "accepted": [
+       "배를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "매"
+    ]
+   },
+   {
+    "question_id": "DEMO_R02Q2",
+    "story_id": "DEMO_R02",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "number",
+    "question_text": "지우가 산 배는 몇 개인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "네개",
+      "accepted": [
+       "네 개",
+       "4개",
+       "넷"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "세 개"
+    ]
+   },
+   {
+    "question_id": "DEMO_R03Q1",
+    "story_id": "DEMO_R03",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "하은이 빌린 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "동화책",
+      "accepted": [
+       "동화책을",
+       "책",
+       "동화"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R03Q2",
+    "story_id": "DEMO_R03",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "attribute",
+    "question_text": "하은의 가방은 무슨 색인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "노란색",
+      "accepted": [
+       "노랑",
+       "노랑색",
+       "노란"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R04Q1",
+    "story_id": "DEMO_R04",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "태양이 탄 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "기차",
+      "accepted": [
+       "기차를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "기사"
+    ]
+   },
+   {
+    "question_id": "DEMO_R04Q2",
+    "story_id": "DEMO_R04",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "할머니가 따던 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "감",
+      "accepted": [
+       "감을"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "강"
+    ]
+   },
+   {
+    "question_id": "DEMO_R05Q1",
+    "story_id": "DEMO_R05",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "place",
+    "question_text": "서윤이 간 곳은 어디인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "미술관",
+      "accepted": [
+       "미술관에"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R05Q2",
+    "story_id": "DEMO_R05",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "attribute",
+    "question_text": "서윤이 알려 준 출구는 어느 쪽인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "왼쪽",
+      "accepted": [
+       "왼",
+       "왼쪽에"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R06Q1",
+    "story_id": "DEMO_R06",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "도윤이 먹은 음식은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "국수",
+      "accepted": [
+       "국수를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "국소"
+    ]
+   },
+   {
+    "question_id": "DEMO_R06Q2",
+    "story_id": "DEMO_R06",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "할아버지가 안은 동물은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "강아지",
+      "accepted": [
+       "강아지를",
+       "개"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "강가"
+    ]
+   },
+   {
+    "question_id": "DEMO_R07Q1",
+    "story_id": "DEMO_R07",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "person",
+    "question_text": "예린이 버스에서 만난 친구는 누구인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "소희",
+      "accepted": [
+       "소희를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R07Q2",
+    "story_id": "DEMO_R07",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "소희가 집에 두고 온 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "숙제",
+      "accepted": [
+       "수학 숙제",
+       "숙제를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R08Q1",
+    "story_id": "DEMO_R08",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "준호가 산 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "우유",
+      "accepted": [
+       "우유를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "오이"
+    ]
+   },
+   {
+    "question_id": "DEMO_R08Q2",
+    "story_id": "DEMO_R08",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "place",
+    "question_text": "준호가 우유를 넣은 곳은 어디인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "냉장고",
+      "accepted": [
+       "냉장고에"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "냉장"
+    ]
+   },
+   {
+    "question_id": "DEMO_R09Q1",
+    "story_id": "DEMO_R09",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "간호사 선생님이 수아에게 준 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "곰인형",
+      "accepted": [
+       "곰 인형",
+       "인형"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R09Q2",
+    "story_id": "DEMO_R09",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "엄마가 사 준 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "아이스크림",
+      "accepted": [
+       "아이스크림을"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R10Q1",
+    "story_id": "DEMO_R10",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "현우가 한 운동은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "축구",
+      "accepted": [
+       "축구를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "족구"
+    ]
+   },
+   {
+    "question_id": "DEMO_R10Q2",
+    "story_id": "DEMO_R10",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "number",
+    "question_text": "현우가 골을 넣은 횟수는 몇 번인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "두번",
+      "accepted": [
+       "두 번",
+       "2번",
+       "2골",
+       "두 골"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R11Q1",
+    "story_id": "DEMO_R11",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "나연이 산 꽃은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "장미",
+      "accepted": [
+       "장미를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "장마"
+    ]
+   },
+   {
+    "question_id": "DEMO_R11Q2",
+    "story_id": "DEMO_R11",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "attribute",
+    "question_text": "리본은 무슨 색인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "분홍색",
+      "accepted": [
+       "분홍",
+       "분홍색",
+       "핑크"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R12Q1",
+    "story_id": "DEMO_R12",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "시우가 주운 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "조개",
+      "accepted": [
+       "조개를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R12Q2",
+    "story_id": "DEMO_R12",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "시우가 점심으로 먹은 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "김밥",
+      "accepted": [
+       "김밥을"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "김발"
+    ]
+   },
+   {
+    "question_id": "DEMO_R13Q1",
+    "story_id": "DEMO_R13",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "아린이 연주한 악기는 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "피아노",
+      "accepted": [
+       "피아노를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R13Q2",
+    "story_id": "DEMO_R13",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "person",
+    "question_text": "박수를 쳐 준 사람은 누구인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "동생",
+      "accepted": [
+       "동생이"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "동상"
+    ]
+   },
+   {
+    "question_id": "DEMO_R14Q1",
+    "story_id": "DEMO_R14",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "건우가 산 중턱에서 본 동물은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "다람쥐",
+      "accepted": [
+       "다람쥐를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "다리미"
+    ]
+   },
+   {
+    "question_id": "DEMO_R14Q2",
+    "story_id": "DEMO_R14",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "건우가 바닥에 놓은 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "도토리",
+      "accepted": [
+       "도토리를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R15Q1",
+    "story_id": "DEMO_R15",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "소미가 엄마와 만든 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "빵",
+      "accepted": [
+       "빵을"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "방"
+    ]
+   },
+   {
+    "question_id": "DEMO_R15Q2",
+    "story_id": "DEMO_R15",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "person",
+    "question_text": "소미가 첫 번째 빵을 드린 사람은 누구인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "아빠",
+      "accepted": [
+       "아버지"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R16Q1",
+    "story_id": "DEMO_R16",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "person",
+    "question_text": "편지를 받는 사람은 누구인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "이모",
+      "accepted": [
+       "이모에게"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R16Q2",
+    "story_id": "DEMO_R16",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "우표에 그려진 동물은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "고래",
+      "accepted": [
+       "고래가"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R17Q1",
+    "story_id": "DEMO_R17",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "다은이 물을 준 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "화분",
+      "accepted": [
+       "화분에"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R17Q2",
+    "story_id": "DEMO_R17",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "화분에서 자라는 꽃은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "해바라기",
+      "accepted": [
+       "해바라기가"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "해파리"
+    ]
+   },
+   {
+    "question_id": "DEMO_R18Q1",
+    "story_id": "DEMO_R18",
+    "order_in_block": 1,
+    "question_type": "basic",
+    "answer_category": "object",
+    "question_text": "이준이 끓인 음식은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "라면",
+      "accepted": [
+       "라면을"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": []
+   },
+   {
+    "question_id": "DEMO_R18Q2",
+    "story_id": "DEMO_R18",
+    "order_in_block": 2,
+    "question_type": "attribute",
+    "answer_category": "object",
+    "question_text": "이준이 썰어 넣은 것은 무엇인가요?",
+    "units": [
+     {
+      "unit_id": "u1",
+      "canonical": "파",
+      "accepted": [
+       "파를"
+      ],
+      "pending_accepted": []
+     }
+    ],
+    "confusables": [
+     "팥"
+    ]
+   }
+  ]
+ }
+}

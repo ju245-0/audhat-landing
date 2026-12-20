@@ -1,0 +1,1168 @@
+{
+  "manifestVersion": 1,
+  "stimulusSetVersion": "legacy-v0",
+  "provisional": true,
+  "activityId": "recall_answer",
+  "clips": [
+    {
+      "id": "DEMO_R01",
+      "path": "recall_answer/DEMO_R01.mp3",
+      "sha256": "eb1655c809b5ec0dfd531270a2764dd47c6b58d0822312c410cd2583476d1bd4",
+      "bytes": 99360,
+      "duration_ms": 16560,
+      "source": "data",
+      "meta": {
+        "text": "민수는 일요일 오후에 공원에 갔다. 공원에서 빨간 연을 날리는 아이를 만났다. 그 아이는 민수에게 사탕을 두 개 주었다. 민수는 사탕을 주머니에 넣고 집으로 돌아왔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R01Q1",
+      "path": "recall_answer/DEMO_R01Q1.mp3",
+      "sha256": "3b06435bbd7076c9d07b2c0a048f5c17b32640af852282c41d2cb633fc28e38c",
+      "bytes": 23616,
+      "duration_ms": 3936,
+      "source": "data",
+      "meta": {
+        "text": "민수가 일요일에 간 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R01Q2",
+      "path": "recall_answer/DEMO_R01Q2.mp3",
+      "sha256": "251cdf422541772e48185f9b75996587d4bdd3e2687dee0c2005ccd135084e1e",
+      "bytes": 22032,
+      "duration_ms": 3672,
+      "source": "data",
+      "meta": {
+        "text": "아이가 날린 연은 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R02",
+      "path": "recall_answer/DEMO_R02.mp3",
+      "sha256": "d53dc2fbb9ba0424b97ffbddbb1a3cb75406e549b137587a16b457765608cb18",
+      "bytes": 96192,
+      "duration_ms": 16032,
+      "source": "data",
+      "meta": {
+        "text": "지우는 금요일 저녁에 시장에서 배를 샀다. 가게 아저씨는 초록색 앞치마를 입고 있었다. 지우는 배를 네 개 사서 가방에 담았다. 집에 와서 동생과 나누어 먹었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R02Q1",
+      "path": "recall_answer/DEMO_R02Q1.mp3",
+      "sha256": "f4aa6c05e15b479708bcfc46ceb0f1cfe67e820610f777fa43be939d3c663259",
+      "bytes": 21600,
+      "duration_ms": 3600,
+      "source": "data",
+      "meta": {
+        "text": "지우가 산 과일은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R02Q2",
+      "path": "recall_answer/DEMO_R02Q2.mp3",
+      "sha256": "e7b74462dc877add271707ad8199f789e1fc7d22b2b5cbbaeca437be25b86c5f",
+      "bytes": 20448,
+      "duration_ms": 3408,
+      "source": "data",
+      "meta": {
+        "text": "지우가 산 배는 몇 개인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R03",
+      "path": "recall_answer/DEMO_R03.mp3",
+      "sha256": "fdd3dd1dc9c6ff6f1a0cc9c092e9f687ea37f6b1c019466c49fc7fb48b6f3c9f",
+      "bytes": 94320,
+      "duration_ms": 15720,
+      "source": "data",
+      "meta": {
+        "text": "하은은 화요일 아침에 도서관에서 동화책을 빌렸다. 사서 선생님은 안경을 쓴 아주머니였다. 하은은 책을 노란 가방에 넣었다. 점심시간에 친구와 함께 읽었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R03Q1",
+      "path": "recall_answer/DEMO_R03Q1.mp3",
+      "sha256": "747471c8d5a0bf7559b7a256d8fc5fcbb50d24b73a2ff796c847efb36186f0a6",
+      "bytes": 21024,
+      "duration_ms": 3504,
+      "source": "data",
+      "meta": {
+        "text": "하은이 빌린 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R03Q2",
+      "path": "recall_answer/DEMO_R03Q2.mp3",
+      "sha256": "2438d891dbe57e1799bee7b454912b3cfb71876afeaa8418b393dc5ef40ce45c",
+      "bytes": 20880,
+      "duration_ms": 3480,
+      "source": "data",
+      "meta": {
+        "text": "하은의 가방은 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R04",
+      "path": "recall_answer/DEMO_R04.mp3",
+      "sha256": "0ecf1ba3d9ecf9d7d5053660b0bb885d993c7118fb50286fdb0e109e23b47ddf",
+      "bytes": 92736,
+      "duration_ms": 15456,
+      "source": "data",
+      "meta": {
+        "text": "태양은 토요일에 할머니 댁에 기차를 타고 갔다. 할머니는 마당에서 감을 따고 계셨다. 태양은 감을 다섯 개 받았다. 저녁에는 할머니와 함께 국수를 먹었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R04Q1",
+      "path": "recall_answer/DEMO_R04Q1.mp3",
+      "sha256": "82dd31828d9db5f9ae4f110689ed05b299644a6e67bdeab4db3dfaff0cb7233a",
+      "bytes": 19872,
+      "duration_ms": 3312,
+      "source": "data",
+      "meta": {
+        "text": "태양이 탄 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R04Q2",
+      "path": "recall_answer/DEMO_R04Q2.mp3",
+      "sha256": "17d318d2c8a5e122b2039f61d6732909dc554d9e022ee5e5bf565efd185fe14b",
+      "bytes": 21888,
+      "duration_ms": 3648,
+      "source": "data",
+      "meta": {
+        "text": "할머니가 따던 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R05",
+      "path": "recall_answer/DEMO_R05.mp3",
+      "sha256": "224e949394ce560fa3e4488b9a7059ec6ad8a6fb8766490caa6d8b8a9a2d878d",
+      "bytes": 98352,
+      "duration_ms": 16392,
+      "source": "data",
+      "meta": {
+        "text": "서윤은 수요일 오후에 미술관에 갔다. 큰 그림 앞에서 파란 모자를 쓴 남자를 만났다. 남자는 서윤에게 길을 물어보았다. 서윤은 출구가 왼쪽에 있다고 알려 주었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R05Q1",
+      "path": "recall_answer/DEMO_R05Q1.mp3",
+      "sha256": "67c52b8aa8d434ade4ee032136afdfe394344e6e8bf982c25ae7e829b9b59d2f",
+      "bytes": 20592,
+      "duration_ms": 3432,
+      "source": "data",
+      "meta": {
+        "text": "서윤이 간 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R05Q2",
+      "path": "recall_answer/DEMO_R05Q2.mp3",
+      "sha256": "2c526e99b544e1ef03f24c675b09641de9c69fe46818308f5ed5878fefad3a81",
+      "bytes": 23904,
+      "duration_ms": 3984,
+      "source": "data",
+      "meta": {
+        "text": "서윤이 알려 준 출구는 어느 쪽인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R06",
+      "path": "recall_answer/DEMO_R06.mp3",
+      "sha256": "302fd8428a8e432891181ea2ebc5cc0db4e0b0b63ead1e28c67243026f9256cc",
+      "bytes": 97344,
+      "duration_ms": 16224,
+      "source": "data",
+      "meta": {
+        "text": "도윤은 목요일 점심에 식당에서 국수를 먹었다. 옆자리에는 강아지를 안은 할아버지가 앉아 있었다. 할아버지는 도윤에게 단무지를 건네주었다. 도윤은 고맙다고 인사했다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R06Q1",
+      "path": "recall_answer/DEMO_R06Q1.mp3",
+      "sha256": "b555051fd820fe120973e392e492d00f3c794d0856019f718e06a9530b9cec82",
+      "bytes": 21312,
+      "duration_ms": 3552,
+      "source": "data",
+      "meta": {
+        "text": "도윤이 먹은 음식은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R06Q2",
+      "path": "recall_answer/DEMO_R06Q2.mp3",
+      "sha256": "8c60d3b7be5c54bd5be99ad2791e284da4974dfdbd1c5101c9721ccbc0fb828e",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "할아버지가 안은 동물은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R07",
+      "path": "recall_answer/DEMO_R07.mp3",
+      "sha256": "1d48bd0f9aeff3d9901703464bbef30b75faf2a5d54a0553ace70409297cc257",
+      "bytes": 89712,
+      "duration_ms": 14952,
+      "source": "data",
+      "meta": {
+        "text": "예린은 월요일 아침에 버스를 타고 학교에 갔다. 버스 안에서 친구 소희를 만났다. 둘은 수학 숙제 이야기를 했다. 소희는 숙제를 집에 두고 왔다고 말했다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R07Q1",
+      "path": "recall_answer/DEMO_R07Q1.mp3",
+      "sha256": "a0a3c045a15b0e642bfec5fc43a487754be4010a579cd05689aaa2182f2332ee",
+      "bytes": 25056,
+      "duration_ms": 4176,
+      "source": "data",
+      "meta": {
+        "text": "예린이 버스에서 만난 친구는 누구인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R07Q2",
+      "path": "recall_answer/DEMO_R07Q2.mp3",
+      "sha256": "ea79d9642a9887a0055104f3aeb1f16af9734ddfb0ac285c1adf44c419b82645",
+      "bytes": 23616,
+      "duration_ms": 3936,
+      "source": "data",
+      "meta": {
+        "text": "소희가 집에 두고 온 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R08",
+      "path": "recall_answer/DEMO_R08.mp3",
+      "sha256": "575cafb0a4d99faa009696c80f2cf78a596a1aa59552e9fe45176123212029b8",
+      "bytes": 95184,
+      "duration_ms": 15864,
+      "source": "data",
+      "meta": {
+        "text": "준호는 일요일 저녁에 마트에서 우유를 샀다. 계산대 직원은 키가 큰 청년이었다. 준호는 카드로 계산하고 봉투를 받았다. 집에 돌아와 냉장고에 우유를 넣었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R08Q1",
+      "path": "recall_answer/DEMO_R08Q1.mp3",
+      "sha256": "ae58a90d1083be19268137946b12d1d887553c5e6049a300edcd0527376a357b",
+      "bytes": 20448,
+      "duration_ms": 3408,
+      "source": "data",
+      "meta": {
+        "text": "준호가 산 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R08Q2",
+      "path": "recall_answer/DEMO_R08Q2.mp3",
+      "sha256": "cffaed1be021a0028dd949e4f012efa4d6d67303d9968f2e7acad03b0ebe67aa",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "준호가 우유를 넣은 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R09",
+      "path": "recall_answer/DEMO_R09.mp3",
+      "sha256": "716f6c1f88e96474527e5f58d5ed834a2a359a2bb241b4c6b3294642e991e061",
+      "bytes": 93744,
+      "duration_ms": 15624,
+      "source": "data",
+      "meta": {
+        "text": "수아는 금요일 오전에 병원에서 주사를 맞았다. 간호사 선생님이 곰 인형을 주셨다. 수아는 인형을 안고 씩씩하게 나왔다. 엄마는 아이스크림을 사 주셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R09Q1",
+      "path": "recall_answer/DEMO_R09Q1.mp3",
+      "sha256": "9962a5cc8a5808959bfde7bd456ccdbc0c8cd26ffa8c2289c51cc560bbf8ed1f",
+      "bytes": 26640,
+      "duration_ms": 4440,
+      "source": "data",
+      "meta": {
+        "text": "간호사 선생님이 수아에게 준 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R09Q2",
+      "path": "recall_answer/DEMO_R09Q2.mp3",
+      "sha256": "97a6761649b6f98b96a61dcb6d28cffc75cb7ba0f5d4dc224e17bd675a0be850",
+      "bytes": 21456,
+      "duration_ms": 3576,
+      "source": "data",
+      "meta": {
+        "text": "엄마가 사 준 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R10",
+      "path": "recall_answer/DEMO_R10.mp3",
+      "sha256": "2e7be44a330ce2c93c498cb7f6372851683e84ade7a7e1d2151a7bcb3c0cee48",
+      "bytes": 89712,
+      "duration_ms": 14952,
+      "source": "data",
+      "meta": {
+        "text": "현우는 화요일 오후에 운동장에서 축구를 했다. 같은 반 친구 열 명이 함께 모였다. 현우는 골을 두 번 넣었다. 경기가 끝나고 시원한 물을 마셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R10Q1",
+      "path": "recall_answer/DEMO_R10Q1.mp3",
+      "sha256": "460735c56720b1308a9c5c2c9a91086b824fd2585d6f0a96cc090f4e6a9fb58e",
+      "bytes": 21024,
+      "duration_ms": 3504,
+      "source": "data",
+      "meta": {
+        "text": "현우가 한 운동은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R10Q2",
+      "path": "recall_answer/DEMO_R10Q2.mp3",
+      "sha256": "351cceffcf7cce24ebcbc39294f481abd3304154a4f2614bc096e2049571b08a",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "현우가 골을 넣은 횟수는 몇 번인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R11",
+      "path": "recall_answer/DEMO_R11.mp3",
+      "sha256": "47ab083aba916b62d44d59d38b7c0f74404df40d6f66b98f8e6ff9ac8e84a1d5",
+      "bytes": 95040,
+      "duration_ms": 15840,
+      "source": "data",
+      "meta": {
+        "text": "나연은 수요일 아침에 꽃집에서 장미를 샀다. 꽃집 주인은 다정한 아주머니였다. 나연은 장미를 선생님께 드릴 선물로 포장했다. 리본은 분홍색으로 골랐다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R11Q1",
+      "path": "recall_answer/DEMO_R11Q1.mp3",
+      "sha256": "854b3095511beb3206d2dd9b97e4749ded3db7847fa4a70cca0ad3d391aa120e",
+      "bytes": 21024,
+      "duration_ms": 3504,
+      "source": "data",
+      "meta": {
+        "text": "나연이 산 꽃은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R11Q2",
+      "path": "recall_answer/DEMO_R11Q2.mp3",
+      "sha256": "e94759dee12f7ea496c7326910e51c08ba1471681f99ac6e6f9dfe6b491bfb0f",
+      "bytes": 19008,
+      "duration_ms": 3168,
+      "source": "data",
+      "meta": {
+        "text": "리본은 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R12",
+      "path": "recall_answer/DEMO_R12.mp3",
+      "sha256": "a5142bf7b61c1374aad5760f1b22d06ca47df29af12e6652b5aebca689a85985",
+      "bytes": 95040,
+      "duration_ms": 15840,
+      "source": "data",
+      "meta": {
+        "text": "시우는 토요일 오전에 바닷가에서 조개를 주웠다. 파도가 높아서 아빠가 손을 꼭 잡아 주었다. 시우는 조개를 세 개 주워 통에 담았다. 점심으로는 김밥을 먹었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R12Q1",
+      "path": "recall_answer/DEMO_R12Q1.mp3",
+      "sha256": "c6722d42f09c7379a234ec800a7b1aadff99c3e24bd042d97dd45f0b7464a1c5",
+      "bytes": 21168,
+      "duration_ms": 3528,
+      "source": "data",
+      "meta": {
+        "text": "시우가 주운 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R12Q2",
+      "path": "recall_answer/DEMO_R12Q2.mp3",
+      "sha256": "48687e8299790d772c925ab839d52f4a701951eb4442ceca4e5662c38f21b9f8",
+      "bytes": 24336,
+      "duration_ms": 4056,
+      "source": "data",
+      "meta": {
+        "text": "시우가 점심으로 먹은 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R13",
+      "path": "recall_answer/DEMO_R13.mp3",
+      "sha256": "395f3b13117fdf51a6d3228b4b00f945ac1e871ed2e58b8da0941092a33069be",
+      "bytes": 89424,
+      "duration_ms": 14904,
+      "source": "data",
+      "meta": {
+        "text": "아린은 목요일 저녁에 방에서 피아노를 쳤다. 선생님이 알려 준 새 곡을 연습했다. 한 시간 뒤에 동생이 박수를 쳐 주었다. 아린은 기분이 좋아서 웃었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R13Q1",
+      "path": "recall_answer/DEMO_R13Q1.mp3",
+      "sha256": "3a160bf684304d8e106493f773b546412a108008aa06790ffada2c83003982c1",
+      "bytes": 22752,
+      "duration_ms": 3792,
+      "source": "data",
+      "meta": {
+        "text": "아린이 연주한 악기는 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R13Q2",
+      "path": "recall_answer/DEMO_R13Q2.mp3",
+      "sha256": "0a1f0883da9174670368e74a37deae1d256bb5d09aa8b3b1b9c10aa2ea36e75a",
+      "bytes": 21312,
+      "duration_ms": 3552,
+      "source": "data",
+      "meta": {
+        "text": "박수를 쳐 준 사람은 누구인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R14",
+      "path": "recall_answer/DEMO_R14.mp3",
+      "sha256": "8eb54e9dba702523054ae8b10fcc4c963a3dda253e3d6104cd9220b7d8708afd",
+      "bytes": 89856,
+      "duration_ms": 14976,
+      "source": "data",
+      "meta": {
+        "text": "건우는 일요일 아침에 산에 올랐다. 산 중턱에서 다람쥐를 보았다. 건우는 가방에서 도토리를 꺼내 바닥에 놓았다. 정상에 도착하니 구름이 가득했다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R14Q1",
+      "path": "recall_answer/DEMO_R14Q1.mp3",
+      "sha256": "3c12297aa971e4421a6d3e9decbd04d0a5c4ed90b6b4ffed9fb3455921f6147b",
+      "bytes": 26064,
+      "duration_ms": 4344,
+      "source": "data",
+      "meta": {
+        "text": "건우가 산 중턱에서 본 동물은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R14Q2",
+      "path": "recall_answer/DEMO_R14Q2.mp3",
+      "sha256": "41cf67747001ad6279ea13be62e7ae7e5a561c530c1cae0018bf92a2c729b7bf",
+      "bytes": 23760,
+      "duration_ms": 3960,
+      "source": "data",
+      "meta": {
+        "text": "건우가 바닥에 놓은 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R15",
+      "path": "recall_answer/DEMO_R15.mp3",
+      "sha256": "aa38b382baa48897f425b7a722a8c3c8b08e1290e77fdef24f48b5b8cd3639a6",
+      "bytes": 93888,
+      "duration_ms": 15648,
+      "source": "data",
+      "meta": {
+        "text": "소미는 월요일 저녁에 부엌에서 엄마와 빵을 구웠다. 반죽에 우유와 계란을 넣었다. 빵은 삼십 분 뒤에 노릇하게 익었다. 소미는 첫 번째 빵을 아빠에게 드렸다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R15Q1",
+      "path": "recall_answer/DEMO_R15Q1.mp3",
+      "sha256": "024a0943e7550286f487e34d23e89c4efd62c848e9f9c74d67db9fe0df453d8b",
+      "bytes": 24192,
+      "duration_ms": 4032,
+      "source": "data",
+      "meta": {
+        "text": "소미가 엄마와 만든 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R15Q2",
+      "path": "recall_answer/DEMO_R15Q2.mp3",
+      "sha256": "74ccc3ff41a37e1cc7678515ce0bf58a19e5794235f4addf20658fc928451957",
+      "bytes": 26208,
+      "duration_ms": 4368,
+      "source": "data",
+      "meta": {
+        "text": "소미가 첫 번째 빵을 드린 사람은 누구인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R16",
+      "path": "recall_answer/DEMO_R16.mp3",
+      "sha256": "c1f48b4db990c5a48956cb7bc5d57562cda9922780816fea85c29945c28fdc99",
+      "bytes": 99936,
+      "duration_ms": 16656,
+      "source": "data",
+      "meta": {
+        "text": "주원은 금요일 오후에 우체국에서 편지를 부쳤다. 편지는 제주도에 사는 이모에게 보내는 것이었다. 우표는 파란색 고래 그림이었다. 직원은 일주일 뒤에 도착한다고 알려 주었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R16Q1",
+      "path": "recall_answer/DEMO_R16Q1.mp3",
+      "sha256": "aca612b9f2975921f7e2d6515f1d37c1dcd985d82d2933b3a576d7c1e92a36ae",
+      "bytes": 21600,
+      "duration_ms": 3600,
+      "source": "data",
+      "meta": {
+        "text": "편지를 받는 사람은 누구인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R16Q2",
+      "path": "recall_answer/DEMO_R16Q2.mp3",
+      "sha256": "1355e1f01947c982bfab91df1d4eeeafd4d9509465a8f25f0d6219d2b18ec740",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "우표에 그려진 동물은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R17",
+      "path": "recall_answer/DEMO_R17.mp3",
+      "sha256": "1cdc39139518389b67be5f2bc9094cb9616927aff10f5a7c2b8e025da60a6c26",
+      "bytes": 96192,
+      "duration_ms": 16032,
+      "source": "data",
+      "meta": {
+        "text": "다은은 화요일 아침에 교실에서 화분에 물을 주었다. 화분에는 작은 해바라기가 자라고 있었다. 선생님이 칭찬해 주셔서 다은은 기뻤다. 점심에는 친구와 도서관에 갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R17Q1",
+      "path": "recall_answer/DEMO_R17Q1.mp3",
+      "sha256": "a790933f3ba3e8a806a9415af1bda80d7ea5340bd7a9fc0cd827ed44e48f3296",
+      "bytes": 21600,
+      "duration_ms": 3600,
+      "source": "data",
+      "meta": {
+        "text": "다은이 물을 준 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R17Q2",
+      "path": "recall_answer/DEMO_R17Q2.mp3",
+      "sha256": "c2174cc010d8d4af94c396ebd962b18a4582e9990758ed3529ef799f1ba4fa3b",
+      "bytes": 22896,
+      "duration_ms": 3816,
+      "source": "data",
+      "meta": {
+        "text": "화분에서 자라는 꽃은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R18",
+      "path": "recall_answer/DEMO_R18.mp3",
+      "sha256": "57550cf4682be75b3d988e2889f25f1d4aa6ebf8531bcd428efa21a2be2dba54",
+      "bytes": 89280,
+      "duration_ms": 14880,
+      "source": "data",
+      "meta": {
+        "text": "이준은 수요일 저녁에 집에서 라면을 끓였다. 냄비에 물을 넣고 파를 썰어 넣었다. 동생이 젓가락을 꺼내 식탁에 놓았다. 둘은 함께 맛있게 먹었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R18Q1",
+      "path": "recall_answer/DEMO_R18Q1.mp3",
+      "sha256": "300a1b208f55c0b4ba491ace3efda444294a8bc0e882bc40091756ee450395cb",
+      "bytes": 21600,
+      "duration_ms": 3600,
+      "source": "data",
+      "meta": {
+        "text": "이준이 끓인 음식은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_R18Q2",
+      "path": "recall_answer/DEMO_R18Q2.mp3",
+      "sha256": "093f1c64dc87279b046e9decf2db758fa1c2fdeac63d0639717fa943d35ddc37",
+      "bytes": 22320,
+      "duration_ms": 3720,
+      "source": "data",
+      "meta": {
+        "text": "이준이 썰어 넣은 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S01",
+      "path": "recall_answer/S01.mp3",
+      "sha256": "05ac2d9b14129a3edba80c200cffa2668dadca90327759f460b28bd416bcc15d",
+      "bytes": 102528,
+      "duration_ms": 17088,
+      "source": "data",
+      "meta": {
+        "text": "서진은 토요일 아침에 시장에 갔다. 시장에서 파란색 모자를 쓴 할머니에게 사과를 세 개 샀다. 옆 가게에서는 우유도 한 병 샀다. 집에 돌아온 서진은 사과를 식탁 위에 올려 두었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S01Q1",
+      "path": "recall_answer/S01Q1.mp3",
+      "sha256": "547d638019c3866f9e34e6874c3667441224b602a761890e404324925fdfafdb",
+      "bytes": 25776,
+      "duration_ms": 4296,
+      "source": "data",
+      "meta": {
+        "text": "서진이 식탁 위에 올려 둔 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S01Q2",
+      "path": "recall_answer/S01Q2.mp3",
+      "sha256": "734cf72b8e54d5876a42de700108dbccecca06f118de184ec53efafa103f4ec8",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "할머니가 쓴 모자는 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S02",
+      "path": "recall_answer/S02.mp3",
+      "sha256": "5b25018607197fa393d7b80c3b370ddbdad1ea76dee07463e9f30590c46ef20f",
+      "bytes": 100080,
+      "duration_ms": 16680,
+      "source": "data",
+      "meta": {
+        "text": "하은은 금요일 저녁에 도서관에서 지아를 만났다. 둘은 먼저 카페에 가서 따뜻한 차를 마셨다. 그다음에는 영화관에 가서 영화를 봤다. 영화가 끝난 뒤 하은은 버스를 타고 집에 갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S02Q1",
+      "path": "recall_answer/S02Q1.mp3",
+      "sha256": "59dd986c3d315afdc4e549de2e683b3c6aa27380d127e665f2058906d300c8f8",
+      "bytes": 25056,
+      "duration_ms": 4176,
+      "source": "data",
+      "meta": {
+        "text": "하은이 도서관에서 만난 사람은 누구인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S02Q2",
+      "path": "recall_answer/S02Q2.mp3",
+      "sha256": "75f17920b6d0eb9824ec3a83c0c5af4a4de6b25d9925870b058d68d4b868abab",
+      "bytes": 24192,
+      "duration_ms": 4032,
+      "source": "data",
+      "meta": {
+        "text": "영화관에 가기 전에 간 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S03",
+      "path": "recall_answer/S03.mp3",
+      "sha256": "251874ced5059bfb19ab3dc21a6347ea4c480c9cb646ab2ef5bc4eba4402c24e",
+      "bytes": 98064,
+      "duration_ms": 16344,
+      "source": "data",
+      "meta": {
+        "text": "도현은 일요일 오후에 공원에서 친구 태오를 만났다. 태오는 갈색 강아지와 함께 왔다. 둘은 벤치에 앉아 샌드위치를 나눠 먹었다. 해가 지기 전에 도현은 먼저 집으로 돌아갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S03Q1",
+      "path": "recall_answer/S03Q1.mp3",
+      "sha256": "b87bb5bcda5a8982e3cda27ce9c65e9dc6cc8fac06b86356aadc3a28773f9ede",
+      "bytes": 18720,
+      "duration_ms": 3120,
+      "source": "data",
+      "meta": {
+        "text": "도현은 누구를 만났나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S03Q2",
+      "path": "recall_answer/S03Q2.mp3",
+      "sha256": "b803f3354e26c7674e811f43248e093e27ec87ecb86f5627256b05fc63912f72",
+      "bytes": 19440,
+      "duration_ms": 3240,
+      "source": "data",
+      "meta": {
+        "text": "강아지는 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S04",
+      "path": "recall_answer/S04.mp3",
+      "sha256": "b3679acf192ff698e8f2eb4b85042307a8100a69975f190349abba64058fa230",
+      "bytes": 84240,
+      "duration_ms": 14040,
+      "source": "data",
+      "meta": {
+        "text": "재민은 월요일 아침에 학교에 가기 전에 가방을 쌌다. 가방에는 공책 두 권과 연필 다섯 자루를 넣었다. 마지막으로 초록색 물병을 챙기고 집을 나섰다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S04Q1",
+      "path": "recall_answer/S04Q1.mp3",
+      "sha256": "454b5cbae06d8af587cbeab4cdc28edf353239d0621bb0f582a430583e5042a0",
+      "bytes": 19728,
+      "duration_ms": 3288,
+      "source": "data",
+      "meta": {
+        "text": "공책은 몇 권을 넣었나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S04Q2",
+      "path": "recall_answer/S04Q2.mp3",
+      "sha256": "f20e10cb17ab659966cbcccff1766fbde544cfc1388c79ec16399a4293e7b4f4",
+      "bytes": 19008,
+      "duration_ms": 3168,
+      "source": "data",
+      "meta": {
+        "text": "물병은 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S05",
+      "path": "recall_answer/S05.mp3",
+      "sha256": "dc2c0df9dac7cd50cfe3467f866755fe7cfac066c49ffd727b3d9c968c9233f7",
+      "bytes": 95328,
+      "duration_ms": 15888,
+      "source": "data",
+      "meta": {
+        "text": "소율은 수요일 점심에 학교 앞 식당에 갔다. 먼저 따뜻한 국수를 주문했고, 다 먹은 뒤에는 시원한 주스를 마셨다. 계산하고 나오는데 비가 내리기 시작해서 소율은 우산을 펼쳤다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S05Q1",
+      "path": "recall_answer/S05Q1.mp3",
+      "sha256": "48042d7375a57c419f84c8aead471182a72bcc19d8d52e2c5e7bb7a757714405",
+      "bytes": 27216,
+      "duration_ms": 4536,
+      "source": "data",
+      "meta": {
+        "text": "국수를 먹은 뒤에 소율이 마신 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S05Q2",
+      "path": "recall_answer/S05Q2.mp3",
+      "sha256": "86a8ae02c9d252d9334f1f8f5be993b79374e54b7f4c14e7abd69455b072d9fc",
+      "bytes": 23040,
+      "duration_ms": 3840,
+      "source": "data",
+      "meta": {
+        "text": "소율이 점심에 간 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_S01",
+      "path": "demo/recall_answer/DEMO_S01.mp3",
+      "sha256": "7ecaef9c9a6dc932173f56a8ce521c6255d1e6a0d53e22ba0c769f3808e57b60",
+      "bytes": 99360,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "하린은 일요일 오후에 도서관에 갔다. 도서관에서 초록색 표지의 동화책을 두 권 빌렸다. 돌아오는 길에 빵집에 들러 식빵을 하나 샀다. 집에 온 하린은 책을 침대 옆에 두었다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S01Q1",
+      "path": "demo/recall_answer/DEMO_S01Q1.mp3",
+      "sha256": "599bba54c28564e5213c14a4854f4ddc9f51432b9e7af84dbcc206fd0f30a27a",
+      "bytes": 24192,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "하린이 빵집에서 산 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S01Q2",
+      "path": "demo/recall_answer/DEMO_S01Q2.mp3",
+      "sha256": "e20d6230557131cb7876429d716fbfd05387011ca07810b9f3e8859aada338e3",
+      "bytes": 26784,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "하린이 빌린 동화책의 표지는 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S01Q3",
+      "path": "demo/recall_answer/DEMO_S01Q3.mp3",
+      "sha256": "55ebed8a52baf2fd11ace3eb1236fea65c46dc266d0ddaa1efd9e96fd5c15087",
+      "bytes": 22032,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "하린은 동화책을 몇 권 빌렸나요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S01Q4",
+      "path": "demo/recall_answer/DEMO_S01Q4.mp3",
+      "sha256": "37d6fd07974520ab61817dcdb4f11bdb932f5d08447f59c8dd7e69a9646ed6e1",
+      "bytes": 24912,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "하린이 도서관에 간 날은 무슨 요일인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S02",
+      "path": "demo/recall_answer/DEMO_S02.mp3",
+      "sha256": "b184b7f4ed91ed850f81d3e7bff8881e6953b5a983687a2ba74e6e53965000d7",
+      "bytes": 99504,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "준호는 금요일 저녁에 친구와 공원에서 만났다. 준호와 도윤은 빨간색 연을 함께 날렸다. 바람이 세게 불어서 연이 나무에 걸렸다. 준호는 긴 막대기로 연을 겨우 꺼냈다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S02Q1",
+      "path": "demo/recall_answer/DEMO_S02Q1.mp3",
+      "sha256": "16e813eb17f050374e3365583ac7c7438fd4d21c0374a4130476046bd65a80aa",
+      "bytes": 28944,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "준호가 공원에서 친구와 함께 날린 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S02Q2",
+      "path": "demo/recall_answer/DEMO_S02Q2.mp3",
+      "sha256": "42b2d2291b775b4979a2f095b029b9f0617d00e689d80e2415ce5b27c157cbb2",
+      "bytes": 17568,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "연은 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S02Q3",
+      "path": "demo/recall_answer/DEMO_S02Q3.mp3",
+      "sha256": "1b05dfeb3f67d9f8da9f754817b29bea2d208a2beca40be6fc5302427f6533c1",
+      "bytes": 21600,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "준호의 친구 이름은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S02Q4",
+      "path": "demo/recall_answer/DEMO_S02Q4.mp3",
+      "sha256": "f6c759e000fad96cab09c282d816e3f9a73cf06f0b99825b84dc7662fccd04e4",
+      "bytes": 22176,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "준호는 무엇으로 연을 꺼냈나요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S03",
+      "path": "demo/recall_answer/DEMO_S03.mp3",
+      "sha256": "20e1e3b65e214b8e5e96a79ba0eb1bdf59825d336bf042b52d5b2675775808ea",
+      "bytes": 95472,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "수아는 화요일 아침에 엄마와 꽃집에 갔다. 꽃집에서 노란색 장미를 다섯 송이 샀다. 수아는 꽃을 하얀 꽃병에 꽂았다. 그 꽃병은 거실 창가에 놓여 있다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S03Q1",
+      "path": "demo/recall_answer/DEMO_S03Q1.mp3",
+      "sha256": "88550ddbd02709072b27014d3cad0b8b9fb3e07e8b02a73a8829114ec736ae0f",
+      "bytes": 24480,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "수아가 꽃집에서 산 꽃은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S03Q2",
+      "path": "demo/recall_answer/DEMO_S03Q2.mp3",
+      "sha256": "1aacd37b97ade19b4513ef7b31da5f9e14297dd9126713c8d0e62830b9082565",
+      "bytes": 22320,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "수아가 산 장미는 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S03Q3",
+      "path": "demo/recall_answer/DEMO_S03Q3.mp3",
+      "sha256": "ddae56df5e7be53c947d21b2b3dea09a39f7e56bf713665b0eea40e7b156d0ed",
+      "bytes": 21456,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "수아는 장미를 몇 송이 샀나요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S03Q4",
+      "path": "demo/recall_answer/DEMO_S03Q4.mp3",
+      "sha256": "0b17814992dde29c19e171044603c581d6c699d4fc418c04e5c6169a06f713de",
+      "bytes": 19584,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "꽃병은 어디에 놓여 있나요?",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "NEXT_QUESTION",
+      "path": "demo/recall_answer/NEXT_QUESTION.mp3",
+      "sha256": "bdbc201e5031ea942c77d24c4746b341b39f4d27304d7900b3ec8878533f4439",
+      "bytes": 15984,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "다음 질문입니다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    }
+  ],
+  "collisions": [],
+  "unlisted_duplicates": []
+}

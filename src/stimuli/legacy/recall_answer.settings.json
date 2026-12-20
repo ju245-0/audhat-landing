@@ -1,0 +1,11 @@
+{
+  "_comment": "Step 7. Timing of 기억하고 답변하기 copied from legacy_python/activities/recall_answer/config.py: story signal 880 Hz, question signal 1320 Hz (160 ms), 1000 ms between story and first question, 10 s answer window that starts when the question has ended, 2 questions per story (drawn from the story's question pool). The second question is announced by the clip NEXT_QUESTION (\"다음 질문입니다.\"). Enter ends an answer early (legacy: Enter submits). betweenStoriesMs is an ASSUMPTION. There is NO practice (the legacy activity had none).",
+  "storyHz": 880,
+  "questionHz": 1320,
+  "beepMs": 160,
+  "gapStoryToQuestionMs": 1000,
+  "answerWindowS": 10,
+  "questionsPerStory": 2,
+  "betweenStoriesMs": 1000,
+  "settingsSource": "legacy_python/activities/recall_answer/config.py"
+}

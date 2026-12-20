@@ -1,0 +1,6 @@
+{
+  "_comment": "Default volume per activity (user decision, step 5 part 5): blocks x problems per block. Replaces the time-budget fit as the DEFAULT; activities not listed still use the fit. Capped by the stimulus pool size. User (step 5 part 11): cheongbaek 4 blocks of 15, shape 3 blocks of 12; song word = one song per block, as many blocks as there are songs (3 blocks). To swap the layout just swap the two numbers.",
+  "song_word": { "blocks": 3, "itemsPerBlock": 1 },
+  "cheongbaek_flags": { "blocks": 4, "itemsPerBlock": 15 },
+  "shape_direction_switch": { "blocks": 3, "itemsPerBlock": 12 }
+}

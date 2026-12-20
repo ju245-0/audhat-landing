@@ -1,0 +1,98 @@
+{
+ "cbf_bu": {
+  "text": "청기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_wd": {
+  "text": "백기 내리지 마",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_bd__wu": {
+  "text": "청기 내리고 백기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_bu__wd": {
+  "text": "청기 올리지 말고 백기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_wd": {
+  "text": "백기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_bd": {
+  "text": "청기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_wu": {
+  "text": "백기 올리지 마",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_wu": {
+  "text": "백기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_bu": {
+  "text": "청기 올리지 마",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_bd": {
+  "text": "청기 내리지 마",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_bu__wu": {
+  "text": "청기 올리고 백기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_bu__wu": {
+  "text": "청기 올리지 말고 백기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_bu__wd": {
+  "text": "청기 올리고 백기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_bd__wu": {
+  "text": "청기 내리지 말고 백기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_bd__wd": {
+  "text": "청기 내리고 백기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_bd__wd": {
+  "text": "청기 내리지 말고 백기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_wu__bu": {
+  "text": "백기 올리고 청기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_wu__bu": {
+  "text": "백기 올리지 말고 청기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_wu__bd": {
+  "text": "백기 올리고 청기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_wu__bd": {
+  "text": "백기 올리지 말고 청기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_wd__bu": {
+  "text": "백기 내리고 청기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_wd__bu": {
+  "text": "백기 내리지 말고 청기 올려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_wd__bd": {
+  "text": "백기 내리고 청기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "cbf_n_wd__bd": {
+  "text": "백기 내리지 말고 청기 내려",
+  "voice": "ko-KR-InJoonNeural"
+ }
+}

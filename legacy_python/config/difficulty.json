@@ -1,0 +1,415 @@
+{
+  "_comment": "v2 난이도. 모든 활동은 레벨 1~5를 가진다. 한 단계 오르면 정확히 한 축만 바뀐다(steps). 활동 도중에는 난이도가 바뀌지 않고, 레벨은 개인화 시점에만 바뀐다(개인화는 보류라 레벨 변경 함수는 만들되 호출하지 않는다). 모든 기록에 플레이한 난이도(preset 또는 level)를 적는다. L1~L5 표는 [TBD] 임시값이다(사용자 확정 전). 각 축의 element는 그 축이 주로 건드리는 요소(config/constructs.json의 id)이며 가중치 행렬과는 별개의 설명용 연결이다.",
+  "version": 1,
+  "levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "level_change_rule": {
+    "_comment": "[TBD] 개인화 시점에만 쓴다. 직전 기간의 활동 정확도 중앙값(0~1)이 up 이상이면 +1, down 이하이면 -1, 그 사이는 유지. 지금은 호출하지 않는다.",
+    "up_at_or_above": 0.8,
+    "down_at_or_below": 0.5,
+    "min_level": 1,
+    "max_level": 5
+  },
+  "default_preset": "v1_default",
+  "active": {
+    "dictation": {
+      "preset": "v1_default"
+    },
+    "recall_answer": {
+      "preset": "v1_default"
+    },
+    "song_word": {
+      "preset": "v1_default"
+    },
+    "voice_response": {
+      "preset": "v1_default"
+    },
+    "cheonggi_baekgi": {
+      "preset": "v1_default"
+    },
+    "cheongbaek_flags": {
+      "level": 1
+    },
+    "shape_direction_switch": {
+      "level": 1
+    },
+    "listening_in_noise": {
+      "level": 1
+    }
+  },
+  "activities": {
+    "dictation": {
+      "label": "받아 말하기",
+      "axes": [
+        {
+          "id": "words_per_sentence",
+          "label": "문장당 단어 수",
+          "element": "working_memory"
+        }
+      ],
+      "presets": {
+        "v1_default": {
+          "reproduces_v1": true,
+          "params": {
+            "words_per_sentence": "bank_mixed_3_to_9"
+          },
+          "note": "v1: 문제은행(data/question_bank.json)의 문장 20개(3~9단어, 문장 난이도 1~5)를 난이도 단계를 번갈아 가며 섞어 낸다. 어떤 단일 레벨과도 같지 않다."
+        }
+      },
+      "base": {
+        "words_per_sentence": 3
+      },
+      "steps": {
+        "2": {
+          "words_per_sentence": 4
+        },
+        "3": {
+          "words_per_sentence": 5
+        },
+        "4": {
+          "words_per_sentence": 6
+        },
+        "5": {
+          "words_per_sentence": 7
+        }
+      }
+    },
+    "recall_answer": {
+      "label": "기억하고 답변하기",
+      "axes": [
+        {
+          "id": "info_items",
+          "label": "정보 개수",
+          "element": "working_memory"
+        },
+        {
+          "id": "mid_passage_changes",
+          "label": "지문 중간 변경 횟수",
+          "element": "working_memory"
+        },
+        {
+          "id": "sentence_length",
+          "label": "문장 길이",
+          "element": "processing_speed"
+        }
+      ],
+      "presets": {
+        "v1_default": {
+          "reproduces_v1": true,
+          "params": {
+            "passages": "v1_bank_as_is"
+          },
+          "note": "v1: data/recall_answer 문제은행 그대로(지문 1 + 질문 2). v2의 새 지문은행(Phase 3)은 레벨표를 따른다."
+        }
+      },
+      "base": {
+        "info_items": 3,
+        "mid_passage_changes": 0,
+        "sentence_length": "short"
+      },
+      "sentence_length_eojeol": {
+        "short": [
+          6,
+          8
+        ],
+        "long": [
+          10,
+          12
+        ]
+      },
+      "steps": {
+        "2": {
+          "info_items": 4
+        },
+        "3": {
+          "mid_passage_changes": 1
+        },
+        "4": {
+          "sentence_length": "long"
+        },
+        "5": {
+          "mid_passage_changes": 2
+        }
+      }
+    },
+    "song_word": {
+      "label": "노래 속 단어 찾기",
+      "tbd": true,
+      "axes": [
+        {
+          "id": "target_words",
+          "label": "제시어 개수",
+          "element": "selective"
+        },
+        {
+          "id": "similar_words",
+          "label": "비슷한 소리 단어 수",
+          "element": "selective"
+        },
+        {
+          "id": "bpm",
+          "label": "BPM",
+          "element": "processing_speed"
+        }
+      ],
+      "presets": {
+        "v1_default": {
+          "reproduces_v1": true,
+          "params": {
+            "packs": "v1_pack_as_is",
+            "target_words": 1
+          },
+          "note": "v1: 노래 1곡 = 제시어 1개(음원 팩 그대로). 새 노래(Suno)는 사용자가 만든다."
+        }
+      },
+      "base": {
+        "target_words": 1,
+        "similar_words": 1,
+        "bpm": 90
+      },
+      "steps": {
+        "2": {
+          "similar_words": 2
+        },
+        "3": {
+          "bpm": 100
+        },
+        "4": {
+          "target_words": 2
+        },
+        "5": {
+          "bpm": 110
+        }
+      }
+    },
+    "voice_response": {
+      "label": "목소리 반응하기",
+      "tbd": true,
+      "axes": [
+        {
+          "id": "same_speaker_continuation",
+          "label": "같은 화자 이어 말하기 비율",
+          "element": "sustained"
+        },
+        {
+          "id": "conversation_sentences",
+          "label": "대화 길이(문장 수)",
+          "element": "sustained"
+        }
+      ],
+      "presets": {
+        "v1_default": {
+          "reproduces_v1": true,
+          "params": {
+            "scripts": "v1_scripts_as_is"
+          },
+          "note": "v1: data/voice_scripts.json의 대본 2개(화자 3명, 발화 12~14개)를 그대로 쓴다."
+        }
+      },
+      "base": {
+        "same_speaker_continuation": "few",
+        "conversation_sentences": 12
+      },
+      "steps": {
+        "2": {
+          "same_speaker_continuation": "many"
+        },
+        "3": {
+          "conversation_sentences": 14
+        },
+        "4": {
+          "conversation_sentences": 16
+        },
+        "5": {
+          "conversation_sentences": 18
+        }
+      }
+    },
+    "cheonggi_baekgi": {
+      "label": "지시키 누르기",
+      "generator_accepts_level_params": false,
+      "generator_note": "v1 생성기는 미리 만든 문항 풀(manifest)에서 블록 구성 규칙(지시 2~3개, 횟수 1~3, 부정 최대 1~2개)으로 뽑는다. 레벨 표의 지시 4개(L5)는 풀에 없고 문항을 레벨별로 받는 매개변수도 없다. 그래서 이 표는 config에만 두고 활동 코드는 바꾸지 않는다. 기본 동작은 v1과 같다.",
+      "axes": [
+        {
+          "id": "num_instructions",
+          "label": "지시 개수",
+          "element": "working_memory"
+        },
+        {
+          "id": "max_count",
+          "label": "최대 횟수",
+          "element": "working_memory"
+        },
+        {
+          "id": "negation",
+          "label": "부정 지시 포함",
+          "element": "inhibition"
+        }
+      ],
+      "presets": {
+        "v1_default": {
+          "reproduces_v1": true,
+          "params": {
+            "num_instructions": [
+              2,
+              3
+            ],
+            "max_count": 3,
+            "negation_per_item": "1~2 (지시 2개면 최대 1, 3개면 최대 2; 긍정 지시 항상 1개 이상)"
+          },
+          "note": "v1 동작 그대로. 레벨 표의 어느 한 레벨과도 같지 않다(지시 2~3개 혼합, 횟수 1~3, 부정 1~2개)."
+        }
+      },
+      "base": {
+        "num_instructions": 2,
+        "max_count": 2,
+        "negation": false
+      },
+      "steps": {
+        "2": {
+          "num_instructions": 3
+        },
+        "3": {
+          "max_count": 3
+        },
+        "4": {
+          "negation": true
+        },
+        "5": {
+          "num_instructions": 4
+        }
+      }
+    },
+    "cheongbaek_flags": {
+      "label": "청기백기",
+      "tbd": false,
+      "new_activity": true,
+      "axes": [
+        {
+          "id": "negation_ratio",
+          "label": "부정 지시 비율(부정+동작, 순수 부정)",
+          "element": "inhibition"
+        },
+        {
+          "id": "compound_ratio",
+          "label": "복합 지시 비율",
+          "element": "working_memory"
+        },
+        {
+          "id": "interval_s",
+          "label": "지시 간격(초)",
+          "element": "processing_speed"
+        }
+      ],
+      "presets": {},
+      "base": {
+        "negation_ratio": 0.15,
+        "compound_ratio": 0.0,
+        "interval_s": 4.0
+      },
+      "steps": {
+        "2": {
+          "negation_ratio": 0.25
+        },
+        "3": {
+          "compound_ratio": 0.2
+        },
+        "4": {
+          "interval_s": 3.0
+        },
+        "5": {
+          "interval_s": 2.5
+        }
+      }
+    },
+    "shape_direction_switch": {
+      "label": "모양 방향 바꾸기",
+      "tbd": false,
+      "new_activity": true,
+      "axes": [
+        {
+          "id": "prep_s",
+          "label": "준비 시간(초): 단서 뒤 자극 전",
+          "element": "switching"
+        },
+        {
+          "id": "cue_interval",
+          "label": "단서 간격 예측 가능성(fixed4 = 단서마다 4문항, random2_5 = 2~5문항 무작위)",
+          "element": "switching"
+        },
+        {
+          "id": "iti_s",
+          "label": "시행 간 간격(초)",
+          "element": "processing_speed"
+        }
+      ],
+      "presets": {},
+      "base": {
+        "prep_s": 1.5,
+        "cue_interval": "fixed4",
+        "iti_s": 3.0
+      },
+      "steps": {
+        "2": {
+          "prep_s": 1.0
+        },
+        "3": {
+          "cue_interval": "random2_5"
+        },
+        "4": {
+          "prep_s": 0.6
+        },
+        "5": {
+          "iti_s": 2.5
+        }
+      }
+    },
+    "listening_in_noise": {
+      "label": "소음 속 듣기",
+      "tbd": false,
+      "new_activity": true,
+      "fixed_params": {
+        "info_items": 4,
+        "mid_passage_changes": 1,
+        "sentence_length": "short",
+        "_note": "지문 난이도는 고정(기억하고 답변하기 L3 구조). 소음만 레벨로 바뀐다."
+      },
+      "axes": [
+        {
+          "id": "talkers",
+          "label": "동시에 말하는 소음 화자 수",
+          "element": "selective"
+        },
+        {
+          "id": "snr_db",
+          "label": "지문 대 소음 음량 차(dB, 낮을수록 어렵다)",
+          "element": "selective"
+        }
+      ],
+      "presets": {},
+      "base": {
+        "talkers": 2,
+        "snr_db": 10
+      },
+      "steps": {
+        "2": {
+          "talkers": 4
+        },
+        "3": {
+          "snr_db": 5
+        },
+        "4": {
+          "snr_db": 0
+        },
+        "5": {
+          "talkers": 6
+        }
+      }
+    }
+  }
+}

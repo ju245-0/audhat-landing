@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 5 part 10 (user feedback): the correct response is accepted over a longer time. ASSUMPTION (about 2x): HIT window end 800 ms -> 1600 ms, LAT tolerance 700 ms -> 1400 ms. PROVISIONAL. A window still never reaches past the next target time minus nextTargetMarginMs (src/activities/songWord/tagging.js windowsOf).",
+  "windows": { "hitEndMs": 1600, "lateToleranceMs": 1400 }
+}

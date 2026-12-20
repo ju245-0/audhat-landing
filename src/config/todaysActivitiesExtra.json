@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 5 part 3: activities ADDED to the stub list in todaysActivities.json (that file is left as it was). ASSUMPTION: song_word, now that its three songs are cleared. The legacy planner picks 3 of 5 per day; that rule belongs to the real personalization and is not copied.",
+  "add": ["song_word"]
+}

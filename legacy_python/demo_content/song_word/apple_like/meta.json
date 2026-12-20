@@ -1,0 +1,11 @@
+{
+  "pack_id": "apple_like",
+  "version": "1",
+  "title": "사과처럼",
+  "audio_file": "사과처럼.mp3",
+  "timing_file": "timing.json",
+  "duration_ms": 53960,
+  "target_word": "사과",
+  "actual_count": 6,
+  "verified": true
+}

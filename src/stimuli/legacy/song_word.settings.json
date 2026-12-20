@@ -1,0 +1,10 @@
+{
+  "provenance": {
+    "copiedFrom": "legacy_python/src/config/scoring.json (song_word) and activities/song_word/pack.py",
+    "provisional": true,
+    "note": "Values copied from the legacy app (the response window is marked temporary there). PROVISIONAL: passed into the activity as a settings object."
+  },
+  "windows": { "hitEndMs": 800, "lateToleranceMs": 700, "nextTargetMarginMs": 200 },
+  "leadInMs": 800,
+  "betweenSongsS": 3
+}

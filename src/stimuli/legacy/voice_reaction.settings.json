@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "copiedFrom": "legacy_python/activities/voice_reaction/config.py + src/config/scoring.json (voice_react)",
+    "provisional": true,
+    "note": "Values copied from the legacy app. PROVISIONAL: they are passed into the activity as a settings object, never hard-coded in logic."
+  },
+  "gapMs": 500,
+  "betweenProblemsS": 5,
+  "voicePool": ["ko-KR-SunHiNeural", "ko-KR-InJoonNeural", "ko-KR-HyunsuMultilingualNeural"],
+  "windows": { "hitEndMs": 800, "lateEndMs": 1300, "nextUtteranceMarginMs": 200, "earlySuspectMs": 150, "duplicatePressMs": 1 }
+}

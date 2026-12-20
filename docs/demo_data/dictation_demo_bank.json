@@ -1,0 +1,1855 @@
+{
+ "demo": [
+  {
+   "sentence_id": "DEMO_D01",
+   "text": "빨간 사과가 떨어졌다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "빨간",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "사과가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "떨어졌다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D02",
+   "text": "작은 토끼가 풀을 먹는다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "작은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "토끼가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "풀을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "먹는다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D03",
+   "text": "누나가 방에서 조용히 그림을 그린다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "누나가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "방에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "조용히",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "그림을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "그린다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D04",
+   "text": "비 오는 날 우산을 쓰고 학교에 갔다.",
+   "word_count": 7,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "비",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "오는",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "날",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "우산을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "쓰고",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "학교에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "갔다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D05",
+   "text": "추운 겨울 아침에 아빠가 따뜻한 죽을 끓여 주셨다.",
+   "word_count": 8,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "추운",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "겨울",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "아침에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "아빠가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "따뜻한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "죽을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "끓여",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "주셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D06",
+   "text": "아기가 방긋 웃는다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "아기가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "방긋",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "웃는다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D07",
+   "text": "할머니가 따뜻한 차를 마신다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "할머니가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "따뜻한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "차를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "마신다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D08",
+   "text": "아저씨가 시장에서 싱싱한 생선을 팔았다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "아저씨가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "시장에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "싱싱한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "생선을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "팔았다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D09",
+   "text": "노란 버스가 학교 앞에 천천히 멈춰 섰다.",
+   "word_count": 7,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "노란",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "버스가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "학교",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "앞에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "천천히",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "멈춰",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "섰다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D10",
+   "text": "시장 골목에서 할머니가 빨간 사과를 한 봉지 사셨다.",
+   "word_count": 8,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "시장",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "골목에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "할머니가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "빨간",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "사과를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "봉지",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "사셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D11",
+   "text": "하얀 눈이 내린다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "하얀",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "눈이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "내린다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D12",
+   "text": "어린 아이들이 운동장에서 뛴다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "어린",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "아이들이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "운동장에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "뛴다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D13",
+   "text": "어머니가 부엌에서 맛있는 국을 끓이신다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "어머니가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "부엌에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "맛있는",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "국을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "끓이신다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D14",
+   "text": "도서관에서 조용히 책을 읽던 아이가 갑자기 일어났다.",
+   "word_count": 7,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "도서관에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "조용히",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "책을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "읽던",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "아이가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "갑자기",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "일어났다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D15",
+   "text": "가을 단풍이 곱게 물든 산길을 가족과 함께 걸었다.",
+   "word_count": 8,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "가을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "단풍이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "곱게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "물든",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "산길을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "가족과",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "함께",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "걸었다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D16",
+   "text": "친구가 공을 찬다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "친구가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "공을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "찬다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D17",
+   "text": "아빠가 새 신발을 샀다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "아빠가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "새",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "신발을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "샀다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D18",
+   "text": "친구들과 함께 공원에서 연을 날렸다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "친구들과",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "함께",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "공원에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "연을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "날렸다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D19",
+   "text": "선생님이 아이들에게 새로 나온 동화책을 읽어 주셨다.",
+   "word_count": 7,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "선생님이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "아이들에게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "새로",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "나온",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "동화책을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "읽어",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "주셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D20",
+   "text": "어제 저녁에 동생과 함께 마트에서 우유와 빵을 샀다.",
+   "word_count": 8,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "어제",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "저녁에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "동생과",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "함께",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "마트에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "우유와",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "빵을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "샀다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D21",
+   "text": "엄마가 밥을 짓는다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "엄마가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "밥을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "짓는다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D22",
+   "text": "따뜻한 햇살이 창문으로 들어온다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "따뜻한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "햇살이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "창문으로",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "들어온다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D23",
+   "text": "동생이 새로 산 가방을 메고 나갔다.",
+   "word_count": 6,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "동생이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "새로",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "산",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "가방을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "메고",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "나갔다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D24",
+   "text": "눈이 오는 날 아이들이 마당에서 뛰어놀았다.",
+   "word_count": 6,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "눈이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "오는",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "날",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "아이들이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "마당에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "뛰어놀았다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D25",
+   "text": "키 큰 아저씨가 높은 나무 위의 고양이를 조심스럽게 안았다.",
+   "word_count": 9,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "키",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "큰",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "아저씨가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "높은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "나무",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "위의",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "고양이를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "조심스럽게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w9",
+     "surface_form": "안았다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D26",
+   "text": "새가 하늘을 난다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "새가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "하늘을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "난다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D27",
+   "text": "우리 반이 노래를 부른다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "우리",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "반이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "노래를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "부른다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D28",
+   "text": "할아버지가 마당에 작은 꽃을 심으셨다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "할아버지가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "마당에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "작은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "꽃을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "심으셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D29",
+   "text": "저녁에 아버지가 시장에서 싱싱한 과일을 사 오셨다.",
+   "word_count": 7,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "저녁에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "아버지가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "시장에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "싱싱한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "과일을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "사",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "오셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D30",
+   "text": "토요일 아침마다 우리 가족은 동네 공원에서 가볍게 달린다.",
+   "word_count": 8,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "토요일",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "아침마다",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "우리",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "가족은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "동네",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "공원에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "가볍게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "달린다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D31",
+   "text": "동생이 책을 읽는다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "동생이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "책을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "읽는다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D32",
+   "text": "큰 배가 바다를 건넌다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "큰",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "배가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "바다를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "건넌다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D33",
+   "text": "저녁 늦게 아빠가 집으로 돌아오셨다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "저녁",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "늦게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "아빠가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "집으로",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "돌아오셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D34",
+   "text": "토요일 아침마다 우리 가족은 공원에서 달린다.",
+   "word_count": 6,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "토요일",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "아침마다",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "우리",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "가족은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "공원에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "달린다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D35",
+   "text": "눈이 많이 내린 날 아이들은 마당에서 커다란 눈사람을 만들었다.",
+   "word_count": 9,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "눈이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "많이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "내린",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "날",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "아이들은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "마당에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "커다란",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "눈사람을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w9",
+     "surface_form": "만들었다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D36",
+   "text": "고양이가 살금살금 걷는다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "고양이가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "살금살금",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "걷는다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D37",
+   "text": "선생님이 칠판에 글씨를 쓰셨다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "선생님이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "칠판에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "글씨를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "쓰셨다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D38",
+   "text": "아이들이 놀이터에서 신나게 미끄럼틀을 탄다.",
+   "word_count": 5,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "아이들이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "놀이터에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "신나게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "미끄럼틀을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "탄다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D39",
+   "text": "비가 그친 뒤 하늘에 무지개가 떴다.",
+   "word_count": 6,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "비가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "그친",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "뒤",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "하늘에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "무지개가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "떴다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D40",
+   "text": "비가 그친 뒤 하늘에는 일곱 빛깔 무지개가 선명하게 떠올랐다.",
+   "word_count": 9,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "비가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "그친",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "뒤",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "하늘에는",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "일곱",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "빛깔",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "무지개가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "선명하게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w9",
+     "surface_form": "떠올랐다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D41",
+   "text": "바람이 솔솔 분다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "바람이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "솔솔",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "분다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D42",
+   "text": "형이 빠르게 자전거를 탄다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "형이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "빠르게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "자전거를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "탄다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D43",
+   "text": "우리 가족은 주말마다 근처 산에 오른다.",
+   "word_count": 6,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "우리",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "가족은",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "주말마다",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "근처",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "산에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "오른다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D44",
+   "text": "할머니 댁 마당에 노란 국화가 활짝 피었다.",
+   "word_count": 7,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "할머니",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "댁",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "마당에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "노란",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "국화가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "활짝",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "피었다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D45",
+   "text": "오랜만에 만난 친구와 카페에서 따뜻한 차를 마시며 즐겁게 이야기했다.",
+   "word_count": 9,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "오랜만에",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "만난",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "친구와",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "카페에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "따뜻한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "차를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "마시며",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "즐겁게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w9",
+     "surface_form": "이야기했다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D46",
+   "text": "달이 높이 떴다.",
+   "word_count": 3,
+   "difficulty_level": 1,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "달이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "높이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "떴다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D47",
+   "text": "하얀 오리가 연못에서 헤엄친다.",
+   "word_count": 4,
+   "difficulty_level": 2,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "하얀",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "오리가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "연못에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "헤엄친다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D48",
+   "text": "수영장에서 친구가 물장구를 치며 크게 웃었다.",
+   "word_count": 6,
+   "difficulty_level": 3,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "수영장에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "친구가",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "물장구를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "치며",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "크게",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "웃었다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D49",
+   "text": "친구와 카페에서 따뜻한 차를 마시며 이야기했다.",
+   "word_count": 6,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "친구와",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "카페에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "따뜻한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "차를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "마시며",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "이야기했다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D50",
+   "text": "방학 동안 동생과 함께 바닷가에서 조개를 줍고 모래성을 쌓았다.",
+   "word_count": 9,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "방학",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "동안",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "동생과",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "함께",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "바닷가에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "조개를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "줍고",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w8",
+     "surface_form": "모래성을",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w9",
+     "surface_form": "쌓았다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D51",
+   "text": "방학 동안 동생과 바닷가에서 조개를 주웠다.",
+   "word_count": 6,
+   "difficulty_level": 4,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "방학",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "동안",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "동생과",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "바닷가에서",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "조개를",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "주웠다",
+     "pos_role": "head_verb"
+    }
+   ]
+  },
+  {
+   "sentence_id": "DEMO_D52",
+   "text": "새로 이사한 집 창문으로 푸른 산이 보였다.",
+   "word_count": 7,
+   "difficulty_level": 5,
+   "words": [
+    {
+     "word_id": "w1",
+     "surface_form": "새로",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w2",
+     "surface_form": "이사한",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w3",
+     "surface_form": "집",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w4",
+     "surface_form": "창문으로",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w5",
+     "surface_form": "푸른",
+     "pos_role": "modifier"
+    },
+    {
+     "word_id": "w6",
+     "surface_form": "산이",
+     "pos_role": "head_noun"
+    },
+    {
+     "word_id": "w7",
+     "surface_form": "보였다",
+     "pos_role": "head_verb"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "_comment": "Step 5 part 4 (user decision): check mode ALSO has the participation rating, the daily evaluation and the result card, like regular mode. Laid over flowBehaviors.json key by key (src/flow/sessionFlow.js); flowBehaviors.json itself is unchanged.",
+  "modes": {
+    "check": { "participationRating": true, "dailyEvaluation": true, "resultsScreen": true }
+  }
+}

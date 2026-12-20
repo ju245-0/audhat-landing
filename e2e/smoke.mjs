@@ -1,0 +1,13 @@
+import { ensureServer, launch, newPage, Findings, enterMode, pickInSettings, autopilot, records, shot, exists } from './lib.mjs';
+const server = await ensureServer();
+const f = new Findings();
+const { browser, context } = await launch();
+const page = await newPage(context, f, 'smoke');
+await enterMode(page, '0000');
+await pickInSettings(page, process.argv[2] ?? 'instruction_key');
+const ok = await autopilot(page, { done: async () => (await exists(page, '.start')) && !(await exists(page, '.settings')), timeoutMs: 120000, onScreen: async (c) => { console.log('screen', c); } });
+console.log('done', ok);
+console.log((await records(page)).map((r) => `${r.kind} ${r.activityId} ${r.mode} ${r.data?.status}`));
+console.log(f.list);
+await shot(page, 'smoke');
+await browser.close(); server.stop();

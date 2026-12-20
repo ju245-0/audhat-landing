@@ -1,0 +1,23 @@
+{
+  "_comment": "v2 청각 요소 체계. MAIN 5개 + 보조 구인 1개. 이름은 UI·리포트·상담가·config 어디서나 이 이름을 쓴다. 요소 id는 내부 키다.",
+  "version": 1,
+  "elements": [
+    {"id": "selective", "name": "청각적 선택적 주의력", "tier": "main", "category": null},
+    {"id": "sustained", "name": "청각적 지속적 주의력", "tier": "main", "category": null},
+    {"id": "switching", "name": "청각적 전환 주의력", "tier": "main", "category": null},
+    {"id": "inhibition", "name": "청각 기반 억제력", "tier": "main", "category": "주의 통제",
+     "definition": "청각 자극·지시에 대한 키 반응을 보류하는 능력. 소리를 억누르는 것을 뜻하지 않는다."},
+    {"id": "working_memory", "name": "청각적 작업기억력", "tier": "main", "category": "주의 속 정보 유지"},
+    {"id": "processing_speed", "name": "정보처리속도", "tier": "supporting", "category": null,
+     "definition": "보조 구인. 어느 한 MAIN 요소에도 속하지 않고 모든 활동을 가로지른다."}
+  ],
+  "tier_labels": {"main": "MAIN 요소", "supporting": "보조 구인"},
+  "wm_labels": [
+    {"id": "phonological_loop", "name": "음운 루프"},
+    {"id": "episodic_buffer", "name": "일화적 완충기"},
+    {"id": "central_executive", "name": "중앙집행기"}
+  ],
+  "wm_label_assignments": {},
+  "wm_label_assignments_comment": "지표·오류에 붙이는 선택 라벨(요소가 아님, 점수 없음). 키 형식 '<activity>/<error:CODE 또는 indicator:id>' -> wm_labels의 id. 지금은 비어 있다.",
+  "unset_label": "가중치 미설정"
+}

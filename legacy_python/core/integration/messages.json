@@ -1,0 +1,21 @@
+{
+  "_comment": "청소년 대상 톤의 문구 카탈로그([가정] 문구, 검토 필요). 활동별 키가 없으면 default를 쓴다. start/end에서는 {display_name}(이름)과 {display_name_obj}(이름 + 을/를 자동 선택)를 쓴다. block_feedback의 {count}는 그 블록의 문항 수. 전부 [가정] 문구.",
+  "default": {
+    "start": "{display_name_obj} 시작할게요.",
+    "end": "{display_name_obj} 마쳤습니다. 수고하셨습니다.",
+    "block_feedback": [
+      "{count}문제를 완료했습니다. 잘하고 있습니다.",
+      "{count}문제를 마쳤습니다. 계속해봐요.",
+      "지금까지 {count}문제를 완료했습니다. 훌륭합니다."
+    ],
+    "invalid_notice": "이번 문제는 기록되지 않았어요. 다음으로 넘어갈게요."
+  },
+  "dictation": {},
+  "recall_answer": {},
+  "cheonggi_baekgi": {},
+  "voice_response": {},
+  "song_word": {},
+  "cheongbaek_flags": {},
+  "shape_direction_switch": {},
+  "listening_in_noise": {}
+}

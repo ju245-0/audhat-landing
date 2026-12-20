@@ -1,0 +1,4 @@
+{
+  "_comment": "PROVISIONAL demo weights for the activity score on the result card. NOT confirmed, NOT real config. Used only when activityScoreFlags.json has useProvisionalActivityScoreWeights = true. Correct tags weigh 1, LAT 0.5, every other error tag 0.",
+  "tagWeights": { "HIT": 1, "COR": 1, "CRJ": 1, "LAT": 0.5 }
+}

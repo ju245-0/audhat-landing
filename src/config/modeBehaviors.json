@@ -1,0 +1,32 @@
+{
+  "_comment": "One small flag per behavior and mode. NOT a copy of the legacy scoring.json test_mode block. Change a flag here and the behavior follows.",
+  "extraTrialsOnPreference": 0,
+  "_extraTrialsOnPreference": "How many extra problems the activity the participant chose ('most liked today') gets. Legacy adds none (PREFERENCE_ADJUSTS_VOLUME = False), so 0. No other logic is attached.",
+  "instructionKeyExample": { "demo": true, "test": false, "regular": false, "check": false },
+  "_instructionKeyExample": "Config only for the later instruction-key example (shown in demo mode only). Nothing uses it yet. 'check: false' is an ASSUMPTION.",
+  "personalizationStub": { "todaysActivities": ["voice_reaction"] },
+  "_personalizationStub": "What the stub personalization returns for 'today's activities' until the real system exists. ASSUMPTION: only the one finished activity.",
+  "modes": {
+    "regular": {
+      "settingsScreen": false, "skipButton": false, "recordsPanel": false, "abortAllowed": false,
+      "judgmentPanel": false, "checkNotes": false, "singleActivityPicker": false, "participantCode": true,
+      "banner": "none"
+    },
+    "test": {
+      "settingsScreen": true, "skipButton": true, "recordsPanel": true, "abortAllowed": true,
+      "judgmentPanel": false, "checkNotes": false, "singleActivityPicker": false, "participantCode": false,
+      "banner": "full"
+    },
+    "demo": {
+      "settingsScreen": true, "skipButton": true, "recordsPanel": true, "abortAllowed": true,
+      "judgmentPanel": false, "checkNotes": false, "singleActivityPicker": false, "participantCode": false,
+      "banner": "corner"
+    },
+    "check": {
+      "_comment": "Step 5 part 7 (user decision): in check mode the skip button and the records panel are ON too (test mode = test, demo and check). Abort is allowed.",
+      "settingsScreen": false, "skipButton": true, "recordsPanel": true, "abortAllowed": true,
+      "judgmentPanel": true, "checkNotes": true, "singleActivityPicker": true, "participantCode": false,
+      "banner": "none"
+    }
+  }
+}

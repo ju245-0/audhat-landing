@@ -1,0 +1,10 @@
+{
+ "n": 152,
+ "old_mean_ms": 6249.631578947368,
+ "new_mean_ms": 6411.631578947368,
+ "mean_diff_ms": 162.0,
+ "min_diff_ms": -48.0,
+ "max_diff_ms": 336.0,
+ "old_max_ms": 7200.0,
+ "new_max_ms": 7464.0
+}

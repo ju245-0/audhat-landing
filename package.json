@@ -1,0 +1,50 @@
+{
+  "name": "audhat-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:demo": "vite build --mode demo --outDir dist-demo",
+    "demo:deploy": "npm run build:demo && npm run worker:build && wrangler deploy -c wrangler.demo.toml",
+    "test": "vitest run",
+    "e2e": "node e2e/run.mjs",
+    "server:build": "vite build --config vite.server.config.js",
+    "server:start": "node dist-server/index.js",
+    "server:create-admin": "node dist-server/createAdmin.js",
+    "server:backup": "node dist-server/backup.js",
+    "server:seed-dev": "vite build --config vite.seed.config.js --logLevel error && node dist-seed/cli.js",
+    "server:start-dev": "node tools/startDevServer.mjs",
+    "check:dev-entry": "node tools/checkNoDevEntry.mjs dist",
+    "d1:migrations": "node tools/d1/buildMigrations.js",
+    "d1:migrations:check": "node tools/d1/buildMigrations.js --check",
+    "d1:validators": "node tools/d1/buildValidators.js",
+    "d1:validators:check": "node tools/d1/buildValidators.js --check",
+    "test:worker-target": "node tools/runWorkerTarget.mjs",
+    "worker:build": "vite build --config vite.worker.config.js",
+    "d1:check": "node tools/d1/buildMigrations.js --check && node tools/d1/buildValidators.js --check && node tools/d1/buildStatic.js --check",
+    "d1:create-admin": "node tools/d1/createAdmin.mjs",
+    "d1:static": "node tools/d1/buildStatic.js",
+    "d1:backup": "node tools/d1/backup.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "fake-indexeddb": "^6.2.8",
+    "hono": "^5.0.3",
+    "jsdom": "^31.0.1",
+    "miniflare": "^4.20260730.0",
+    "playwright": "^1.65.1",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.8"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

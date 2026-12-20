@@ -1,0 +1,19 @@
+{
+  "_comment": "Time-budget values laid OVER src/config/activityTimeBudget.json by src/activities/budgetConfig.js (per activity, key by key). Step 5 part 2: intro / practice of three activities (all ASSUMPTIONS). Step 5 part 3: blockRewardS and evaluationS for the five finished activities. The legacy app has NO time values for these screens (its voice is TTS and the clip length is not stored), so they are DERIVED from legacy facts: the block-end screen speaks one reward message of 23-30 syllables (mean 26.8) and the 계속하기 button stays disabled until the voice ends; at an ordinary Korean TTS speed of about 5 syllables per second that is about 5.4 s, plus about 1.6 s to click = 7 s. The activity evaluation is the activity end message ('{A} 활동을 마쳤습니다. 수고하셨습니다.', about 22 syllables = 4.4 s, spoken on the last block-end screen instead of a reward) plus the participation rating (read the question, tap one of five faces, press 다음; about 6.6 s) = 11 s. The syllable speed and the click times are ASSUMPTIONS. The once-per-day screens (daily evaluation, all-done, result cards) are not part of any single activity and are NOT counted.",
+  "activities": {
+    "voice_reaction": { "blockRewardS": 7, "evaluationS": 11 },
+    "instruction_key": {
+      "_comment": "introS 45: guide text with the Space / Enter rules. practiceS 30 = 2 practice sentences (about 13 s each) + a little time.",
+      "introS": 45, "practiceS": 30, "blockRewardS": 7, "evaluationS": 11
+    },
+    "cheongbaek_flags": {
+      "_comment": "introS 45: guide text + pad help. practiceS 25: 4 practice instructions at the 4 s interval + 1.5 s lead-in + reading the answers.",
+      "introS": 45, "practiceS": 25, "blockRewardS": 7, "evaluationS": 11
+    },
+    "shape_direction_switch": {
+      "_comment": "introS 50: longer rule explanation. practiceS 80: 12 practice trials (about 5.6 s each incl. cues) + reading the answers.",
+      "introS": 50, "practiceS": 80, "blockRewardS": 7, "evaluationS": 11
+    },
+    "song_word": { "blockRewardS": 7, "evaluationS": 11 }
+  }
+}

@@ -1,0 +1,744 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body><title>AUDHAT 기록 검증</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+/* Layout: 활동 탭 → 입력 → 자동 분류 → 점수 → 저장. 넓은 화면에서는 입력과 결과를 두 열로 나눈다 */
+:root {
+  --bg: #f3f6f7;
+  --surface: #ffffff;
+  --surface-2: #eaf0f2;
+  --ink: #17262e;
+  --muted: #5b6d77;
+  --line: #d3dde2;
+  --accent: #0d6b72;
+  --accent-ink: #ffffff;
+  --ok: #1d7a46; --ok-bg: #e1f3e8;
+  --err: #b3321f; --err-bg: #fbe5e0;
+  --late: #8a5a00; --late-bg: #fbefd0;
+  --excl: #4f5f69; --excl-bg: #e3e9ec;
+  --font: "IBM Plex Sans KR", system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1a20; --surface: #16252d; --surface-2: #1d303a; --ink: #e4edf1; --muted: #93a6b1; --line: #2c424d;
+  --accent: #5cc3c9; --accent-ink: #082126;
+  --ok: #6fd39a; --ok-bg: #173a29; --err: #ff9a88; --err-bg: #4a211b; --late: #f1c261; --late-bg: #46361a; --excl: #a9bac3; --excl-bg: #26373f;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0f1a20; --surface: #16252d; --surface-2: #1d303a; --ink: #e4edf1; --muted: #93a6b1; --line: #2c424d;
+  --accent: #5cc3c9; --accent-ink: #082126;
+  --ok: #6fd39a; --ok-bg: #173a29; --err: #ff9a88; --err-bg: #4a211b; --late: #f1c261; --late-bg: #46361a; --excl: #a9bac3; --excl-bg: #26373f;
+  color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 14px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 48px; }
+.wrap { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+h1 { font-size: 22px; font-weight: 600; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-size: 15px; font-weight: 600; margin: 0 0 10px; }
+h3 { font-size: 12px; font-weight: 600; margin: 0 0 6px; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+p { margin: 0; }
+.top { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; }
+.top .sub { color: var(--muted); max-width: 70ch; margin-top: 4px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pill { font-family: var(--mono); font-size: 12px; padding: 2px 8px; border-radius: 99px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.tab { font: inherit; font-weight: 500; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.tab small { display: block; font-weight: 400; color: var(--muted); font-size: 11px; }
+.tab[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.tab[aria-selected="true"] small { color: inherit; opacity: 0.85; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 18px; align-items: start; }
+@media (max-width: 960px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.col { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; min-width: 0; }
+.hint { color: var(--muted); font-size: 12.5px; margin-bottom: 10px; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 10px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); font-weight: 500; }
+input[type="number"], input[type="text"], select, textarea { font: inherit; font-family: var(--mono); font-size: 13px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; width: 100%; min-width: 0; }
+textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+.btn { font: inherit; font-weight: 500; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.btn.small { padding: 3px 9px; font-size: 12px; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { display: inline-block; font-family: var(--mono); font-size: 12px; font-weight: 500; padding: 1px 7px; border-radius: 5px; white-space: nowrap; }
+.chip.ok { background: var(--ok-bg); color: var(--ok); } .chip.err { background: var(--err-bg); color: var(--err); }
+.chip.late { background: var(--late-bg); color: var(--late); } .chip.excl { background: var(--excl-bg); color: var(--excl); }
+.scroll { overflow-x: auto; max-width: 100%; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 11.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+td.mono { font-family: var(--mono); font-size: 12.5px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+.kpi { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; }
+.kpi .v { font-family: var(--mono); font-size: 24px; font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.kpi .l { font-size: 12px; color: var(--muted); }
+.bar { height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; min-width: 80px; }
+.bar > i { display: block; height: 100%; background: var(--accent); }
+.note { padding: 8px 12px; border-radius: 8px; background: var(--late-bg); color: var(--late); font-size: 13px; }
+.note.bad { background: var(--err-bg); color: var(--err); }
+.counts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
+.counts b { font-family: var(--mono); font-weight: 500; }
+details summary { cursor: pointer; font-weight: 500; }
+details[open] summary { margin-bottom: 8px; }
+.muted { color: var(--muted); }
+.del { text-decoration: line-through; color: var(--muted); }
+select[data-k] { min-width: 150px; }
+pre { margin: 0; white-space: pre-wrap; word-break: break-all; font-family: var(--mono); font-size: 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px; max-height: 220px; overflow: auto; }
+@media (prefers-reduced-motion: no-preference) { .bar > i { transition: width .2s; } }
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>AUDHAT 기록 검증</h1>
+      <p class="sub">활동 원자료를 넣으면 오류를 자동으로 분류하고, 현재 config 값으로 활동 점수와 요소별 점수를 계산합니다. 점수 규칙을 바꿔 가며 확인하는 개발용 화면이며, 진단이나 치료 효과를 보여 주지 않습니다.</p>
+    </div>
+    <div class="meta">
+      <span class="pill" id="cfgver"></span>
+      <label style="flex-direction:row;align-items:center;gap:6px;color:var(--ink)"><input type="checkbox" id="testflag"> 테스트 세션 (주간 집계 제외)</label>
+    </div>
+  </div>
+
+  <div class="tabs" role="tablist" id="tabs"></div>
+
+  <div class="grid">
+    <div class="col">
+      <section class="card">
+        <h2>1. 원자료 입력</h2>
+        <div id="inputs"></div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn" id="sample">예시 데이터로 되돌리기</button>
+        </div>
+      </section>
+      <section class="card">
+        <h2>적용 중인 가중치</h2>
+        <p class="hint">오류 1건이 네 요소에 나뉘는 비율입니다. config에서 읽은 값이며 근거 없는 가설값입니다.</p>
+        <div class="scroll" id="wtable"></div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card">
+        <h2>2. 자동 분류 결과</h2>
+        <div class="counts" id="counts"></div>
+        <div id="notes" style="display:flex;flex-direction:column;gap:6px;margin-top:8px"></div>
+        <div class="scroll" style="margin-top:10px" id="rows"></div>
+      </section>
+
+      <section class="card">
+        <h2>3. 점수</h2>
+        <div class="kpis" id="kpis"></div>
+        <div id="scorenote" style="margin-top:10px"></div>
+        <h3 style="margin-top:16px">요소별 오류 부담</h3>
+        <div class="scroll" id="elements"></div>
+        <h3 style="margin-top:16px">반응 시간 (E4, 요소 가중치에는 넣지 않음)</h3>
+        <div id="rtbox"></div>
+      </section>
+
+      <section class="card">
+        <h2>오류별 점수 반영 내역</h2>
+        <p class="hint">자동 분류가 틀렸으면 코드를 바꿔 정정할 수 있습니다. 원래 분류는 그대로 남고 점수만 정정값으로 다시 계산합니다.</p>
+        <div class="scroll" id="events"></div>
+      </section>
+
+      <section class="card" id="extra" hidden></section>
+
+      <section class="card">
+        <h2>4. 기록 저장</h2>
+        <div class="row">
+          <button class="btn primary" id="save">이 활동 기록 저장</button>
+          <span class="muted" id="savemsg"></span>
+        </div>
+        <h3 style="margin-top:16px">저장된 기록</h3>
+        <div class="scroll" id="saved"></div>
+        <h3 style="margin-top:16px">저장 기록 전체의 요소 프로파일 (테스트 세션 제외)</h3>
+        <div class="scroll" id="weekly"></div>
+        <details style="margin-top:14px"><summary>저장 기록 JSON (원자료·원 분류·정정·점수)</summary>
+          <div class="row" style="margin-bottom:8px"><button class="btn small" id="copyjson">복사</button><span class="muted" id="copymsg"></span></div>
+          <pre id="json"></pre>
+        </details>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script>
+/* AUDHAT 오류 자동 분류 + 점수 계산 엔진 (config 기반, 브라우저·Node 공용)
+ * 점수 규칙은 코드에 넣지 않고 cfg(audhat_config.yaml을 JSON으로 바꾼 것)에서 읽는다.
+ * 분류기: songWord / voiceReact / flagGame / repeatSay / memoryAnswer
+ * 점수: scoreActivity / profile / weekly (audhat_score.py와 같은 규칙)
+ */
+(function (root) {
+  "use strict";
+
+  const median = (a) => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+  const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+  const pstdev = (a) => { const m = mean(a); return Math.sqrt(mean(a.map((x) => (x - m) ** 2))); };
+  const clamp01 = (x) => Math.min(1, Math.max(0, x));
+  const num = (s) => { const v = parseFloat(String(s).replace(/,/g, "")); return Number.isFinite(v) ? v : null; };
+  const evt = (code, extra) => Object.assign({ code, c: undefined, attr: undefined, detail: "", orig: code }, extra || {});
+
+  /* ---------------- 점수 ---------------- */
+  function weightRow(act, code, attr) {
+    const k = attr && act.weights[code + ":" + attr] ? code + ":" + attr : code;
+    return act.weights[k];
+  }
+  function elems(cfg) { return Object.keys(cfg.elements).filter((k) => cfg.elements[k].weighted); }
+  // target_nontarget: 기회가 있는 쪽(목표, 비목표, 사후 보고)만 남기고 가중치를 다시 나눔
+  function activeSides(act, d) {
+    const cnt = { target: d.n || 0, nontarget: d.n_nt || 0, report: d.n_rep || 0 };
+    const w = {}; let tot = 0;
+    Object.keys(act.score_side_weights).forEach((k) => { if (cnt[k] > 0) { w[k] = act.score_side_weights[k]; tot += w[k]; } });
+    const out = {}; Object.keys(w).forEach((k) => (out[k] = { n: cnt[k], w: tot ? w[k] / tot : 0 }));
+    return out;
+  }
+  function nEff(act, d) {
+    if (act.score_method !== "target_nontarget") return d.n;
+    return Object.values(activeSides(act, d)).reduce((s, x) => s + x.n, 0);
+  }
+  function sideFactor(act, d, code) {
+    if (act.score_method !== "target_nontarget") return 1;
+    const side = (act.error_sides || {})[code] || "target", sd = activeSides(act, d)[side];
+    if (!sd) return 0;
+    return sd.w * nEff(act, d) / sd.n;
+  }
+  function maxBurden(act, d, E) {
+    const N = nEff(act, d), X = {};
+    if (act.score_method !== "target_nontarget") {
+      const rows = Object.values(act.weights); E.forEach((k) => (X[k] = N * mean(rows.map((r) => r[k])))); return X;
+    }
+    E.forEach((k) => (X[k] = 0));
+    const sides = activeSides(act, d);
+    Object.keys(sides).forEach((side) => {
+      const codes = Object.keys(act.error_sides).filter((c) => act.error_sides[c] === side);
+      const rows = Object.entries(act.weights).filter(([key]) => codes.includes(key.split(":")[0])).map(([, r]) => r);
+      if (rows.length) E.forEach((k) => (X[k] += N * sides[side].w * mean(rows.map((r) => r[k]))));
+    });
+    return X;
+  }
+
+  function scoreActivity(cfg, aid, d) {
+    const act = cfg.activities[aid], E = elems(cfg), sev = cfg.scoring.severity;
+    const L = {}; E.forEach((k) => (L[k] = 0));
+    const rows = []; let Ls = 0;
+    d.errors.forEach((e) => {
+      const def = cfg.error_types[e.code];
+      if (!def || !def.in_score) return;
+      if (!act.weights[e.code] && !(e.attr && act.weights[e.code + ":" + e.attr])) return;   // 이 활동에서 쓰지 않는 코드(정정 오입력)
+      const base = e.c !== undefined ? e.c : (sev[e.code] !== undefined ? sev[e.code] : sev.default);
+      const c = base * sideFactor(act, d, e.code);
+      const row = weightRow(act, e.code, e.attr);
+      E.forEach((k) => (L[k] += c * row[k]));
+      Ls += c;   // v2: 활동 점수(B, S)는 요소 가중치와 무관하다(v1은 행의 합 1.0을 곱했으므로 결과가 같다)
+    });
+    const N = nEff(act, d);
+    const sc = cfg.scoring.activity_score;
+    let B = N ? Ls / N : null;
+    let S = B === null ? null : sc.scale * (1 - (sc.clamp ? Math.min(1, B) : B));
+    const X = maxBurden(act, d, E);
+    // 반응 시간
+    const rtCfg = act.rt || {};
+    const scored = rtCfg.enabled && !rtCfg.record_only;
+    const rts = d.rt || [];
+    let rt = null;
+    if (rts.length) {
+      const m = cfg.scoring.rt_metric, minN = rtCfg.min_trials !== undefined && rtCfg.min_trials !== null ? rtCfg.min_trials : m.min_trials;
+      rt = { n: rts.length, median: median(rts), min: Math.min(...rts), max: Math.max(...rts), record_only: !!rtCfg.record_only };
+      if (!rtCfg.record_only && minN !== null && minN !== undefined && rts.length >= minN) {
+        rt[m.statistic] = m.statistic === "cv" ? pstdev(rts) / mean(rts) : pstdev(rts);
+      } else if (!rtCfg.record_only) rt.note = "최소 시행 수 미확정 또는 미달: 변동성 미산출";
+      else if (rts.length >= 2) rt.cv = pstdev(rts) / mean(rts);
+    }
+    let rtPen = null, S_err = S;
+    const rs = act.rt_scoring;
+    if (rs && rs.enabled && rts.length && scored && B !== null && [rs.floor_ms, rs.ceiling_ms, rs.weight].every((v) => v !== null && v !== undefined)) {
+      rtPen = clamp01((median(rts) - rs.floor_ms) / (rs.ceiling_ms - rs.floor_ms));
+      const Bt = (1 - rs.weight) * Math.min(1, B) + rs.weight * rtPen;
+      S = sc.scale * (1 - Bt);
+    }
+    // 자료 부족 판정
+    let insufficient = null;
+    if (act.alignment_fail_max !== undefined && d.aln_rate !== undefined && d.aln_rate > act.alignment_fail_max) insufficient = "정렬 실패 비율 " + (d.aln_rate * 100).toFixed(0) + "% > " + (act.alignment_fail_max * 100) + "%";
+    if (!N) insufficient = "유효 기회 없음";
+    return { L, X, N, B, S, S_err, rt, rtPen, insufficient };
+  }
+
+  function profile(cfg, items) {   // items: [{aid, data}]
+    const E = elems(cfg), tL = {}, tX = {}; E.forEach((k) => { tL[k] = 0; tX[k] = 0; });
+    items.forEach(({ aid, data }) => {
+      const r = scoreActivity(cfg, aid, data);
+      const m = (cfg.weekly.activity_multiplier || {})[aid] || 1;
+      E.forEach((k) => { tL[k] += m * r.L[k]; tX[k] += m * r.X[k]; });
+    });
+    const minOpp = cfg.weekly.min_valid_opportunities;
+    const out = {};
+    E.forEach((k) => {
+      if (!tX[k] || (minOpp !== null && minOpp !== undefined && tX[k] < minOpp)) out[k] = null;
+      else { const r = tL[k] / tX[k]; out[k] = { R: r, index: 100 * (1 - Math.min(1, r)), L: tL[k], X: tX[k] }; }
+    });
+    return out;
+  }
+
+  /* ---------------- 분류기: 버튼 활동 ---------------- */
+  function splitSegments(opps, duration) {   // 노래 속 단어 찾기 초반/후반: 목표 기회 {kind:"T", t, res, rt}, 추가 입력 {kind:"E", t, res:"COM"}
+    const half = duration / 2, seg = [{ name: "초반", T: 0, hit: 0, omi: 0, com: 0, lat: 0, rt: [] }, { name: "후반", T: 0, hit: 0, omi: 0, com: 0, lat: 0, rt: [] }];
+    opps.forEach((o) => {
+      const s = seg[o.t < half ? 0 : 1];
+      if (o.kind === "T") { s.T++; if (o.res === "HIT") { s.hit++; s.rt.push(o.rt); } else if (o.res === "LAT") { s.lat++; s.rt.push(o.rt); } else s.omi++; }
+      else s.com++;
+    });
+    return seg.map((s) => ({ name: s.name, 목표기회: s.T, HIT율: s.T ? s.hit / s.T : null, 누락률: s.T ? s.omi / s.T : null, 추가입력: s.com, RT중앙값: median(s.rt) }));
+  }
+
+  /* 노래 속 단어 찾기: 정답(목표 단어 시각) 하나마다 hit / late / miss + 추가 입력.
+     hit = 정답 시각 ~ +hit 범위(windowMs) 안에서 처음 누름, late = 그 뒤 ~ +late 범위(lateTolMs) 안에서 처음 누름(오류 크기 = 1 - late_weight),
+     miss(OMI) = 둘 다 안 누름. 추가 입력(COM) = 범위 밖 입력, 이미 처리된 정답에 또 누른 입력, 정답 시각보다 일찍 누른 입력.
+     두 정답의 범위가 겹치면 입력은 아직 처리되지 않은 가장 이른 정답에 배정한다. 범위 경계는 포함한다. 비목표 기회·정상 거부는 없다. */
+  function songWord(cfg, inp) {
+    const W = inp.windowMs || 0, tol = inp.lateTolMs || 0, act = cfg.activities.song_word, implaus = (act.rt || {}).implausible_ms || 150;
+    const lateWeight = (act.late_hit || {}).weight !== undefined ? act.late_hit.weight : 0.5;
+    const targets = [...inp.targets].sort((a, b) => a - b);
+    const notes = [];
+    // [v2 안전 규칙] marginMs가 없으면(null/undefined) 끝을 줄이지 않는다(v1 동작). 있으면 어떤 범위의 끝도 (다음 정답 시각 - marginMs)을 넘지 않는다
+    const margin = inp.marginMs === undefined || inp.marginMs === null ? null : inp.marginMs;
+    const caps = targets.map((t, i) => (margin === null || i + 1 >= targets.length ? Infinity : targets[i + 1] - margin));
+    const hitEnd = targets.map((t, i) => Math.min(t + W, caps[i])), lateEnd = targets.map((t, i) => Math.min(t + W + tol, caps[i]));
+    for (let i = 0; i < targets.length - 1; i++) if (targets[i + 1] - targets[i] < W + tol) {
+      if (margin === null) notes.push("정답 범위 중첩: " + targets[i] + " ms와 " + targets[i + 1] + " ms (입력은 아직 처리되지 않은 가장 이른 정답에 배정)");
+      else if (targets[i + 1] - margin < targets[i] + W + tol) notes.push("정답 범위 단축: " + targets[i] + " ms와 " + targets[i + 1] + " ms (범위의 끝은 다음 정답 시각 - " + margin + " ms까지)");
+    }
+    const judged = targets.map(() => null), extras = [], inpErr = [];
+    const presses = [...inp.presses].sort((a, b) => a - b);
+    let prev = null;
+    presses.forEach((p) => {
+      if (prev !== null && p - prev <= 1) { inpErr.push(p); prev = p; return; }
+      prev = p;
+      let slot = null;
+      for (let i = 0; i < targets.length; i++) {
+        if (judged[i] !== null) continue;
+        const t = targets[i];
+        if (p >= t && p <= hitEnd[i]) { slot = [i, "hit"]; break; }
+        if (p > hitEnd[i] && p <= lateEnd[i]) { slot = [i, "late"]; break; }
+      }
+      if (slot) { judged[slot[0]] = { press: p, zone: slot[1] }; return; }
+      const again = targets.some((t, i) => judged[i] !== null && p >= t && p <= lateEnd[i]);
+      extras.push({ press: p, reason: again ? "이미 처리된 정답에 또 누름" : "어떤 정답의 범위에도 속하지 않음(정답 시각보다 일찍 또는 범위 뒤)" });
+    });
+    const errors = [], rt = [], rtHit = [], rtLate = [], rows = [], opps = []; let hits = 0, lats = 0;
+    targets.forEach((t, i) => {
+      const j = judged[i]; let res, note = "", rtv = null;
+      if (j === null) { res = "OMI"; errors.push(evt("OMI", { detail: "목표 " + t + " ms" })); }
+      else {
+        rtv = j.press - t; rt.push(rtv);
+        if (j.zone === "hit") { res = "HIT"; hits++; rtHit.push(rtv); }
+        else { res = "LAT"; lats++; rtLate.push(rtv); errors.push(evt("LAT", { c: 1 - lateWeight, detail: "목표 " + t + " ms, RT " + rtv + " ms" })); }
+        if (rtv < implaus) note = "RT " + implaus + " ms 미만: 예기 반응 의심";
+      }
+      opps.push({ kind: "T", t, res, rt: rtv });
+      rows.push({ 기회: "목표", 시각: t, 입력: j === null ? null : j.press, 판정: res, RT: rtv, 비고: note });
+    });
+    extras.forEach((e) => {
+      errors.push(evt("COM", { detail: "추가 입력 " + e.press + " ms: " + e.reason }));
+      opps.push({ kind: "E", t: e.press, res: "COM" });
+      rows.push({ 기회: "추가 입력", 시각: e.press, 입력: e.press, 판정: "추가 입력", RT: null, 비고: e.reason });
+    });
+    inpErr.forEach((p) => rows.push({ 기회: "—", 시각: null, 입력: p, 판정: "INP", RT: null, 비고: "중복 입력(점수 제외)" }));
+    const T = targets.length;
+    // 사후 보고: 노래 종료 후 보고한 목표 단어 횟수 R vs 실제 횟수 N (실시간 입력과 분리해 기록)
+    const pr = act.post_report || { enabled: false };
+    let report = null, nRep = 0;
+    if (pr.enabled) {
+      const Nact = inp.actualCount !== undefined && inp.actualCount !== null ? inp.actualCount : T;
+      const Bcnt = presses.length - inpErr.length;
+      if (inp.reported === null || inp.reported === undefined || !Number.isFinite(inp.reported)) {
+        report = { N: Nact, R: null, B: Bcnt, status: "보고 없음: 보고 쪽을 점수에서 뺌" };
+      } else {
+        nRep = Nact > 0 ? 1 : 0;
+        const R = inp.reported, diff = R - Nact, size = Nact > 0 ? Math.min(pr.size_cap || 1, Math.abs(diff) / Nact) : null;
+        report = { N: Nact, R, B: Bcnt, signed: diff, abs: Math.abs(diff), press_minus_report: Bcnt - R, abs_press_minus_report: Math.abs(Bcnt - R), size, status: diff === 0 ? "정확" : (diff > 0 ? "실제보다 많이 보고" : "실제보다 적게 보고") };
+        if (size) errors.push(evt("CNT", { c: size, detail: "보고 " + R + "회 / 실제 " + Nact + "회 (" + (diff > 0 ? "+" : "") + diff + ")" }));
+        else if (Nact <= 0) notes.push("실제 목표 단어 수가 0이라 사후 보고를 채점하지 않음");
+      }
+    }
+    const dur = inp.durationMs || Math.max(...targets.map((t) => t + W + tol), 1);
+    const omi = errors.filter((e) => e.code === "OMI").length;
+    return { n: T, n_rep: nRep, report, errors, rt, rt_hit: rtHit, rt_late: rtLate, rows, notes,
+      counts: { HIT: hits, LAT: lats, OMI: omi, COM: extras.length, INP: inpErr.length },
+      rates: { hit: T ? hits / T : null, lat: T ? lats / T : null, omi: T ? omi / T : null },
+      segments: splitSegments(opps, dur) };
+  }
+
+  function voiceReact(cfg, inp) {
+    const W0 = inp.windowMs, LE0 = inp.lateEndMs, ut = inp.utterances, implaus = (cfg.activities.voice_react.rt || {}).implausible_ms || 150;
+    const margin = inp.marginMs === undefined || inp.marginMs === null ? null : inp.marginMs;   // [v2 안전 규칙] 없으면 끝을 줄이지 않는다
+    const per = ut.map((u, i) => ({ i, spk: u.spk, t: u.t, trans: i > 0 && ut[i - 1].spk !== u.spk, presses: [] }));
+    const notes = [], inpErr = [];
+    const sorted = [...inp.presses].sort((a, b) => a.t - b.t);
+    let prev = null;
+    sorted.forEach((p) => {
+      if (prev !== null && p.t - prev.t <= 1 && p.key === prev.key) { inpErr.push(p); prev = p; return; }
+      prev = p;
+      let idx = 0; per.forEach((u) => { if (u.t <= p.t) idx = u.i; });
+      per[idx].presses.push(p);
+    });
+    const errors = [], rt = [], rows = []; let hits = 0, lats = 0, oms = 0, coms = 0, wrgs = 0, trans = 0, nont = 0;
+    per.forEach((u) => {
+      const exp = u.spk === inp.refSpeaker ? "F" : "J";
+      const cap = margin === null || u.i + 1 >= ut.length ? Infinity : ut[u.i + 1].t - margin - u.t;
+      const W = Math.min(W0, cap), LE = Math.min(LE0, cap);
+      const first = u.presses[0], extra = Math.max(0, u.presses.length - 1);
+      let res, note = "", rtv = null;
+      if (u.trans) {
+        trans++;
+        if (!first) { res = "OMI"; oms++; errors.push(evt("OMI", { detail: "발화 " + (u.i + 1) + " (" + u.spk + ")" })); }
+        else {
+          const dt = first.t - u.t; rtv = dt;
+          if (dt > LE) { res = "OMI"; oms++; errors.push(evt("OMI", { detail: "발화 " + (u.i + 1) + ": 구간 밖 입력 " + dt + " ms(기록)" })); note = LE + " ms 초과 입력은 OMI + 기록"; rtv = null; }
+          else if (first.key !== exp) { res = "WRG"; wrgs++; errors.push(evt("WRG", { detail: "발화 " + (u.i + 1) + ": 정답 " + exp + ", 입력 " + first.key })); }
+          else if (dt <= W) { res = "HIT"; hits++; rt.push(dt); }
+          else { res = "LAT"; lats++; rt.push(dt); errors.push(evt("LAT", { detail: "발화 " + (u.i + 1) + ": " + dt + " ms" })); }
+          if (rtv !== null && rtv < implaus) note += (note ? "; " : "") + "RT " + implaus + " ms 미만: 예기 반응 의심";
+        }
+      } else {
+        nont++;
+        if (first) { res = "COM"; coms++; errors.push(evt("COM", { detail: "발화 " + (u.i + 1) + (u.i === 0 ? "(첫 발화)" : "") + ": 전환 없음인데 " + first.key + " 입력" })); }
+        else res = "정상 거부";
+      }
+      rows.push({ 발화: u.i + 1, 화자: u.spk, 시각: u.t, 전환: u.trans ? "전환" : (u.i === 0 ? "첫 발화" : "비전환"), 정답키: u.trans ? exp : "—", 입력: first ? first.key + " @" + first.t : "—", 판정: res, RT: rtv, 비고: (extra ? "추가 입력 " + extra + "회(기록만)" : "") + (note ? (extra ? "; " : "") + note : "") });
+    });
+    inpErr.forEach((p) => rows.push({ 발화: "—", 화자: "—", 시각: p.t, 전환: "—", 정답키: "—", 입력: p.key, 판정: "INP", RT: null, 비고: "중복 입력(점수 제외)" }));
+    return { n: ut.length, errors, rt, rows, notes, counts: { 전환: trans, 비전환: nont, HIT: hits, LAT: lats, OMI: oms, WRG: wrgs, COM: coms, INP: inpErr.length },
+      rates: { hit: trans ? hits / trans : null, lat: trans ? lats / trans : null, omi: trans ? oms / trans : null, wrg: trans ? wrgs / trans : null, com: nont ? coms / nont : null } };
+  }
+
+  /* ---------------- 분류기: 지시키 누르기 ---------------- */
+  function parseFlagLine(line) {
+    // 형식: "청2 !백 > 청청/ @640"   (지시 > 응답 @RT)
+    let rtv = null, s = line.trim();
+    const m = s.match(/@\s*(\d+(?:\.\d+)?)\s*$/); if (m) { rtv = parseFloat(m[1]); s = s.slice(0, m.index).trim(); }
+    const parts = s.split(">"); const instrTxt = parts[0].trim(), resp = (parts[1] || "").replace(/\s+/g, "");
+    const instr = instrTxt.split(/\s+/).filter(Boolean).map((tok) => {
+      const neg = tok.startsWith("!"); const body = neg ? tok.slice(1) : tok;
+      const key = body[0], cnt = parseInt(body.slice(1), 10);
+      return neg ? { type: "neg", key } : { type: "pos", key, count: Number.isFinite(cnt) ? cnt : 1 };
+    });
+    return { instr, resp, rt: rtv, text: line.trim() };
+  }
+
+  function flagGame(cfg, trials) {
+    const act = cfg.activities.flag_game, minRt = (act.rt || {}).min_rt_ms;
+    const errors = [], rt = [], rows = []; let n = 0, aln = 0, nrs = 0, valid = 0;
+    trials.forEach((tr, ti) => {
+      const k = tr.instr.length, hasPos = tr.instr.some((x) => x.type === "pos");
+      const instrTxt = tr.instr.map((x) => (x.type === "neg" ? "!" + x.key : x.key + x.count)).join(" ");
+      if (!tr.resp) {
+        if (!hasPos) { n += k; valid++; rows.push({ 시행: ti + 1, 지시: instrTxt, 응답: "(없음)", 지시별: "부정 지시만 있음: 무입력이 정답", 태그: "—" }); return; }
+        n += k; valid++; nrs++; errors.push(evt("NRS", { c: k, detail: "시행 " + (ti + 1) + ": 무응답(지시 " + k + "개)" }));
+        rows.push({ 시행: ti + 1, 지시: instrTxt, 응답: "(없음)", 지시별: "긍정 지시가 있는데 입력 없음", 태그: "NRS ×" + k }); return;
+      }
+      const pieces = tr.resp.split("/");
+      if (pieces.length !== k) { aln++; rows.push({ 시행: ti + 1, 지시: instrTxt, 응답: tr.resp, 지시별: "응답 조각 " + pieces.length + "개 ≠ 지시 " + k + "개", 태그: "ALN(분석 제외)" }); return; }
+      n += k; valid++;
+      const cells = [], tagTxt = []; let allOk = true;
+      tr.instr.forEach((x, i) => {
+        const chars = [...pieces[i]]; const cnt = chars.length; const tags = [];
+        if (x.type === "pos") {
+          if (cnt === 0) tags.push("OMI");
+          else {
+            if (chars.some((ch) => ch !== x.key)) tags.push("WRG");
+            if (cnt < x.count) tags.push("SHT"); else if (cnt > x.count) tags.push("INS");
+          }
+        } else {
+          if (chars.some((ch) => ch === x.key)) tags.push("NEG");
+          if (chars.some((ch) => ch !== x.key)) tags.push("INS");
+        }
+        const size = tags.length ? 1 / tags.length : 0;
+        tags.forEach((t) => errors.push(evt(t, { c: size, detail: "시행 " + (ti + 1) + " 지시 " + (i + 1) + " (" + (x.type === "neg" ? "!" + x.key : x.key + x.count) + ", 응답 '" + pieces[i] + "')" })));
+        if (tags.length) allOk = false;
+        cells.push((x.type === "neg" ? "!" + x.key : x.key + x.count) + " ← '" + pieces[i] + "' " + (tags.length ? tags.join("+") + (tags.length > 1 ? " (각 " + size + ")" : "") : "정답"));
+        tagTxt.push(tags.join("+") || "정답");
+      });
+      if (allOk && tr.rt !== null && hasPos && (minRt === null || minRt === undefined || tr.rt >= minRt)) rt.push(tr.rt);
+      rows.push({ 시행: ti + 1, 지시: instrTxt, 응답: tr.resp, 지시별: cells.join("  |  "), 태그: tagTxt.join(", ") });
+    });
+    const alnRate = trials.length ? aln / trials.length : 0;
+    const notes = []; if (alnRate > act.alignment_fail_max) notes.push("정렬 실패(ALN) 비율이 " + (act.alignment_fail_max * 100) + "%를 넘어 활동 점수를 산출하지 않음(자료 부족)");
+    const cnt = (c) => errors.filter((e) => e.code === c).length;
+    return { n, errors, rt, rows, notes, aln_rate: alnRate, counts: { 시행: trials.length, ALN: aln, 무응답: nrs, OMI: cnt("OMI"), SHT: cnt("SHT"), INS: cnt("INS"), NEG: cnt("NEG"), WRG: cnt("WRG") } };
+  }
+
+  /* ---------------- 분류기: 받아 말하기 ---------------- */
+  const norm = (s) => s.toLowerCase().replace(/[.,!?'"~…·]/g, " ").trim().split(/\s+/).filter(Boolean);
+  function lcsAlign(a, b) {
+    const m = a.length, n = b.length, dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+    for (let i = m - 1; i >= 0; i--) for (let j = n - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    const ma = new Array(m).fill(false), mb = new Array(n).fill(false); let i = 0, j = 0;
+    while (i < m && j < n) { if (a[i] === b[j]) { ma[i] = mb[j] = true; i++; j++; } else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++; }
+    return { ma, mb, len: dp[0][0] };
+  }
+  function repeatSay(cfg, rows) {
+    const tiers = cfg.engines.voice_answer.stt.confidence_tiers || { auto_score_min: 0.9, review_min: 0.7 };
+    const errors = [], out = [], rtl = [], holds = []; let N = 0, sumK = 0, sumN = 0, matched = 0, exact = 0, werList = [];
+    rows.forEach((r, idx) => {
+      const ref = norm(r.ref), resp = norm(r.resp), nRef = ref.length;
+      const conf = r.conf === null || r.conf === undefined ? 1 : r.conf;
+      let status = "자동 채점";
+      if (conf < tiers.review_min) status = "제외(재시도)"; else if (conf < tiers.auto_score_min) status = cfg.activities.repeat_say.stt_hold_label || "판정 보류";
+      if (r.rt !== null && r.rt !== undefined) rtl.push(r.rt);
+      if (status !== "자동 채점") { holds.push(idx + 1); out.push({ 문장: idx + 1, 원문: r.ref, 응답: r.resp, 신뢰도: conf, 상태: status, DEL: "—", ADD: "—", ORD: "—", 크기: "—", 비고: "점수 제외(STT)" }); return; }
+      N++;
+      if (!resp.length) { errors.push(evt("NRS", { c: cfg.scoring.repeat_say.nrs_size, detail: "문장 " + (idx + 1) + ": 발화 없음" })); out.push({ 문장: idx + 1, 원문: r.ref, 응답: "(없음)", 신뢰도: conf, 상태: status, DEL: "—", ADD: "—", ORD: "—", 크기: cfg.scoring.repeat_say.nrs_size, 비고: "NRS" }); sumN += nRef; sumK += nRef; werList.push(1); return; }
+      const al = lcsAlign(ref, resp);
+      let del = ref.filter((_, i) => !al.ma[i]), add = resp.filter((_, j) => !al.mb[j]); const ord = [];
+      if (cfg.activities.repeat_say.ord_priority) {
+        del = del.slice(); add = add.slice();
+        [...del].forEach((w) => { const j = add.indexOf(w); if (j >= 0) { ord.push(w); add.splice(j, 1); del.splice(del.indexOf(w), 1); } });
+      }
+      const k = del.length + add.length + ord.length;
+      sumK += k; sumN += nRef; matched += al.len; werList.push(nRef ? k / nRef : 0); if (k === 0) exact++;
+      const size = k ? Math.min(1, k / nRef) : 0;
+      const each = k ? size / k : 0;
+      del.forEach((w) => errors.push(evt("DEL", { c: each, detail: "문장 " + (idx + 1) + ": '" + w + "' 탈락" })));
+      add.forEach((w) => errors.push(evt("ADD", { c: each, detail: "문장 " + (idx + 1) + ": '" + w + "' 첨가" })));
+      ord.forEach((w) => errors.push(evt("ORD", { c: each, detail: "문장 " + (idx + 1) + ": '" + w + "' 도치" })));
+      out.push({ 문장: idx + 1, 원문: r.ref, 응답: r.resp, 신뢰도: conf, 상태: status, DEL: del.join(", ") || "—", ADD: add.join(", ") || "—", ORD: ord.join(", ") || "—", 크기: k ? size.toFixed(2) : 0, 비고: k ? "k=" + k + " ÷ 단어 " + nRef : "일치" });
+    });
+    return { n: N, errors, rt: [], rt_latency: rtl, rows: out, notes: holds.length ? ["STT 신뢰도로 점수에서 빠진 문장: " + holds.join(", ")] : [],
+      counts: { 채점문장: N, 보류_제외: holds.length, DEL: errors.filter((e) => e.code === "DEL").length, ADD: errors.filter((e) => e.code === "ADD").length, ORD: errors.filter((e) => e.code === "ORD").length, NRS: errors.filter((e) => e.code === "NRS").length },
+      metrics: { 단어정확도: sumN ? matched / sumN : null, 문장완전일치율: N ? exact / N : null, "WER(합산, 맞춤)": sumN ? sumK / sumN : null, "WER(문장 평균, 맞춤)": werList.length ? mean(werList) : null } };
+  }
+
+  /* ---------------- 분류기: 기억하고 답변하기 ---------------- */
+  function lev(a, b) { const m = a.length, n = b.length, d = Array.from({ length: m + 1 }, (_, i) => [i, ...new Array(n).fill(0)]); for (let j = 0; j <= n; j++) d[0][j] = j; for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[m][n]; }
+  function memoryAnswer(cfg, rows) {
+    const act = cfg.activities.memory_answer, minLen = act.contains_match_min_len || 2;
+    const errors = [], out = [], rtl = []; let ok = 0;
+    rows.forEach((r, i) => {
+      const acc = r.accepted.map((s) => s.replace(/\s+/g, "")).filter(Boolean), resp = (r.resp || "").replace(/[\s.,!?]/g, "");
+      if (r.rt !== null && r.rt !== undefined) rtl.push(r.rt);
+      let res, tag = "", note = "";
+      if (!resp) { res = "NRS"; errors.push(evt("NRS", { detail: "질문 " + (i + 1) + ": 무응답" })); }
+      else if (acc.includes(resp)) { res = "정답"; ok++; }
+      else if (acc.some((a) => a.length >= minLen && resp.includes(a))) { res = "정답"; ok++; note = "조사 등이 붙은 정답(포함 판정, 플래그)"; }
+      else {
+        res = "WRG"; errors.push(evt("WRG", { attr: r.qtype, detail: "질문 " + (i + 1) + ": '" + resp + "' (질문 유형 " + r.qtype + ")" }));
+        const sim = Math.max(0, ...acc.map((a) => 1 - lev(a, resp) / Math.max(a.length, resp.length)));
+        if (sim >= 0.5) tag = "발음 유사(태그만)";
+        if (r.review) note = "의미 유사 → 오답 + 상담가 검토 필요";
+      }
+      out.push({ 질문: i + 1, 유형: r.qtype, 허용답: r.accepted.join(", "), 응답: r.resp || "(없음)", 판정: res, 태그: tag, 비고: note });
+    });
+    return { n: rows.length, errors, rt: [], rt_latency: rtl, rows: out, notes: [], counts: { 질문: rows.length, 정답: ok, WRG: errors.filter((e) => e.code === "WRG").length, NRS: errors.filter((e) => e.code === "NRS").length } };
+  }
+
+  root.AUDHAT = { scoreActivity, profile, elems, songWord, voiceReact, flagGame, parseFlagLine, repeatSay, memoryAnswer, median, mean, pstdev, num };
+  if (typeof module !== "undefined") module.exports = root.AUDHAT;
+})(typeof window !== "undefined" ? window : globalThis);
+
+</script>
+<script>
+const CFG = {"version": "0.1.0", "status": "draft", "language": "ko", "error_types": {"OMI": {"label": "누락", "in_score": true, "definition": "목표 자극 제시 후 반응 창 안에 반응이 없음 (지시키 누르기는 횟수 태그", "지시에 한 번도 누르지 않음)": null}, "COM": {"label": "오경보", "in_score": true, "definition": "비목표 자극 또는 지시 없는 구간에 반응함. 노래 속 단어 찾기에서는 추가 입력(범위 밖", "이미 처리된 정답에 또 누름": null, "정답 시각보다 일찍 누름)": null}, "WRG": {"label": "오반응", "in_score": true, "definition": "반응했으나 규칙·정답과 다름 (지시키 누르기는 키 태그", "요구한 키가 아닌 키를 누름)": null}, "DEL": {"label": "탈락", "in_score": true, "definition": "재현 결과에서 원문의 단어가 빠짐 (다른 단어로 바뀐 경우도 빠진 원문 단어는 DEL)"}, "ADD": {"label": "첨가", "in_score": true, "definition": "원문에 없는 단어가 추가됨 (다른 단어로 바뀐 경우 들어간 응답 단어는 ADD)"}, "ORD": {"label": "도치", "in_score": true, "definition": "단어는 맞지만 순서가 바뀜 (도치)"}, "SHT": {"label": "모자람(지시키 누르기)", "in_score": true, "definition": "횟수 태그", "한 번 이상 눌렀지만 총 횟수가 요구보다 적음": null}, "LAT": {"label": "지연 정반응", "in_score": true, "definition": "정답 키이지만 늦은 구간(목소리 반응하기 800~1300ms", "노래 속 단어 hit 뒤 +700ms)의 반응. HIT이 아니며 반응 속도 페널티 유형": null}, "INS": {"label": "넘침(지시키 누르기)", "in_score": true, "definition": "횟수 태그", "눌린 총 횟수가 요구보다 많음 (부정 지시에서 다른 키를 누른 경우 포함": null, "오경보 계열)": null}, "NEG": {"label": "부정 위반(지시키 누르기)", "in_score": true, "definition": "부정 지시에서 부정된 키를 1회 이상 누름 (오경보 계열)"}, "EXT": {"label": "추가 입력(지시키 누르기)", "in_score": true, "definition": "어느 지시에도 속하지 않는 입력 (맨 앞에 잘못 누른 키 등)"}, "TDL": {"label": "지시 구분 오류(지시키 누르기)", "in_score": false, "definition": "지시 사이 Space가 모자라거나 남음. 설명용(점수·요소에 넣지 않지만 그 문항은 오답)"}, "ALN": {"label": "정렬 실패", "in_score": false, "definition": "구분 키로 나눈 조각 수가 지시 수와 다름. 분석 불가"}, "NRS": {"label": "무응답", "in_score": true, "definition": "제한 시간 안에 응답이 없음"}, "CNT": {"label": "등장 횟수 보고 오차", "in_score": true, "definition": "노래 종료 후 보고한 목표 단어 등장 횟수 R이 실제 횟수 N과 다름. 오류 크기는 R과 N의 절대 차이를 N으로 나눈 값(최대 1)"}, "UNA": {"label": "미배정 입력", "in_score": false, "definition": "노래 속 단어 찾기에서 Space가 아닌 키 입력 (기록만", "점수 제외)": null}, "INP": {"label": "입력·장치 오류", "in_score": false, "definition": "중복 입력", "장치 지연 등으로 판단된 기록": null}, "STT": {"label": "STT 불일치", "in_score": false, "definition": "실제 발화와 인식 결과가 다를 가능성 (사람 검토 플래그)"}}, "engines": {"detect_respond": {"response_window_ms": null, "practice_trials": null, "segments": 2, "segment_metrics": ["accuracy", "omission_rate"]}, "voice_answer": {"response_timeout_ms": null, "practice_trials": null, "stt": {"provider": null, "language": "ko", "store_raw_audio": false, "review_flag_threshold": null, "confidence_tiers": {"auto_score_min": 0.9, "review_min": 0.7}}, "matching": {"normalize": ["strip_punct", "lowercase", "collapse_space"], "word_level_alignment": true}}}, "activities": {"voice_react": {"label": "목소리 반응하기", "engine": "detect_respond", "response_mode": "key_choice_transition", "keys": {"to_reference": "F", "to_other": "J"}, "unit": "utterance", "rt": {"enabled": true, "start": "speaker_audio_onset", "end": "key_press", "implausible_ms": 150}, "response_window_ms": 1300, "next_target_margin_ms": 200, "rt_scoring": {"enabled": true, "statistic": "median", "floor_ms": 150, "ceiling_ms": 1300, "weight": 0.2}, "late_hit_start_ms": 800, "late_hit": {"code": "LAT", "in_hit": false, "size": 0.5}, "input_attribution": "sounding_utterance", "duplicate_press_ms": 1, "extra_press_after_first": "record_only", "out_of_window_press": "omi_and_record", "problem": {"speakers": [2, 3], "gap_ms": 500, "problem_gap_s": 5, "problems_per_block": 2, "blocks_per_session": 1, "reference_replay_allowed": true}, "condition_tags": ["speaker_gender_pair", "n_transitions", "utterance_length", "tts_voice_id", "reference_speaker"], "segments_enabled": true, "error_types": ["WRG", "OMI", "COM", "LAT"], "weights": {"WRG": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "OMI": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "COM": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "LAT": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}}}, "song_word": {"label": "노래 속 단어 찾기", "engine": "detect_respond", "response_mode": "button_single", "unit": "opportunity", "rt": {"enabled": true, "start": "target_word_onset", "end": "button_press", "min_trials": null}, "response_window_ms": 800, "response_window_temporary": true, "late_hit": {"code": "LAT", "in_hit": false, "weight": 0.5, "tolerance_ms": 700, "temporary": true, "next_target_margin_ms": 200}, "score_method": "hit_late_extra", "outside_score_codes": ["CNT"], "post_report": {"enabled": true, "question_before_feedback": true, "actual_count_source": "audio_pack", "size": "relative_abs_error", "size_cap": 1.0, "no_response": "exclude_side", "store_separately": true, "derived_record_only": ["signed_error", "abs_error", "press_minus_report", "abs_press_minus_report"]}, "segments_enabled": true, "segment_report": ["n_target", "hit_rate", "omi_rate", "extra_inputs", "rt_median"], "audio_pack": null, "audio_pack_fields": ["audio_file", "actual_target_count", "target_words_onsets", "onset_verified", "duration", "version"], "audio_pack_checks": ["target_gap"], "error_types": ["OMI", "LAT", "COM", "CNT"], "weights": {"OMI": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "LAT": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "COM": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "CNT": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}}}, "flag_game": {"label": "지시키 누르기", "engine": "detect_respond", "response_mode": "button_choice_sequence", "unit": "instruction", "instructions_per_item": [2, 3], "rt": {"enabled": true, "start": "instruction_end", "end": "first_press", "positive_correct_only": true, "min_rt_ms": 10}, "segments_enabled": true, "score_method": "item_accuracy", "extra_input_policy": "leading", "self_correction": "restart_suffix", "nrs_size": "per_instruction", "error_types": ["SHT", "INS", "NEG", "WRG", "EXT", "NRS"], "weights": {"SHT": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "INS": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "NEG": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "WRG": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "EXT": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "NRS": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}}}, "repeat_say": {"label": "받아 말하기", "engine": "voice_answer", "response_mode": "voice_sentence", "report_metrics": ["word_accuracy", "sentence_exact", "wer_pooled", "wer_sentence_mean"], "semantic_preservation": {"enabled": false, "key_units": null}, "ord_priority": true, "stt_hold_label": "판정 보류", "rt": {"enabled": true, "start": "stimulus_end", "end": "speech_onset", "record_only": true}, "segments_enabled": false, "error_types": ["DEL", "ADD", "ORD", "NRS"], "weights": {"DEL": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "ADD": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "ORD": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "NRS": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}}}, "memory_answer": {"label": "기억하고 답변하기", "engine": "voice_answer", "response_mode": "voice_word", "rt": {"enabled": true, "start": "beep_end", "end": "speech_onset", "record_only": true}, "beep_after_question": true, "mic_open": "after_beep", "contains_match_min_len": 2, "tags": ["pronunciation_similar"], "counselor_correction": true, "segments_enabled": false, "question_attribute": "question_type", "error_types": ["WRG", "NRS"], "weights": {"WRG": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "NRS": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "WRG:fact": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}, "WRG:inference": {"selective": 0, "sustained": 0, "switching": 0, "inhibition": 0, "working_memory": 0, "processing_speed": 0}}}}, "scoring": {"severity": {"default": 1.0, "LAT": 0.5}, "weight_sum_tolerance": 0.001, "activity_score": {"scale": 100, "clamp": true}, "element_profile": {"exposure_correction": true, "min_opportunities": null, "min_opportunities_by_element": {"selective": null, "sustained": null, "switching": null, "inhibition": null, "working_memory": null, "processing_speed": null}}, "mapping_types": {"primary_min": 0.5, "secondary_min": 0.2, "reference_include_in_score": true}, "repeat_say": {"word_level_size": true, "nrs_size": 1.0}, "rt_metric": {"statistic": "cv", "correct_trials_only": true, "min_trials": null, "outlier_rule": null}}, "test_mode": {"enabled": false, "allow_abort": true, "allow_skip_activity": true, "allow_view_records": true, "show_trial_judgement": true, "aborted_trial_handling": "exclude_from_scoring", "exclude_session_from_weekly": true, "keep_raw_data": true, "hotkeys": {"abort": null, "next_activity": null, "records": null}}, "weekly": {"method": "exposure_weighted", "show_performance_index": true, "min_valid_opportunities": null, "activity_multiplier": {"voice_react": 1.0, "song_word": 1.0, "flag_game": 1.0, "repeat_say": 1.0, "memory_answer": 1.0}, "difficulty_adjustment": null, "sus_drift": {"enabled": true, "statistic": "median"}, "rt_report": "per_activity", "compare_previous_week": "values_only", "show": ["valid_trials", "excluded_trials", "days_done", "days_missing"]}, "report": {"profile_label": "요소별 오류 분포 (참고용 초안)", "disclaimer": "이 자료는 활동 중 기록된 오류를 확정되지 않은 기준에 따라 관련 요소별로 나눈 참고용 정보이며, 진단이나 능력 평가가 아닙니다. 하나의 오류가 여러 원인과 관련될 수 있어 가중치로 나누어 반영했고, 입력·장치 오류와 STT 불일치는 점수에서 제외했습니다.\n", "insufficient_data_label": "자료 부족", "unset_weight_label": "가중치 미설정", "show_raw_counts_first": true}, "elements": {"selective": {"name": "청각적 선택적 주의력", "weighted": true, "tier": "main", "category": null}, "sustained": {"name": "청각적 지속적 주의력", "weighted": true, "tier": "main", "category": null}, "switching": {"name": "청각적 전환 주의력", "weighted": true, "tier": "main", "category": null}, "inhibition": {"name": "청각 기반 억제력", "weighted": true, "tier": "main", "category": "주의 통제"}, "working_memory": {"name": "청각적 작업기억력", "weighted": true, "tier": "main", "category": "주의 속 정보 유지"}, "processing_speed": {"name": "정보처리속도", "weighted": true, "tier": "supporting", "category": null}}};   // v2: core.scoring.engine.load_config() 결과(요소·가중치는 config/*.json에서 채움). tests/test_constructs.py가 최신인지 확인한다
+const A = window.AUDHAT;
+const ACT_ORDER = ["voice_react", "song_word", "flag_game", "repeat_say", "memory_answer"];
+const SUB = { voice_react: "화자 전환 판단 · 버튼", song_word: "목표 단어 탐지 · 버튼", flag_game: "지시 따르기 · 버튼", repeat_say: "문장 재현 · 음성", memory_answer: "이야기 기억 · 음성" };
+const E = A.elems(CFG);
+const EN = Object.fromEntries(Object.entries(CFG.elements).map(([k, v]) => [k, v.name]));   // v2: 요소 6개(config/constructs.json)
+
+const SAMPLES = {
+  voice_react: { ref: "A", win: 800, late: 1300, utt: "A 0\nB 3000\nB 6000\nA 9000\nC 12000\nC 15000", press: "J 3500\nF 6300\nF 9900\nJ 13500" },
+  song_word: { win: 800, tol: 700, dur: 60000, targets: "3000, 10000, 20000, 40000, 50000", press: "3400, 10900, 15200, 41000, 2000, 6100", rep: "4" },
+  flag_game: { lines: "청2 !백 > 청청/\n청2 > 백백백 @700\n청1 청1 > 청\n청2 > \n!청 > \n청2 백1 > 청청/백 @640\n백1 청2 !백 > 백/청청/ @590" },
+  repeat_say: { lines: "나는 어제 친구와 영화를 봤다 | 나는 친구와 어제 영화를 봤다 | 0.95 | 900\n오늘 날씨가 매우 좋다 | 오늘 날씨가 좋다 | 0.97 | 1100\n그는 책을 읽었다 | 그는 신문을 읽었다 | 0.8 | 950\n비가 온다 |  | 0.99 |\n저녁에 가족과 밥을 먹었다 | 저녁에 가족과 밥을 먹었다 | 0.98 | 870" },
+  memory_answer: { lines: "fact | 의자 | 의자를 | 900\ninference | 우산 | 우선 | 1100\nfact | 빨강 |  |\ninference | 학교 | 도서관 | 1300 | 검토\nfact | 사과 | 사과 | 800" },
+};
+const state = { aid: "voice_react", inputs: JSON.parse(JSON.stringify(SAMPLES)), corr: {}, records: [] };
+let storeOk = true;
+try { const raw = localStorage.getItem("audhat_records_v1"); if (raw) state.records = JSON.parse(raw); } catch (e) { storeOk = false; }
+const persist = () => { try { localStorage.setItem("audhat_records_v1", JSON.stringify(state.records)); } catch (e) { storeOk = false; } };
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s === null || s === undefined ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const f1 = (x, d = 1) => (x === null || x === undefined || Number.isNaN(x) ? "—" : Number(x).toFixed(d));
+const pct = (x) => (x === null || x === undefined ? "—" : (x * 100).toFixed(0) + "%");
+function kind(code) {
+  if (["HIT", "정답", "정상 거부", "자동 채점"].includes(code)) return "ok";
+  if (["LAT"].includes(code)) return "late";
+  if (["INP", "UNA", "ALN", "ALN(분석 제외)", "판정 보류", "제외(재시도)", "STT"].includes(code)) return "excl";
+  return "err";
+}
+const chip = (t) => `<span class="chip ${kind(t)}">${esc(t)}</span>`;
+const label = (c) => (CFG.error_types[c] ? CFG.error_types[c].label : c);
+
+/* ---------- 입력 UI ---------- */
+function inputsHTML(aid) {
+  const s = state.inputs[aid];
+  const ta = (id, v, rows) => `<textarea id="${id}" rows="${rows}" spellcheck="false">${esc(v)}</textarea>`;
+  if (aid === "song_word") return `
+    <p class="hint">시각은 음원 재생 시작 후 ms입니다. 목표 단어는 실제 발음이 시작되는 시각(검수 값)을 넣습니다. 반응 창 길이는 config에서 미확정이라 임시 값을 직접 넣습니다.</p>
+    <div class="fields">
+      <label>정상 반응 창 (ms)<input type="number" id="f_win" value="${s.win}"></label>
+      <label>늦은 구간 허용 폭 (ms)<input type="number" id="f_tol" value="${s.tol}"></label>
+      <label>곡 길이 (ms)<input type="number" id="f_dur" value="${s.dur}"></label></div>
+    <label>목표 단어 시각<span></span>${ta("f_targets", s.targets, 2)}</label>
+    <label style="margin-top:10px">버튼(Space) 입력 시각${ta("f_press", s.press, 2)}</label>
+    <div class="fields" style="margin-top:10px"><label>사후 보고: 목표 단어가 총 몇 번 나왔나요? (비우면 보고 없음)<input type="text" id="f_rep" inputmode="numeric" value="${esc(s.rep)}"></label></div>
+    <p class="hint">정답 횟수는 목표 단어 시각의 개수입니다. 보고는 실시간 반응 결과나 정답 횟수를 보여 주기 전에 받아야 합니다.</p>`;
+  if (aid === "voice_react") return `
+    <p class="hint">기준 목소리로 바뀌면 F, 다른 목소리로 바뀌면 J를 누르고, 화자가 안 바뀌면 누르지 않습니다. 발화 한 줄은 "화자 시작ms", 입력 한 줄은 "키 시각ms"입니다.</p>
+    <div class="fields">
+      <label>기준 목소리<select id="f_ref">${["A", "B", "C"].map((x) => `<option ${x === s.ref ? "selected" : ""}>${x}</option>`).join("")}</select></label>
+      <label>정상 구간 (ms)<input type="number" id="f_win" value="${s.win}"></label>
+      <label>늦은 구간 끝 (ms)<input type="number" id="f_late" value="${s.late}"></label></div>
+    <label>발화 목록${ta("f_utt", s.utt, 6)}</label>
+    <label style="margin-top:10px">키 입력${ta("f_press", s.press, 4)}</label>`;
+  if (aid === "flag_game") return `
+    <p class="hint">한 줄이 한 시행입니다. 형식은 "지시 &gt; 응답 @반응시간ms"입니다. 지시는 "청2"(청 두 번), "!백"(백은 누르지 마). 응답은 청/백 글자를 쓰고 지시 사이에 구분 키로 "/"를 씁니다. 응답이 비어 있으면 무입력입니다.</p>
+    <label>시행 목록${ta("f_lines", s.lines, 9)}</label>`;
+  if (aid === "repeat_say") return `
+    <p class="hint">한 줄이 한 문장입니다. "원문 | STT 응답 | STT 신뢰도 | 발화 시작 지연ms". 응답이 비면 무응답입니다. 신뢰도 0.9 이상만 자동 채점하고, 0.7~0.9는 판정 보류, 0.7 미만은 재시도(제외)입니다.</p>
+    <label>문장 목록${ta("f_lines", s.lines, 8)}</label>`;
+  return `
+    <p class="hint">한 줄이 한 질문입니다. "질문 유형(fact 또는 inference) | 허용 답(쉼표로 여러 개) | STT 응답 | 발화 시작 지연ms | 검토". 끝에 "검토"를 붙이면 목록 밖이지만 의미가 비슷한 답으로 표시합니다.</p>
+    <label>질문 목록${ta("f_lines", s.lines, 8)}</label>`;
+}
+function readInputs() {
+  const aid = state.aid, s = state.inputs[aid], g = (id) => { const el = $(id); return el ? el.value : ""; };
+  if (aid === "song_word") Object.assign(s, { win: +g("f_win"), tol: +g("f_tol"), dur: +g("f_dur"), targets: g("f_targets"), press: g("f_press"), rep: g("f_rep") });
+  else if (aid === "voice_react") Object.assign(s, { ref: g("f_ref"), win: +g("f_win"), late: +g("f_late"), utt: g("f_utt"), press: g("f_press") });
+  else s.lines = g("f_lines");
+}
+const nums = (t) => t.split(/[\s,]+/).map(A.num).filter((x) => x !== null);
+const lines = (t) => t.split("\n").map((l) => l.trim()).filter((l) => l.length);
+
+/* ---------- 분류 + 점수 ---------- */
+function classify(aid) {
+  const s = state.inputs[aid];
+  if (aid === "song_word") return A.songWord(CFG, { windowMs: s.win, lateTolMs: s.tol, marginMs: (CFG.activities.song_word.late_hit || {}).next_target_margin_ms, durationMs: s.dur, targets: nums(s.targets), presses: nums(s.press), reported: (s.rep || "").trim() === "" ? null : A.num(s.rep) });
+  if (aid === "voice_react") {
+    const utterances = lines(s.utt).map((l) => { const [spk, t] = l.split(/\s+/); return { spk, t: A.num(t) }; }).filter((u) => u.t !== null);
+    const presses = lines(s.press).map((l) => { const [key, t] = l.split(/\s+/); return { key: (key || "").toUpperCase(), t: A.num(t) }; }).filter((p) => p.t !== null);
+    return A.voiceReact(CFG, { refSpeaker: s.ref, windowMs: s.win, lateEndMs: s.late, marginMs: CFG.activities.voice_react.next_target_margin_ms, utterances, presses });
+  }
+  if (aid === "flag_game") return A.flagGame(CFG, lines(s.lines).map(A.parseFlagLine));
+  if (aid === "repeat_say") return A.repeatSay(CFG, lines(s.lines).map((l) => { const p = l.split("|").map((x) => x.trim()); return { ref: p[0] || "", resp: p[1] || "", conf: p[2] ? A.num(p[2]) : null, rt: p[3] ? A.num(p[3]) : null }; }));
+  return A.memoryAnswer(CFG, lines(s.lines).map((l) => { const p = l.split("|").map((x) => x.trim()); return { qtype: p[0] || "fact", accepted: (p[1] || "").split(",").map((x) => x.trim()), resp: p[2] || "", rt: p[3] ? A.num(p[3]) : null, review: /검토/.test(p[4] || "") }; }));
+}
+const ekey = (e) => e.orig + "|" + e.detail;
+function applyCorrections(res, aid) {
+  const corr = state.corr[aid] || {};
+  const errors = res.errors.map((e) => { const k = corr[ekey(e)]; if (k === undefined) return e; return Object.assign({}, e, { code: k === "__none" ? "정정: 오류 아님" : k, corrected: true }); });
+  return Object.assign({}, res, { errors, rt: aid === "memory_answer" || aid === "repeat_say" ? [] : res.rt });
+}
+
+function run() {
+  const aid = state.aid, act = CFG.activities[aid];
+  const res0 = classify(aid), res = applyCorrections(res0, aid), sc = A.scoreActivity(CFG, aid, res);
+  state.last = { aid, res0, res, sc };
+  // 가중치 표
+  $("wtable").innerHTML = `<table><thead><tr><th>오류</th>${E.map((k) => `<th class="n">${EN[k]}</th>`).join("")}</tr></thead><tbody>${Object.entries(act.weights).map(([k, w]) => `<tr><td>${chip(k.split(":")[0])} ${esc(k.includes(":") ? k.split(":")[1] : "")} <span class="muted">${esc(label(k.split(":")[0]))}</span></td>${E.map((e) => `<td class="n">${w[e].toFixed(2)}</td>`).join("")}</tr>`).join("")}</tbody></table>
+    ${act.score_method === "target_nontarget" ? `<p class="hint" style="margin-top:8px">목표 쪽(${esc(Object.entries(act.error_sides).filter(([, v]) => v === "target").map(([k]) => k).join(", "))}), 비목표 쪽(${esc(Object.entries(act.error_sides).filter(([, v]) => v === "nontarget").map(([k]) => k).join(", "))}), 사후 보고 쪽(${esc(Object.entries(act.error_sides).filter(([, v]) => v === "report").map(([k]) => k).join(", "))})을 따로 정규화해 ${act.score_side_weights.target}/${act.score_side_weights.nontarget}/${act.score_side_weights.report}로 합칩니다. 보고가 없으면 보고 쪽을 빼고 나머지를 다시 나눕니다.</p>` : ""}
+    ${act.rt_scoring && act.rt_scoring.enabled ? `<p class="hint" style="margin-top:8px">반응 시간 점수 반영: 정답 키 반응 중앙값을 ${act.rt_scoring.floor_ms}~${act.rt_scoring.ceiling_ms} ms로 0~1 환산하고 ${act.rt_scoring.weight} 비중으로 합성합니다.</p>` : ""}`;
+  // 분류 결과
+  const counts = res.counts || {};
+  $("counts").innerHTML = Object.entries(counts).map(([k, v]) => `<span>${["HIT", "LAT", "OMI", "COM", "WRG", "INP", "UNA", "ALN", "NRS", "DEL", "ADD", "ORD", "SHT", "INS", "NEG"].includes(k) ? chip(k) : esc(k)} <b>${v}</b></span>`).join("");
+  $("notes").innerHTML = (res.notes || []).map((n) => `<div class="note ${/산출하지 않음|자료 부족/.test(n) ? "bad" : ""}">${esc(n)}</div>`).join("");
+  const cols = res.rows.length ? Object.keys(res.rows[0]) : [];
+  const cell = (k, v) => { if (v === null || v === undefined) return "—"; if (["판정", "상태"].includes(k)) return chip(v); if (k === "RT" || k === "시각" || k === "입력") return esc(v); return esc(v); };
+  $("rows").innerHTML = res.rows.length ? `<table><thead><tr>${cols.map((c) => `<th ${["RT", "시각"].includes(c) ? 'class="n"' : ""}>${esc(c)}</th>`).join("")}</tr></thead><tbody>${res.rows.map((r) => `<tr>${cols.map((c) => `<td class="${["RT", "시각"].includes(c) ? "n" : (["입력"].includes(c) ? "mono" : "")}">${cell(c, r[c])}</td>`).join("")}</tr>`).join("")}</tbody></table>` : `<p class="muted">입력이 없습니다.</p>`;
+  // 점수 KPI
+  const unit = aid === "song_word" ? `${res.n} + ${res.n_nt || 0} + ${res.n_rep || 0}` : res.n;
+  $("kpis").innerHTML = `<div class="kpi"><div class="v">${sc.insufficient ? "자료 부족" : f1(sc.S)}</div><div class="l">활동 점수 (참고 요약)</div></div>
+    <div class="kpi"><div class="v">${f1(sc.B, 3)}</div><div class="l">오류 부담 B</div></div>
+    <div class="kpi"><div class="v">${esc(unit)}</div><div class="l">유효 기회 ${aid === "song_word" ? "(목표 + 비목표 + 보고)" : ""}</div></div>
+    ${sc.rtPen !== null ? `<div class="kpi"><div class="v">${f1(sc.rtPen, 2)}</div><div class="l">반응 속도 부담 P</div></div>` : ""}`;
+  $("scorenote").innerHTML = (sc.insufficient ? `<div class="note bad">활동 점수를 산출하지 않음: ${esc(sc.insufficient)}</div>` : "") + (sc.rtPen !== null ? `<div class="note" style="background:var(--surface-2);color:var(--muted)">오류만 본 점수 ${f1(sc.S_err)} → 반응 속도 부담을 합성한 점수 ${f1(sc.S)}</div>` : "");
+  // 요소별
+  const maxL = Math.max(...E.map((k) => sc.L[k]), 0.0001);
+  $("elements").innerHTML = `<table><thead><tr><th>요소</th><th class="n">부담 L</th><th class="n">최대 가능 X</th><th class="n">R = L÷X</th><th>분포</th></tr></thead><tbody>${E.map((k) => `<tr><td>${EN[k]}</td><td class="n">${f1(sc.L[k], 3)}</td><td class="n">${f1(sc.X[k], 3)}</td><td class="n">${sc.X[k] > 0.0001 ? f1(sc.L[k] / sc.X[k], 3) : "—"}</td><td><div class="bar"><i style="width:${(sc.L[k] / maxL) * 100}%"></i></div></td></tr>`).join("")}</tbody></table><p class="hint" style="margin-top:6px">가중치가 0인 요소는 이 활동에서 관찰하지 않는 요소라 최대 가능 부담도 0입니다.</p>`;
+  // RT
+  const lat = res.rt_latency && res.rt_latency.length ? res.rt_latency : null;
+  if (sc.rt) $("rtbox").innerHTML = `<div class="counts"><span>시행 수 <b>${sc.rt.n}</b></span><span>중앙값 <b>${f1(sc.rt.median, 0)} ms</b></span><span>범위 <b>${f1(sc.rt.min, 0)}~${f1(sc.rt.max, 0)} ms</b></span>${sc.rt.cv !== undefined ? `<span>변동성(CV) <b>${f1(sc.rt.cv, 2)}</b></span>` : ""}</div>${sc.rt.note ? `<p class="hint" style="margin-top:6px">${esc(sc.rt.note)}</p>` : ""}`;
+  else if (lat) $("rtbox").innerHTML = `<div class="counts"><span>발화 시작 지연 (기록만, 점수 제외)</span><span>시행 수 <b>${lat.length}</b></span><span>중앙값 <b>${f1(A.median(lat), 0)} ms</b></span><span>범위 <b>${f1(Math.min(...lat), 0)}~${f1(Math.max(...lat), 0)} ms</b></span><span>변동성(CV) <b>${lat.length > 1 ? f1(A.pstdev(lat) / A.mean(lat), 2) : "—"}</b></span></div>`;
+  else $("rtbox").innerHTML = `<p class="muted">반응 시간 입력이 없습니다.</p>`;
+  // 오류 내역 + 정정
+  const sev = CFG.scoring.severity, scored = [];
+  const opts = (sel) => `<option value="">자동 분류 유지</option>${act.error_types.map((c) => `<option value="${c}" ${sel === c ? "selected" : ""}>${c} ${esc(label(c))}</option>`).join("")}<option value="__none" ${sel === "__none" ? "selected" : ""}>오류 아님(정정)</option>`;
+  const evRows = res0.errors.map((e0, i) => {
+    const e = res.errors[i], k = ekey(e0), cur = (state.corr[aid] || {})[k];
+    const def = CFG.error_types[e.code], inScore = def && def.in_score && (act.weights[e.code] || (e.attr && act.weights[e.code + ":" + e.attr]));
+    let cells = `<td colspan="${E.length + 1}" class="muted">${def && !def.in_score ? "점수 제외" : "점수 반영 없음"}</td>`;
+    if (inScore) {
+      const base = e.c !== undefined ? e.c : (sev[e.code] !== undefined ? sev[e.code] : sev.default);
+      const side = act.score_method === "target_nontarget" ? ({ target: "목표", nontarget: "비목표", report: "보고" }[act.error_sides[e.code] || "target"]) : "";
+      const row = act.weights[e.attr && act.weights[e.code + ":" + e.attr] ? e.code + ":" + e.attr : e.code];
+      cells = `<td class="n">${f1(base, 2)}${side ? ` <span class="muted">${side}</span>` : ""}</td>${E.map((k2) => `<td class="n">${f1(base * row[k2], 2)}</td>`).join("")}`;
+    }
+    return `<tr><td>${chip(e0.code)}${e.corrected ? ` → ${e.code === "정정: 오류 아님" ? '<span class="chip excl">오류 아님</span>' : chip(e.code)}` : ""}${e.attr ? ` <span class="muted">${esc(e.attr)}</span>` : ""}</td><td>${esc(e0.detail)}</td>${cells}<td><select data-k="${esc(k)}" aria-label="정정">${opts(cur)}</select></td></tr>`;
+  });
+  $("events").innerHTML = res0.errors.length ? `<table><thead><tr><th>분류</th><th>위치</th><th class="n">크기 c</th>${E.map((k) => `<th class="n">${EN[k]}</th>`).join("")}<th>정정</th></tr></thead><tbody>${evRows.join("")}</tbody></table>` : `<p class="muted">분류된 오류가 없습니다.</p>`;
+  // 활동별 추가 지표
+  const ex = $("extra"); ex.hidden = true;
+  if (aid === "song_word") {
+    const r = res; ex.hidden = false;
+    const rp = r.report;
+    const repHTML = rp ? (rp.R === null ? `<div class="note">사후 보고가 없어 보고 쪽은 점수에서 뺐습니다. (실제 ${rp.N}회, 실시간 입력 ${rp.B}회)</div>` : `<div class="counts" style="margin-bottom:10px"><span>실제 횟수 N <b>${rp.N}</b></span><span>보고 R <b>${rp.R}</b></span><span>R−N <b>${rp.signed > 0 ? "+" : ""}${rp.signed}</b></span><span>|R−N| <b>${rp.abs}</b></span><span>보고 오차 크기 <b>${f1(rp.size, 2)}</b></span><span>실시간 입력 B <b>${rp.B}</b></span><span>B−R <b>${rp.press_minus_report > 0 ? "+" : ""}${rp.press_minus_report}</b> <span class="muted">(기록용)</span></span><span class="muted">${esc(rp.status)}</span></div>`) : "";
+    ex.innerHTML = `<h2>사후 등장 횟수 보고</h2>${repHTML}<h2 style="margin-top:14px">요약 지표와 지속 주의 보조 지표</h2><div class="counts" style="margin-bottom:10px"><span>Hit rate <b>${pct(r.rates.hit)}</b></span><span>지연 반응률 <b>${pct(r.rates.lat)}</b></span><span>누락률 <b>${pct(r.rates.omi)}</b></span><span>추가 입력(COM) <b>${r.counts.COM}회</b></span></div>
+      <div class="scroll"><table><thead><tr><th>구간</th><th class="n">목표 기회</th><th class="n">Hit율</th><th class="n">누락률</th><th class="n">RT 중앙값</th></tr></thead><tbody>${r.segments.map((s) => `<tr><td>${s.name}</td><td class="n">${s.목표기회}</td><td class="n">${pct(s.HIT율)}</td><td class="n">${pct(s.누락률)}</td><td class="n">${f1(s.RT중앙값, 0)}</td></tr>`).join("")}</tbody></table></div><p class="hint" style="margin-top:6px">구간별 기회 수가 적으면 비율이 크게 흔들리고, 음원 난이도가 구간마다 다르면 변화를 지속적 주의 저하로 단정하지 않습니다.</p>`;
+  } else if (aid === "voice_react") {
+    const r = res.rates; ex.hidden = false;
+    ex.innerHTML = `<h2>요약 지표</h2><div class="counts"><span>정반응률 <b>${pct(r.hit)}</b></span><span>지연 정반응률 <b>${pct(r.lat)}</b></span><span>누락률 <b>${pct(r.omi)}</b></span><span>오답키율 <b>${pct(r.wrg)}</b></span><span>비전환 추가 입력률 <b>${pct(r.com)}</b></span></div>`;
+  } else if (aid === "repeat_say") {
+    ex.hidden = false;
+    ex.innerHTML = `<h2>표시용 지표 (점수 제외)</h2><div class="counts">${Object.entries(res.metrics).map(([k, v]) => `<span>${esc(k)} <b>${pct(v)}</b></span>`).join("")}</div><p class="hint" style="margin-top:6px">WER 유사 값은 바뀐 단어를 DEL과 ADD 두 건으로 세므로 표준 WER과 다르고 100%를 넘을 수 있습니다.</p>`;
+  }
+  renderSaved();
+}
+
+/* ---------- 저장 ---------- */
+function snapshot() {
+  const { aid, res0, res, sc } = state.last;
+  return { id: "r" + Date.now().toString(36), ts: new Date().toISOString(), aid, label: CFG.activities[aid].label, test: $("testflag").checked, config_version: CFG.version, config_status: CFG.status,
+    raw_input: JSON.parse(JSON.stringify(state.inputs[aid])), auto_events: res0.errors.map((e) => ({ code: e.code, c: e.c, attr: e.attr, detail: e.detail })),
+    corrections: Object.assign({}, state.corr[aid] || {}), post_report: res.report || null, data: { n: res.n, n_nt: res.n_nt, n_rep: res.n_rep, errors: res.errors.filter((e) => e.code !== "정정: 오류 아님").map((e) => ({ code: e.code, c: e.c, attr: e.attr })), rt: res.rt, aln_rate: res.aln_rate },
+    counts: res.counts, result: { S: sc.S, B: sc.B, N: sc.N, L: sc.L, rt: sc.rt, rt_penalty: sc.rtPen, insufficient: sc.insufficient } };
+}
+function renderSaved() {
+  const recs = state.records;
+  $("saved").innerHTML = recs.length ? `<table><thead><tr><th>시각</th><th>활동</th><th class="n">점수</th><th class="n">기회</th><th>구분</th><th></th></tr></thead><tbody>${recs.map((r) => `<tr><td class="mono">${esc(r.ts.slice(5, 16).replace("T", " "))}</td><td>${esc(r.label)}</td><td class="n">${r.result.insufficient ? "자료 부족" : f1(r.result.S)}</td><td class="n">${r.result.N}</td><td>${r.test ? '<span class="chip excl">테스트</span>' : '<span class="chip ok">집계 대상</span>'}</td><td><button class="btn small" data-del="${r.id}">삭제</button></td></tr>`).join("")}</tbody></table>` : `<p class="muted">아직 저장한 기록이 없습니다.${storeOk ? "" : " 이 환경에서는 브라우저 저장소를 쓸 수 없어 새로 고치면 사라집니다."}</p>`;
+  const use = recs.filter((r) => !(r.test && CFG.test_mode.exclude_session_from_weekly));
+  const p = A.profile(CFG, use.map((r) => ({ aid: r.aid, data: r.data })));
+  $("weekly").innerHTML = use.length ? `<table><thead><tr><th>요소</th><th class="n">부담 L</th><th class="n">최대 가능 X</th><th class="n">R</th><th class="n">지수(100×(1−R))</th></tr></thead><tbody>${E.map((k) => `<tr><td>${EN[k]}</td>${p[k] ? `<td class="n">${f1(p[k].L, 3)}</td><td class="n">${f1(p[k].X, 3)}</td><td class="n">${f1(p[k].R, 3)}</td><td class="n">${f1(p[k].index)}</td>` : `<td colspan="4" class="muted">${CFG.report.insufficient_data_label}</td>`}</tr>`).join("")}</tbody></table><p class="hint" style="margin-top:6px">활동 점수를 평균내지 않고 모든 저장 기록의 오류 부담을 요소별로 다시 모아, 활동별 노출(기회 수 × 가중치)로 보정합니다.</p>` : `<p class="muted">집계 대상 기록이 없습니다.</p>`;
+  $("json").textContent = JSON.stringify(recs, null, 1);
+}
+
+/* ---------- 연결 ---------- */
+function mount() {
+  $("cfgver").textContent = "config v" + CFG.version + " · " + CFG.status;
+  $("tabs").innerHTML = ACT_ORDER.map((a) => `<button class="tab" role="tab" id="tab_${a}" aria-selected="${a === state.aid}" data-a="${a}">${esc(CFG.activities[a].label)}<small>${SUB[a]}</small></button>`).join("");
+  $("inputs").innerHTML = inputsHTML(state.aid);
+  run();
+}
+document.addEventListener("input", (e) => { if (e.target.closest("#inputs")) { readInputs(); state.corr[state.aid] = {}; run(); } });
+document.addEventListener("change", (e) => {
+  const sel = e.target.closest("select[data-k]");
+  if (sel) { const c = (state.corr[state.aid] = state.corr[state.aid] || {}); if (sel.value) c[sel.dataset.k] = sel.value; else delete c[sel.dataset.k]; run(); }
+});
+document.addEventListener("click", (e) => {
+  const t = e.target.closest(".tab");
+  if (t) { readInputs(); state.aid = t.dataset.a; mount(); return; }
+  const d = e.target.closest("[data-del]");
+  if (d) { state.records = state.records.filter((r) => r.id !== d.dataset.del); persist(); renderSaved(); }
+});
+$("sample").addEventListener("click", () => { state.inputs[state.aid] = JSON.parse(JSON.stringify(SAMPLES[state.aid])); state.corr[state.aid] = {}; $("inputs").innerHTML = inputsHTML(state.aid); run(); });
+$("save").addEventListener("click", () => { readInputs(); run(); state.records.unshift(snapshot()); persist(); renderSaved(); $("savemsg").textContent = "저장했습니다. (" + CFG.activities[state.aid].label + ")"; });
+$("copyjson").addEventListener("click", () => {
+  const txt = JSON.stringify(state.records, null, 1);
+  const done = (m) => { $("copymsg").textContent = m; };
+  try { navigator.clipboard.writeText(txt).then(() => done("복사했습니다."), () => { const r = document.createRange(); r.selectNodeContents($("json")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); done("선택했습니다. 직접 복사하세요."); }); }
+  catch (err) { const r = document.createRange(); r.selectNodeContents($("json")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); done("선택했습니다. 직접 복사하세요."); }
+});
+mount();
+</script>
+</body></html>

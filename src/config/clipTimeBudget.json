@@ -1,0 +1,6 @@
+{
+  "_comment": "Step 5 part 9. When the REAL durations of the spoken guide, block reward and activity-end clips are known, the time estimate uses them instead of the assumed introS / blockRewardS / evaluationS: intro = guide clip + introPadS (click on 확인 and reading the pad help), block end = reward clip + rewardPadS (the 계속하기 click), evaluation = end clip + ratingS (the participation rating). The three pads are ASSUMPTIONS (ratingS keeps the 6.6 s derived in activityTimeBudgetOverrides.json). Without clips the old values apply.",
+  "introPadS": 8,
+  "rewardPadS": 1.5,
+  "ratingS": 6.6
+}

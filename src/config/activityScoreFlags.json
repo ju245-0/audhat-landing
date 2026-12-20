@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 5 part 4. useProvisionalActivityScoreWeights: false (default) = the real config weights are used, which are all 0, so the result card shows 가중치 미설정. true = the PROVISIONAL demo weights in activityScoreWeights.demo.json are used for the card (for looking at the screen only; NOT a decision).",
+  "useProvisionalActivityScoreWeights": true
+}

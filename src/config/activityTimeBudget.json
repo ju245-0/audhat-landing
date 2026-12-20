@@ -1,0 +1,47 @@
+{
+  "_comment": "Time budget per activity. Target: everything (explanation, practice, main blocks, block rewards, evaluation) takes about 5 minutes. EVERY number below is an ASSUMPTION unless its note says it comes from the legacy app. Replace them with measured values after the pilot.",
+  "targetSeconds": 300,
+  "limits": { "maxBlocks": 20, "maxItemsPerBlock": 60 },
+  "defaults": {
+    "_comment": "Used for activities that do not say otherwise. ASSUMPTIONS.",
+    "introS": 30,
+    "practiceS": 0,
+    "blockRewardS": 8,
+    "evaluationS": 20
+  },
+  "activities": {
+    "voice_reaction": {
+      "_comment": "Item = one problem (one script). Stimulus time per problem comes from the real clip durations (estimator input). introS: guide text/voice + reference voice (+ one replay) ASSUMPTION. perItemFixedS: cue + reference listening before each problem ASSUMPTION. perItemGapS: wait between problems 5 s (legacy betweenProblemsS).",
+      "introS": 40, "practiceS": 0, "perItemFixedS": 6, "perItemGapS": 5, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 3,
+      "defaultItemSeconds": 45
+    },
+    "instruction_key": {
+      "_comment": "Item = one instruction. defaultItemSeconds from the legacy estimate (13 s: ITI 1 s + voice about 6 s + answer 5-6 s) ASSUMPTION. practiceS: 2 practice instructions.",
+      "introS": 40, "practiceS": 30, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 4, "defaultItemSeconds": 13
+    },
+    "cheongbaek_flags": {
+      "_comment": "Item = one instruction. defaultItemSeconds: legacy estimate (4 s) ASSUMPTION.",
+      "introS": 40, "practiceS": 20, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 4, "defaultItemSeconds": 4
+    },
+    "shape_direction_switch": {
+      "_comment": "Item = one trial. defaultItemSeconds: legacy estimate (6 s) ASSUMPTION.",
+      "introS": 40, "practiceS": 40, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 4, "defaultItemSeconds": 6
+    },
+    "song_word": {
+      "_comment": "Item = one song (+ report afterwards). defaultItemSeconds: legacy estimate (60 s) ASSUMPTION.",
+      "introS": 30, "practiceS": 0, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 2, "defaultItemSeconds": 60
+    },
+    "recall_answer": {
+      "_comment": "Item = one story with 2 questions. defaultItemSeconds: legacy estimate (60 s per block) ASSUMPTION.",
+      "introS": 30, "practiceS": 0, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 3, "defaultItemSeconds": 60
+    },
+    "listening_in_noise": {
+      "_comment": "Item = one passage with 2 questions. defaultItemSeconds: legacy estimate (70 s per block) ASSUMPTION.",
+      "introS": 40, "practiceS": 0, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 3, "defaultItemSeconds": 70
+    },
+    "dictation": {
+      "_comment": "Item = one sentence. defaultItemSeconds: legacy estimate (12 s) ASSUMPTION.",
+      "introS": 30, "practiceS": 0, "perItemFixedS": 0, "perItemGapS": 0, "blockRewardS": 8, "evaluationS": 20, "maxBlocks": 3, "defaultItemSeconds": 12
+    }
+  }
+}

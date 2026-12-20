@@ -1,0 +1,13 @@
+{
+  "provenance": {
+    "copiedFrom": "legacy_python/activities/cheongbaek_flags/config.py + config/difficulty.json (level 1 base)",
+    "provisional": true,
+    "note": "Values copied from the legacy app (most are marked [가정] there). PROVISIONAL: passed into the activity as a settings object, never hard-coded in logic."
+  },
+  "practiceTrials": 4,
+  "practiceShowCorrectAnswer": true,
+  "leadInMs": 1500,
+  "chatterMs": 30,
+  "speechThresholdDb": -40,
+  "level": { "negationRatio": 0.15, "compoundRatio": 0.0, "intervalS": 4.0 }
+}

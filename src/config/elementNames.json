@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 8 (NEW mapping file, nothing reads it yet): the element names used in scoring_v3/constants.js (short, 2026-11-18 brief) next to the names in constructs.json and CLAUDE.md (long). The ids are the same everywhere. Which spelling the screens show is an open decision; no existing value was changed. Tier words: scoring_v3 'main' / 'auxiliary'; constructs.json 'main' / 'supporting' (보조 요소).",
+  "elements": {
+    "selective": { "scoring_v3": "청각적 선택적 주의", "constructs_json": "청각적 선택적 주의력" },
+    "sustained": { "scoring_v3": "청각적 지속적 주의", "constructs_json": "청각적 지속적 주의력" },
+    "switching": { "scoring_v3": "청각적 전환 주의", "constructs_json": "청각적 전환 주의력" },
+    "inhibition": { "scoring_v3": "청각 기반 억제", "constructs_json": "청각 기반 억제력" },
+    "working_memory": { "scoring_v3": "청각적 작업기억", "constructs_json": "청각적 작업기억력" },
+    "processing_speed": { "scoring_v3": "정보처리속도", "constructs_json": "정보처리속도" }
+  },
+  "tiers": { "main": { "scoring_v3": "main", "constructs_json": "main" }, "auxiliary": { "scoring_v3": "auxiliary", "constructs_json": "supporting" } }
+}

@@ -1,0 +1,28 @@
+# AUDHAT on Cloudflare Workers + D1. NOT deployed from here; see docs/d1_port_log.md ("돌아와서 할 일") for the steps.
+# No secret belongs in this file. The pepper is set with:  npx wrangler secret put AUDHAT_TOKEN_PEPPER
+name = "audhat"
+main = "dist-worker/index.js"            # npm run worker:build
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]  # node:crypto (scrypt for passwords), node:async_hooks
+
+[assets]
+directory = "./dist"                     # npm run build (the front end)
+binding = "ASSETS"
+run_worker_first = ["/auth", "/auth/*", "/caregivers", "/caregivers/*", "/clients", "/clients/*", "/experts", "/healthz", "/links", "/links/*", "/me", "/my", "/my/*", "/notes", "/notes/*", "/records", "/settings", "/settings/*", "/subjects", "/subjects/*", "/users", "/users/*"]
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "audhat"
+database_id = "a02987c8-61a9-4d29-94f8-c631d344b9ec"
+migrations_dir = "worker/migrations"     # 0001_init.sql (generated), 0002_rate_limits.sql
+
+[vars]
+# Free plan: Worker CPU is 10 ms per request, and scrypt N=16384 takes ~32 ms here (docs/d1_free_plan.md). N=2048 is ~4 ms. Applies to NEW password hashes only
+# (login / activation / reset); the cost is stored inside each hash. Raise it (or delete this line for the default 16384) on a paid plan.
+AUDHAT_SCRYPT_N = "2048"
+# AUDHAT_ORIGIN = "https://your-domain.example"   # extra allowed Origin(s) for the CSRF check (comma separated); same-origin needs nothing
+# AUDHAT_HSTS = "1"                               # turn the Strict-Transport-Security header on once HTTPS is final
+
+[triggers]
+crons = ["17 3 * * *"]                   # once a day (03:17 UTC): removes ended sessions and old codes (worker/index.js scheduled())

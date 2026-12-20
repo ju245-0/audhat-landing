@@ -1,0 +1,1586 @@
+{
+ "stories": [
+  {
+   "story_id": "LIN_D01",
+   "text": "안녕하세요, 푸른병원입니다. 내일 오전 10시에 진료 예약이 잡혀 있어요. 접수는 이층 창구에서 하시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 11시로 바뀌었어요.",
+   "info_units": [
+    {
+     "forms": [
+      "푸른병원"
+     ]
+    },
+    {
+     "forms": [
+      "10시"
+     ]
+    },
+    {
+     "forms": [
+      "이층"
+     ]
+    },
+    {
+     "forms": [
+      "11시"
+     ]
+    }
+   ],
+   "word_count": 21,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "병원",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "안녕하세요, 푸른병원입니다. 내일 오전 열 시에 진료 예약이 잡혀 있어요. 접수는 이층 창구에서 하시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 열한 시로 바뀌었어요."
+   }
+  },
+  {
+   "story_id": "LIN_D02",
+   "text": "여기는 바다식당입니다. 토요일 저녁 6시에 네 분 자리를 예약해 두었어요. 창가 자리로 준비할게요. 잠깐만요, 창가 자리가 다 찼네요. 안쪽 방으로 안내해 드릴게요.",
+   "info_units": [
+    {
+     "forms": [
+      "바다식당"
+     ]
+    },
+    {
+     "forms": [
+      "토요일"
+     ]
+    },
+    {
+     "forms": [
+      "네 분"
+     ]
+    },
+    {
+     "forms": [
+      "창가"
+     ]
+    },
+    {
+     "forms": [
+      "안쪽 방"
+     ]
+    }
+   ],
+   "word_count": 22,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "식당",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "여기는 바다식당입니다. 토요일 저녁 여섯 시에 네 분 자리를 예약해 두었어요. 창가 자리로 준비할게요. 잠깐만요, 창가 자리가 다 찼네요. 안쪽 방으로 안내해 드릴게요."
+   }
+  },
+  {
+   "story_id": "LIN_D03",
+   "text": "여보세요, 노랑택배입니다. 주문하신 책 두 권을 오늘 저녁에 가져다 드릴게요. 집에 아무도 안 계시면 문 앞에 놓을게요. 아, 잠시만요. 문 앞 말고 옆집에 맡기겠습니다.",
+   "info_units": [
+    {
+     "forms": [
+      "노랑택배"
+     ]
+    },
+    {
+     "forms": [
+      "책 두 권"
+     ]
+    },
+    {
+     "forms": [
+      "저녁"
+     ]
+    },
+    {
+     "forms": [
+      "문 앞"
+     ]
+    },
+    {
+     "forms": [
+      "옆집"
+     ]
+    }
+   ],
+   "word_count": 24,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "택배",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D04",
+   "text": "이번 열차는 3호선 대화행입니다. 다음 역은 교대역입니다. 내리실 문은 왼쪽입니다. 아, 방금 안내를 바로잡습니다. 내리실 문은 오른쪽입니다.",
+   "info_units": [
+    {
+     "forms": [
+      "삼호선"
+     ]
+    },
+    {
+     "forms": [
+      "대화행"
+     ]
+    },
+    {
+     "forms": [
+      "교대역"
+     ]
+    },
+    {
+     "forms": [
+      "오른쪽"
+     ]
+    }
+   ],
+   "word_count": 17,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "지하철",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "이번 열차는 삼호선 대화행입니다. 다음 역은 교대역입니다. 내리실 문은 왼쪽입니다. 아, 방금 안내를 바로잡습니다. 내리실 문은 오른쪽입니다."
+   }
+  },
+  {
+   "story_id": "LIN_D05",
+   "text": "안녕하세요, 시립도서관입니다. 빌리신 책은 다음 주 월요일까지 돌려주세요. 반납은 일층 안내데스크에서 받습니다. 아, 정정할게요. 월요일은 휴관이라 화요일까지 반납하시면 돼요.",
+   "info_units": [
+    {
+     "forms": [
+      "시립도서관"
+     ]
+    },
+    {
+     "forms": [
+      "월요일"
+     ]
+    },
+    {
+     "forms": [
+      "일층 안내데스크"
+     ]
+    },
+    {
+     "forms": [
+      "화요일"
+     ]
+    }
+   ],
+   "word_count": 19,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "도서관",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D06",
+   "text": "영화 시간 안내입니다. 예매하신 영화는 오후 3시 20분에 시작해요. 상영관은 이관이고 좌석은 맨 뒷줄이에요. 앗, 상영관이 바뀌었어요. 삼관으로 입장해 주세요.",
+   "info_units": [
+    {
+     "forms": [
+      "오후 3시 20분"
+     ]
+    },
+    {
+     "forms": [
+      "이관"
+     ]
+    },
+    {
+     "forms": [
+      "맨 뒷줄"
+     ]
+    },
+    {
+     "forms": [
+      "삼관"
+     ]
+    }
+   ],
+   "word_count": 20,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "영화관",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "영화 시간 안내입니다. 예매하신 영화는 오후 세 시 이십 분에 시작해요. 상영관은 이관이고 좌석은 맨 뒷줄이에요. 앗, 상영관이 바뀌었어요. 삼관으로 입장해 주세요."
+   }
+  },
+  {
+   "story_id": "LIN_D07",
+   "text": "마트 안내 방송입니다. 오늘 사과는 한 봉지에 삼천 원입니다. 계란도 함께 할인 중이에요. 잠시만요, 사과 가격이 달라졌습니다. 사과는 이천 원으로 더 싸게 드립니다.",
+   "info_units": [
+    {
+     "forms": [
+      "사과"
+     ]
+    },
+    {
+     "forms": [
+      "삼천 원"
+     ]
+    },
+    {
+     "forms": [
+      "계란"
+     ]
+    },
+    {
+     "forms": [
+      "이천 원"
+     ]
+    }
+   ],
+   "word_count": 23,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "마트",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D08",
+   "text": "우체국입니다. 보내신 소포는 내일 오전에 부산에 도착해요. 받는 분 이름은 김민수 님이에요. 아, 날씨 때문에 하루 늦어져요. 모레 오전에 도착합니다.",
+   "info_units": [
+    {
+     "forms": [
+      "소포"
+     ]
+    },
+    {
+     "forms": [
+      "내일"
+     ]
+    },
+    {
+     "forms": [
+      "부산"
+     ]
+    },
+    {
+     "forms": [
+      "김민수"
+     ]
+    },
+    {
+     "forms": [
+      "모레"
+     ]
+    }
+   ],
+   "word_count": 20,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "우체국",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D09",
+   "text": "약국입니다. 처방받으신 약은 하루 세 번 드세요. 식사 후 삼십 분에 드시면 돼요. 아, 죄송해요, 잘못 말했어요. 하루 두 번으로 드세요.",
+   "info_units": [
+    {
+     "forms": [
+      "세 번"
+     ]
+    },
+    {
+     "forms": [
+      "식사 후"
+     ]
+    },
+    {
+     "forms": [
+      "삼십 분"
+     ]
+    },
+    {
+     "forms": [
+      "두 번"
+     ]
+    }
+   ],
+   "word_count": 21,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "약국",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D10",
+   "text": "미용실입니다. 예약하신 머리 손질은 금요일 오후 4시예요. 담당은 하나 선생님이세요. 어머, 선생님께 급한 일이 생겼어요. 담당이 다솜 선생님으로 바뀌었습니다.",
+   "info_units": [
+    {
+     "forms": [
+      "금요일"
+     ]
+    },
+    {
+     "forms": [
+      "오후 4시"
+     ]
+    },
+    {
+     "forms": [
+      "하나"
+     ]
+    },
+    {
+     "forms": [
+      "다솜"
+     ]
+    }
+   ],
+   "word_count": 19,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "미용실",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "미용실입니다. 예약하신 머리 손질은 금요일 오후 네 시예요. 담당은 하나 선생님이세요. 어머, 선생님께 급한 일이 생겼어요. 담당이 다솜 선생님으로 바뀌었습니다."
+   }
+  },
+  {
+   "story_id": "LIN_D11",
+   "text": "학교 알림입니다. 이번 소풍은 다음 주 수요일에 가요. 장소는 큰 공원이고 도시락을 싸 오세요. 아, 비 소식이 있어요. 소풍은 목요일로 미룹니다.",
+   "info_units": [
+    {
+     "forms": [
+      "수요일"
+     ]
+    },
+    {
+     "forms": [
+      "큰 공원"
+     ]
+    },
+    {
+     "forms": [
+      "도시락"
+     ]
+    },
+    {
+     "forms": [
+      "목요일"
+     ]
+    }
+   ],
+   "word_count": 21,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "학교",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D12",
+   "text": "공항 안내입니다. 제주행 비행기는 십이번 게이트에서 탑승해요. 출발 시간은 오후 5시입니다. 어, 게이트가 바뀌었네요. 이십삼번 게이트로 가 주세요.",
+   "info_units": [
+    {
+     "forms": [
+      "제주행"
+     ]
+    },
+    {
+     "forms": [
+      "십이번"
+     ]
+    },
+    {
+     "forms": [
+      "오후 5시"
+     ]
+    },
+    {
+     "forms": [
+      "이십삼번"
+     ]
+    }
+   ],
+   "word_count": 18,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "공항",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "공항 안내입니다. 제주행 비행기는 십이번 게이트에서 탑승해요. 출발 시간은 오후 다섯 시입니다. 어, 게이트가 바뀌었네요. 이십삼번 게이트로 가 주세요."
+   }
+  },
+  {
+   "story_id": "LIN_D13",
+   "text": "안녕하세요, 에어컨 수리 기사입니다. 내일 오전에 방문해서 고장 난 에어컨을 고칠게요. 수리비는 오만 원쯤 나와요. 아, 부품을 확인해 보니 더 싸네요. 삼만 원이면 됩니다.",
+   "info_units": [
+    {
+     "forms": [
+      "에어컨"
+     ]
+    },
+    {
+     "forms": [
+      "내일 오전"
+     ]
+    },
+    {
+     "forms": [
+      "오만 원"
+     ]
+    },
+    {
+     "forms": [
+      "삼만 원"
+     ]
+    }
+   ],
+   "word_count": 24,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "수리",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D14",
+   "text": "체육관 안내입니다. 수영 수업은 매주 화요일 아침에 있어요. 준비물은 수영모와 수건이에요. 아, 수업 요일이 바뀌었습니다. 이제 금요일 아침에 해요.",
+   "info_units": [
+    {
+     "forms": [
+      "화요일"
+     ]
+    },
+    {
+     "forms": [
+      "아침"
+     ]
+    },
+    {
+     "forms": [
+      "수영모와 수건"
+     ]
+    },
+    {
+     "forms": [
+      "금요일"
+     ]
+    }
+   ],
+   "word_count": 19,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "체육관",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D15",
+   "text": "버스 안내입니다. 공항으로 가는 버스는 오번 정류장에서 타세요. 요금은 이천 원이에요. 어, 정류장 공사가 있어요. 칠번 정류장으로 가 주세요.",
+   "info_units": [
+    {
+     "forms": [
+      "공항"
+     ]
+    },
+    {
+     "forms": [
+      "오번"
+     ]
+    },
+    {
+     "forms": [
+      "이천 원"
+     ]
+    },
+    {
+     "forms": [
+      "칠번"
+     ]
+    }
+   ],
+   "word_count": 19,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "버스",
+    "mid_passage_changes": 1,
+    "status": "demo_authored"
+   }
+  },
+  {
+   "story_id": "LIN_D16",
+   "text": "전시회 안내입니다. 그림 전시는 이층 전시실에서 열려요. 입장은 오전 9시부터 가능합니다. 입장료는 오천 원이에요. 아, 오늘만 무료로 바뀌었어요.",
+   "info_units": [
+    {
+     "forms": [
+      "그림"
+     ]
+    },
+    {
+     "forms": [
+      "이층"
+     ]
+    },
+    {
+     "forms": [
+      "오전 9시"
+     ]
+    },
+    {
+     "forms": [
+      "오천 원"
+     ]
+    },
+    {
+     "forms": [
+      "무료"
+     ]
+    }
+   ],
+   "word_count": 18,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "전시회",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "전시회 안내입니다. 그림 전시는 이층 전시실에서 열려요. 입장은 오전 아홉 시부터 가능합니다. 입장료는 오천 원이에요. 아, 오늘만 무료로 바뀌었어요."
+   }
+  },
+  {
+   "story_id": "LIN_D17",
+   "text": "여행 모임 안내예요. 이번 주 토요일 아침 7시에 서울역에서 만나요. 우리는 기차를 타고 강릉에 갈 거예요. 아, 기차표가 매진됐어요. 대신 버스로 가기로 했어요.",
+   "info_units": [
+    {
+     "forms": [
+      "토요일"
+     ]
+    },
+    {
+     "forms": [
+      "아침 7시"
+     ]
+    },
+    {
+     "forms": [
+      "서울역"
+     ]
+    },
+    {
+     "forms": [
+      "강릉"
+     ]
+    },
+    {
+     "forms": [
+      "버스"
+     ]
+    }
+   ],
+   "word_count": 23,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "여행",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "여행 모임 안내예요. 이번 주 토요일 아침 일곱 시에 서울역에서 만나요. 우리는 기차를 타고 강릉에 갈 거예요. 아, 기차표가 매진됐어요. 대신 버스로 가기로 했어요."
+   }
+  },
+  {
+   "story_id": "LIN_D18",
+   "text": "세탁소입니다. 맡기신 코트는 수요일에 찾으러 오세요. 영업은 저녁 7시까지예요. 코트는 파란색이었죠. 아, 아니에요, 검은색이네요.",
+   "info_units": [
+    {
+     "forms": [
+      "코트"
+     ]
+    },
+    {
+     "forms": [
+      "수요일"
+     ]
+    },
+    {
+     "forms": [
+      "저녁 7시"
+     ]
+    },
+    {
+     "forms": [
+      "검은색"
+     ]
+    }
+   ],
+   "word_count": 14,
+   "sentence_count": 5,
+   "difficulty_metadata": {
+    "scenario": "세탁소",
+    "mid_passage_changes": 1,
+    "status": "demo_authored",
+    "tts_text": "세탁소입니다. 맡기신 코트는 수요일에 찾으러 오세요. 영업은 저녁 일곱 시까지예요. 코트는 파란색이었죠. 아, 아니에요, 검은색이네요."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "LIN_D01Q1",
+   "story_id": "LIN_D01",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "time",
+   "question_text": "진료는 몇 시에 시작하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "11시",
+     "accepted": [
+      "열한시",
+      "열한 시",
+      "오전 11시",
+      "11시"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "10시",
+     "열시",
+     "열 시",
+     "오전 10시"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D01Q2",
+   "story_id": "LIN_D01",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "접수는 몇 층에서 하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이층",
+     "accepted": [
+      "2층",
+      "이층 창구"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D02Q1",
+   "story_id": "LIN_D02",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "place",
+   "question_text": "어느 자리로 안내되나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "안쪽",
+     "accepted": [
+      "안쪽방",
+      "안쪽 방"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "창가",
+     "창가자리",
+     "창가 자리"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D02Q2",
+   "story_id": "LIN_D02",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "예약한 인원은 몇 명인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "네 명",
+     "accepted": [
+      "4명",
+      "네명",
+      "네 분",
+      "네분",
+      "4"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D03Q1",
+   "story_id": "LIN_D03",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "place",
+   "question_text": "택배는 어디에 맡기나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "옆집",
+     "accepted": [
+      "옆집에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "문앞",
+     "문 앞"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D03Q2",
+   "story_id": "LIN_D03",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "주문한 물건은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "책",
+     "accepted": [
+      "책 두 권",
+      "책두권"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D04Q1",
+   "story_id": "LIN_D04",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "place",
+   "question_text": "내리는 문은 어느 쪽인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "오른쪽",
+     "accepted": [
+      "오른",
+      "오른쪽문"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "왼쪽",
+     "왼",
+     "왼쪽문"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D04Q2",
+   "story_id": "LIN_D04",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "다음 역은 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "교대역",
+     "accepted": [
+      "교대"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D05Q1",
+   "story_id": "LIN_D05",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "time",
+   "question_text": "책은 무슨 요일까지 반납하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "화요일",
+     "accepted": [
+      "화요일까지",
+      "화"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "월요일",
+     "월요일까지",
+     "월"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D05Q2",
+   "story_id": "LIN_D05",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "반납은 어디에서 받나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "안내데스크",
+     "accepted": [
+      "안내 데스크",
+      "일층 안내데스크",
+      "일층",
+      "1층"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D06Q1",
+   "story_id": "LIN_D06",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "place",
+   "question_text": "어느 상영관으로 입장하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "삼관",
+     "accepted": [
+      "3관",
+      "삼 관"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "이관",
+     "2관",
+     "이 관"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D06Q2",
+   "story_id": "LIN_D06",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "좌석은 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "뒷줄",
+     "accepted": [
+      "맨뒷줄",
+      "맨 뒷줄",
+      "뒤"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D07Q1",
+   "story_id": "LIN_D07",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "number",
+   "question_text": "사과는 얼마인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이천원",
+     "accepted": [
+      "이천 원",
+      "2000원",
+      "2천 원",
+      "이천"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "삼천원",
+     "삼천 원",
+     "3000원",
+     "삼천"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D07Q2",
+   "story_id": "LIN_D07",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "함께 할인하는 것은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "계란",
+     "accepted": [
+      "달걀"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D08Q1",
+   "story_id": "LIN_D08",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "time",
+   "question_text": "소포는 언제 도착하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "모레",
+     "accepted": [
+      "모레 오전"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "내일",
+     "내일 오전"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D08Q2",
+   "story_id": "LIN_D08",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "소포는 어느 도시로 가나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "부산",
+     "accepted": [
+      "부산에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D09Q1",
+   "story_id": "LIN_D09",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "number",
+   "question_text": "약은 하루에 몇 번 먹나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "두번",
+     "accepted": [
+      "두 번",
+      "2번",
+      "2회",
+      "이회"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "세번",
+     "세 번",
+     "3번",
+     "삼회"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D09Q2",
+   "story_id": "LIN_D09",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "약은 언제 먹나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "식후",
+     "accepted": [
+      "식사 후",
+      "식사후",
+      "밥 먹고",
+      "밥먹고"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D10Q1",
+   "story_id": "LIN_D10",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "person",
+   "question_text": "담당 선생님은 누구인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "다솜",
+     "accepted": [
+      "다솜 선생님",
+      "다솜선생님"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "하나",
+     "하나 선생님",
+     "하나선생님"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D10Q2",
+   "story_id": "LIN_D10",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "예약은 무슨 요일인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "금요일",
+     "accepted": [
+      "금"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D11Q1",
+   "story_id": "LIN_D11",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "time",
+   "question_text": "소풍은 무슨 요일에 가나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "목요일",
+     "accepted": [
+      "목",
+      "목요일에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "수요일",
+     "수",
+     "수요일에"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D11Q2",
+   "story_id": "LIN_D11",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "무엇을 싸 와야 하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "도시락",
+     "accepted": [
+      "도시락을"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D12Q1",
+   "story_id": "LIN_D12",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "number",
+   "question_text": "어느 게이트로 가나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이십삼번",
+     "accepted": [
+      "이십삼 번",
+      "23번",
+      "이십삼"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "십이번",
+     "십이 번",
+     "12번",
+     "십이"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D12Q2",
+   "story_id": "LIN_D12",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "비행기는 어디로 가나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "제주",
+     "accepted": [
+      "제주도",
+      "제주행"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D13Q1",
+   "story_id": "LIN_D13",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "number",
+   "question_text": "수리비는 얼마인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "삼만원",
+     "accepted": [
+      "삼만 원",
+      "3만원",
+      "3만 원",
+      "삼만"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "오만원",
+     "오만 원",
+     "5만원",
+     "오만"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D13Q2",
+   "story_id": "LIN_D13",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "무엇을 고치나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "에어컨",
+     "accepted": [
+      "에어콘"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D14Q1",
+   "story_id": "LIN_D14",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "time",
+   "question_text": "수영 수업은 무슨 요일인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "금요일",
+     "accepted": [
+      "금",
+      "금요일에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "화요일",
+     "화"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D14Q2",
+   "story_id": "LIN_D14",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "수영 수업은 하루 중 언제 있나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "아침",
+     "accepted": [
+      "아침에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D15Q1",
+   "story_id": "LIN_D15",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "number",
+   "question_text": "어느 정류장에서 타나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "칠번",
+     "accepted": [
+      "칠 번",
+      "7번",
+      "칠"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "오번",
+     "오 번",
+     "5번",
+     "오"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D15Q2",
+   "story_id": "LIN_D15",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "버스 요금은 얼마인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이천원",
+     "accepted": [
+      "이천 원",
+      "2000원",
+      "2천 원",
+      "이천"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D16Q1",
+   "story_id": "LIN_D16",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "number",
+   "question_text": "입장료는 얼마인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "무료",
+     "accepted": [
+      "공짜",
+      "0원"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "오천원",
+     "오천 원",
+     "5000원",
+     "오천"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D16Q2",
+   "story_id": "LIN_D16",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "전시는 몇 층에서 하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이층",
+     "accepted": [
+      "2층",
+      "이층 전시실"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D17Q1",
+   "story_id": "LIN_D17",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "object",
+   "question_text": "무엇을 타고 가나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "버스",
+     "accepted": [
+      "버스로",
+      "고속버스"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "기차",
+     "기차를"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D17Q2",
+   "story_id": "LIN_D17",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "어디로 가나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "강릉",
+     "accepted": [
+      "강릉에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  },
+  {
+   "question_id": "LIN_D18Q1",
+   "story_id": "LIN_D18",
+   "order_in_block": 1,
+   "question_type": "attribute",
+   "answer_category": "attribute",
+   "question_text": "코트는 무슨 색인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "검은색",
+     "accepted": [
+      "검정",
+      "검정색",
+      "검은",
+      "까만색"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [
+     "파란색",
+     "파랑",
+     "파랑색",
+     "파란"
+    ],
+    "has_change": true
+   }
+  },
+  {
+   "question_id": "LIN_D18Q2",
+   "story_id": "LIN_D18",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "코트는 무슨 요일에 찾나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "수요일",
+     "accepted": [
+      "수",
+      "수요일에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "pre_change_accepted": [],
+    "has_change": false
+   }
+  }
+ ]
+}

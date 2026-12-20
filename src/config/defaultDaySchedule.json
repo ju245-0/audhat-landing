@@ -1,0 +1,6 @@
+{
+  "_comment": "Built-in day schedule, used when the participant has NO usable designer settings (a fresh server: no settings version, or the personalization values / connection table are not complete). Same row format as personalization.daySchedule (src/designer/allocation.js). Day 1 = every activity (mode 'all'), the whole day fixed at totalMinutes (guide and practice are part of it and are NOT shortened); the time per activity is totalMinutes x 60 / number of activities, rounded to the nearest whole second. Days after the last row keep the old 3-activity stub (src/config/dailyActivities.json). No weight or connection-table number lives here. totalMinutes 25 = user decision (day-1 total); everything else is unchanged.",
+  "daySchedule": [
+    { "fromDay": 1, "toDay": 1, "mode": "all", "totalMinutes": 25 }
+  ]
+}

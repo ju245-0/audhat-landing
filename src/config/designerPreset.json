@@ -1,0 +1,1060 @@
+{
+  "format": "audhat-designer-settings",
+  "allExamples": true,
+  "schemaVersion": 1,
+  "settingsVersion": 0,
+  "savedAt": null,
+  "note": "예시값 (확정 전)",
+  "_comment": "Example values (예시, not decided). allExamples marks every number as an example. Cells not listed are UNSET, except columns of a row that must be filled to compute (0 = no relation). unit_ratio rows: tag cells = 1 mark the tags of the condition (any / none / all); time rows (kind aggregate) = mean of rt_ms.",
+  "activityScoreWeights": {
+    "instruction_key": {
+      "correct": 1,
+      "errors": {
+        "WRG": 0,
+        "COM": 0,
+        "LAT": 0.5,
+        "SHT": 0.25,
+        "INS": 0.25
+      }
+    },
+    "cheongbaek_flags": {
+      "correct": 1,
+      "errors": {
+        "OMI": 0,
+        "COM": 0,
+        "LAT": 0.5,
+        "FLG": 0,
+        "DIR": 0,
+        "FLD": 0,
+        "ORD": 0.5,
+        "SHT": 0.25
+      }
+    },
+    "shape_direction_switch": {
+      "correct": 1,
+      "errors": {
+        "OMI": 0,
+        "WRG": 0,
+        "LAT": 0.5,
+        "ANT:PREP": 0,
+        "ANT:POST": 0.25,
+        "SWF": 0,
+        "RMF": 0
+      }
+    },
+    "voice_reaction": {
+      "correct": 1,
+      "errors": {
+        "OMI": 0,
+        "WRG": 0,
+        "COM": 0,
+        "LAT": 0.5
+      }
+    },
+    "song_word": {
+      "correct": 1,
+      "errors": {
+        "OMI": 0,
+        "LAT": 0.5
+      }
+    },
+    "recall_answer": {
+      "correct": 1,
+      "errors": {
+        "WRG": 0,
+        "OMI": 0,
+        "NRS": 0
+      }
+    },
+    "listening_in_noise": {
+      "correct": 1,
+      "errors": {
+        "WRG": 0,
+        "OMI": 0,
+        "NRS": 0
+      }
+    },
+    "dictation": {
+      "correct": 1,
+      "errors": {
+        "OMI": 0,
+        "WRG": 0,
+        "COM": 0,
+        "ORD": 0.5,
+        "NRS": 0
+      }
+    }
+  },
+  "calcValueMaps": {
+    "voice_reaction": {
+      "hit_acc": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "HIT": 1
+        },
+        "den": {
+          "HIT": 1,
+          "OMI": 1,
+          "WRG": 1,
+          "LAT": 1
+        }
+      },
+      "no_omit": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "HIT": 1,
+          "WRG": 1,
+          "LAT": 1
+        },
+        "den": {
+          "HIT": 1,
+          "OMI": 1,
+          "WRG": 1,
+          "LAT": 1
+        }
+      },
+      "crj_acc": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "CRJ": 1
+        },
+        "den": {
+          "CRJ": 1,
+          "COM": 1
+        }
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "song_word": {
+      "hit_rate": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "HIT": 1
+        },
+        "den": {
+          "HIT": 1,
+          "LAT": 1,
+          "OMI": 1
+        }
+      },
+      "no_omit": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "HIT": 1,
+          "LAT": 1
+        },
+        "den": {
+          "HIT": 1,
+          "LAT": 1,
+          "OMI": 1
+        }
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "instruction_key": {
+      "acc": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "all",
+        "num": {
+          "COR": 1,
+          "CRJ": 1
+        },
+        "den": {}
+      },
+      "crj_acc": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "CRJ": 1
+        },
+        "den": {
+          "CRJ": 1,
+          "COM": 1
+        }
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "cheongbaek_flags": {
+      "acc": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "all",
+        "num": {
+          "COR": 1,
+          "CRJ": 1
+        },
+        "den": {}
+      },
+      "no_omit": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "none",
+        "denMode": "all",
+        "num": {
+          "OMI": 1
+        },
+        "den": {}
+      },
+      "crj_acc": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "any",
+        "denMode": "any",
+        "num": {
+          "CRJ": 1
+        },
+        "den": {
+          "CRJ": 1,
+          "COM": 1
+        }
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "shape_direction_switch": {
+      "acc": {
+        "type": "rate",
+        "num": {
+          "COR": 1,
+          "OMI": 0,
+          "WRG": 0,
+          "LAT": 0,
+          "ANT:PREP": 0,
+          "ANT:POST": 0,
+          "SWF": 0,
+          "RMF": 0,
+          "MUL": 0,
+          "trial_count": 0
+        },
+        "den": {
+          "COR": 0,
+          "OMI": 0,
+          "WRG": 0,
+          "LAT": 0,
+          "ANT:PREP": 0,
+          "ANT:POST": 0,
+          "SWF": 0,
+          "RMF": 0,
+          "MUL": 0,
+          "trial_count": 1
+        }
+      },
+      "no_omit": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "none",
+        "denMode": "all",
+        "num": {
+          "OMI": 1
+        },
+        "den": {}
+      },
+      "no_swf": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "none",
+        "denMode": "all",
+        "num": {
+          "SWF": 1
+        },
+        "den": {}
+      },
+      "no_rmf": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "none",
+        "denMode": "all",
+        "num": {
+          "RMF": 1
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "recall_answer": {
+      "acc": {
+        "type": "rate",
+        "num": {
+          "COR": 1,
+          "WRG": 0,
+          "OMI": 0,
+          "NRS": 0,
+          "INP": 0,
+          "trial_count": 0
+        },
+        "den": {
+          "COR": 0,
+          "WRG": 0,
+          "OMI": 0,
+          "NRS": 0,
+          "INP": 0,
+          "trial_count": 1
+        }
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "listening_in_noise": {
+      "acc": {
+        "type": "rate",
+        "num": {
+          "COR": 1,
+          "WRG": 0,
+          "OMI": 0,
+          "NRS": 0,
+          "INP": 0,
+          "trial_count": 0
+        },
+        "den": {
+          "COR": 0,
+          "WRG": 0,
+          "OMI": 0,
+          "NRS": 0,
+          "INP": 0,
+          "trial_count": 1
+        }
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    },
+    "dictation": {
+      "acc": {
+        "type": "rate",
+        "num": {
+          "COR": 1,
+          "OMI": 0,
+          "WRG": 0,
+          "COM": 0,
+          "ORD": 0,
+          "NRS": 0,
+          "trial_count": 0
+        },
+        "den": {
+          "COR": 0,
+          "OMI": 0,
+          "WRG": 0,
+          "COM": 0,
+          "ORD": 0,
+          "NRS": 0,
+          "trial_count": 1
+        }
+      },
+      "no_omit": {
+        "type": "rate",
+        "kind": "unit_ratio",
+        "numMode": "none",
+        "denMode": "all",
+        "num": {
+          "OMI": 1
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "type": "time_ms",
+        "kind": "aggregate",
+        "fn": "mean",
+        "num": {},
+        "den": {}
+      }
+    }
+  },
+  "indicatorMaps": {
+    "voice_reaction": {
+      "hit_acc": {
+        "label": "목표 반응 정확도",
+        "direction": "higher",
+        "num": {
+          "hit_acc": 1,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_omit": {
+        "label": "누락 없음 비율",
+        "direction": "higher",
+        "num": {
+          "hit_acc": 0,
+          "no_omit": 1,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "crj_acc": {
+        "label": "올바른 기각 비율",
+        "direction": "higher",
+        "num": {
+          "hit_acc": 0,
+          "no_omit": 0,
+          "crj_acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "hit_acc": 0,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "song_word": {
+      "hit_rate": {
+        "label": "적중률",
+        "direction": "higher",
+        "num": {
+          "hit_rate": 1,
+          "no_omit": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_omit": {
+        "label": "누락 없음 비율",
+        "direction": "higher",
+        "num": {
+          "hit_rate": 0,
+          "no_omit": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "hit_rate": 0,
+          "no_omit": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "instruction_key": {
+      "acc": {
+        "label": "정확도",
+        "direction": "higher",
+        "num": {
+          "acc": 1,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "crj_acc": {
+        "label": "올바른 기각 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "crj_acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "cheongbaek_flags": {
+      "acc": {
+        "label": "정확도",
+        "direction": "higher",
+        "num": {
+          "acc": 1,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_omit": {
+        "label": "누락 없음 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 1,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "crj_acc": {
+        "label": "올바른 기각 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "crj_acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "shape_direction_switch": {
+      "acc": {
+        "label": "정확도",
+        "direction": "higher",
+        "num": {
+          "acc": 1,
+          "no_omit": 0,
+          "no_swf": 0,
+          "no_rmf": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_omit": {
+        "label": "누락 없음 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 1,
+          "no_swf": 0,
+          "no_rmf": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_swf": {
+        "label": "전환 실패 없음 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "no_swf": 1,
+          "no_rmf": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_rmf": {
+        "label": "규칙 유지 실패 없음 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "no_swf": 0,
+          "no_rmf": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "no_swf": 0,
+          "no_rmf": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "recall_answer": {
+      "acc": {
+        "label": "정확도",
+        "direction": "higher",
+        "num": {
+          "acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "listening_in_noise": {
+      "acc": {
+        "label": "정확도",
+        "direction": "higher",
+        "num": {
+          "acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "dictation": {
+      "acc": {
+        "label": "정확도",
+        "direction": "higher",
+        "num": {
+          "acc": 1,
+          "no_omit": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "no_omit": {
+        "label": "누락 없음 비율",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "rt_mean_ms": {
+        "label": "평균 반응시간(ms)",
+        "direction": "higher",
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    }
+  },
+  "elementMaps": {
+    "voice_reaction": {
+      "sustained": {
+        "num": {
+          "hit_acc": 0.4,
+          "no_omit": 0.6,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "inhibition": {
+        "num": {
+          "hit_acc": 0,
+          "no_omit": 0,
+          "crj_acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "working_memory": {
+        "num": {
+          "hit_acc": 1,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "hit_acc": 0,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "song_word": {
+      "sustained": {
+        "num": {
+          "hit_rate": 0.4,
+          "no_omit": 0.6,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "hit_rate": 0,
+          "no_omit": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "instruction_key": {
+      "inhibition": {
+        "num": {
+          "acc": 0,
+          "crj_acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "working_memory": {
+        "num": {
+          "acc": 1,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "acc": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "cheongbaek_flags": {
+      "sustained": {
+        "num": {
+          "acc": 0,
+          "no_omit": 1,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "inhibition": {
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "crj_acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "working_memory": {
+        "num": {
+          "acc": 1,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "crj_acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "shape_direction_switch": {
+      "switching": {
+        "num": {
+          "acc": 0.4,
+          "no_omit": 0,
+          "no_swf": 0.6,
+          "no_rmf": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "sustained": {
+        "num": {
+          "acc": 0,
+          "no_omit": 1,
+          "no_swf": 0,
+          "no_rmf": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "working_memory": {
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "no_swf": 0,
+          "no_rmf": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "no_swf": 0,
+          "no_rmf": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "recall_answer": {
+      "working_memory": {
+        "num": {
+          "acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "listening_in_noise": {
+      "selective": {
+        "num": {
+          "acc": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "acc": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    },
+    "dictation": {
+      "sustained": {
+        "num": {
+          "acc": 0,
+          "no_omit": 1,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "working_memory": {
+        "num": {
+          "acc": 1,
+          "no_omit": 0,
+          "rt_mean_ms": 0
+        },
+        "den": {}
+      },
+      "processing_speed": {
+        "num": {
+          "acc": 0,
+          "no_omit": 0,
+          "rt_mean_ms": 1
+        },
+        "den": {}
+      }
+    }
+  },
+  "activityElementLinks": {
+    "voice_reaction": {
+      "selective": 0,
+      "sustained": 0.43,
+      "switching": 0,
+      "inhibition": 0.29,
+      "working_memory": 0.28
+    },
+    "song_word": {
+      "selective": 0.17,
+      "sustained": 0.5,
+      "switching": 0,
+      "inhibition": 0.17,
+      "working_memory": 0.16
+    },
+    "instruction_key": {
+      "selective": 0,
+      "sustained": 0.17,
+      "switching": 0,
+      "inhibition": 0.33,
+      "working_memory": 0.5
+    },
+    "cheongbaek_flags": {
+      "selective": 0,
+      "sustained": 0.4,
+      "switching": 0,
+      "inhibition": 0.4,
+      "working_memory": 0.2
+    },
+    "shape_direction_switch": {
+      "selective": 0,
+      "sustained": 0.2,
+      "switching": 0.6,
+      "inhibition": 0,
+      "working_memory": 0.2
+    },
+    "recall_answer": {
+      "selective": 0,
+      "sustained": 0.4,
+      "switching": 0,
+      "inhibition": 0,
+      "working_memory": 0.6
+    },
+    "listening_in_noise": {
+      "selective": 0.38,
+      "sustained": 0.25,
+      "switching": 0,
+      "inhibition": 0,
+      "working_memory": 0.37
+    },
+    "dictation": {
+      "selective": 0,
+      "sustained": 0.25,
+      "switching": 0,
+      "inhibition": 0,
+      "working_memory": 0.75
+    }
+  },
+  "tagThresholds": {},
+  "personalization": {
+    "rankRatios": [
+      6,
+      5,
+      4,
+      3,
+      3
+    ],
+    "activitiesPerDay": 3,
+    "startupDays": 0,
+    "recomputePolicy": "once",
+    "activityScoreInfluence": 0.5,
+    "activityScoreWindowDays": 7,
+    "minutesPerActivity": {
+      "instruction_key": 5,
+      "cheongbaek_flags": 5,
+      "shape_direction_switch": 5,
+      "voice_reaction": 5,
+      "song_word": 5,
+      "recall_answer": 5,
+      "listening_in_noise": 5,
+      "dictation": 5
+    },
+    "minExposure": {
+      "instruction_key": 1,
+      "cheongbaek_flags": 1,
+      "shape_direction_switch": 1,
+      "voice_reaction": 1,
+      "song_word": 1,
+      "recall_answer": 1,
+      "listening_in_noise": 1,
+      "dictation": 1
+    },
+    "minExposureWindowDays": 7,
+    "minExposureMode": "reserve",
+    "daySchedule": [
+      {
+        "fromDay": 1,
+        "toDay": 1,
+        "mode": "all",
+        "count": 8,
+        "totalMinutes": 25
+      },
+      {
+        "fromDay": 2,
+        "toDay": 6,
+        "mode": "rotation",
+        "count": 3,
+        "minutes": 5
+      },
+      {
+        "fromDay": 7,
+        "toDay": 13,
+        "mode": "allocation",
+        "count": 3,
+        "minutes": 5
+      },
+      {
+        "fromDay": 14,
+        "toDay": 14,
+        "mode": "all",
+        "count": 8,
+        "minutes": 3
+      }
+    ]
+  },
+  "resultVisibility": { "activityScores": true, "elementScores": false, "processingSpeedMs": false, "trend": true }
+}

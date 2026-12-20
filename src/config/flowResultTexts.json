@@ -1,0 +1,11 @@
+{
+  "_comment": "Step 5 part 4 texts (web wording, ASSUMPTION; the legacy card showed a percent or 완료).",
+  "title": "오늘의 활동 점수",
+  "scoreTemplate": "{value}점",
+  "weightsNotSet": "가중치 미설정",
+  "notComputable": "계산할 수 없어요",
+  "errorMark": "(오류 발생)",
+  "errorMessage": "문제가 생겨 이 활동을 건너뛰어요.",
+  "errorNext": "다음으로",
+  "abortedMark": "(중단)"
+}

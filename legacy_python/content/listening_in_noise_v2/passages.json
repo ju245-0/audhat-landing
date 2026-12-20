@@ -1,0 +1,2278 @@
+{
+ "stories": [
+  {
+   "story_id": "LIN2-phone-1",
+   "text": "여보세요, 저는 현우예요. 지금 통화 괜찮으세요? 만날 장소는 정류장이 괜찮을 것 같아요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 거기는 사람이 많으니 시장으로 바꿔야겠어요. 장갑은 제가 미리 챙겨 갈게요. 오늘은 이사 준비에 대해 의논하고 싶어서 전화했어요.",
+   "info_units": [
+    {
+     "forms": [
+      "현우"
+     ]
+    },
+    {
+     "forms": [
+      "시장"
+     ]
+    },
+    {
+     "forms": [
+      "정류장"
+     ]
+    },
+    {
+     "forms": [
+      "장갑"
+     ]
+    },
+    {
+     "forms": [
+      "이사 준비"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 34,
+   "sentence_count": 8,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "phone",
+    "scenario_label": "전화 통화",
+    "style": "spoken_2nd_person",
+    "template_id": "phone.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "who",
+     "place",
+     "item",
+     "topic"
+    ],
+    "changed_slots": [
+     "place"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "who": {
+      "final": "현우",
+      "pre_change": null
+     },
+     "place": {
+      "final": "시장",
+      "pre_change": "정류장"
+     },
+     "item": {
+      "final": "장갑",
+      "pre_change": null
+     },
+     "topic": {
+      "final": "이사 준비",
+      "pre_change": null
+     }
+    },
+    "tts_text": "여보세요, 저는 현우예요. 지금 통화 괜찮으세요? 만날 장소는 정류장이 괜찮을 것 같아요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 거기는 사람이 많으니 시장으로 바꿔야겠어요. 장갑은 제가 미리 챙겨 갈게요. 오늘은 이사 준비에 대해 의논하고 싶어서 전화했어요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-phone-2",
+   "text": "여보세요, 저는 도윤이에요. 지금 통화 괜찮으세요? 오늘은 가족 사진에 대해 의논하고 싶어서 전화했어요. 만날 장소는 정류장이 괜찮을 것 같아요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 거기는 사람이 많으니 시장으로 바꿔야겠어요. 지도는 제가 미리 챙겨 갈게요.",
+   "info_units": [
+    {
+     "forms": [
+      "도윤"
+     ]
+    },
+    {
+     "forms": [
+      "가족 사진"
+     ]
+    },
+    {
+     "forms": [
+      "시장"
+     ]
+    },
+    {
+     "forms": [
+      "정류장"
+     ]
+    },
+    {
+     "forms": [
+      "지도"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 34,
+   "sentence_count": 8,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "phone",
+    "scenario_label": "전화 통화",
+    "style": "spoken_2nd_person",
+    "template_id": "phone.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "who",
+     "topic",
+     "place",
+     "item"
+    ],
+    "changed_slots": [
+     "place"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "who": {
+      "final": "도윤",
+      "pre_change": null
+     },
+     "topic": {
+      "final": "가족 사진",
+      "pre_change": null
+     },
+     "place": {
+      "final": "시장",
+      "pre_change": "정류장"
+     },
+     "item": {
+      "final": "지도",
+      "pre_change": null
+     }
+    },
+    "tts_text": "여보세요, 저는 도윤이에요. 지금 통화 괜찮으세요? 오늘은 가족 사진에 대해 의논하고 싶어서 전화했어요. 만날 장소는 정류장이 괜찮을 것 같아요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 거기는 사람이 많으니 시장으로 바꿔야겠어요. 지도는 제가 미리 챙겨 갈게요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-meeting-1",
+   "text": "안녕하세요, 저는 홍보팀 팀장이에요. 이번 주에 부탁드릴 일은 자료 조사예요. 마감은 화요일이에요. 다 되면 게시판에 올려 주세요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 올리는 곳은 메일함으로 바꿔 주세요.",
+   "info_units": [
+    {
+     "forms": [
+      "홍보",
+      "홍보팀"
+     ]
+    },
+    {
+     "forms": [
+      "자료 조사"
+     ]
+    },
+    {
+     "forms": [
+      "화요일",
+      "화"
+     ]
+    },
+    {
+     "forms": [
+      "메일함"
+     ]
+    },
+    {
+     "forms": [
+      "게시판"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 27,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "meeting",
+    "scenario_label": "회의 지시",
+    "style": "spoken_2nd_person",
+    "template_id": "meeting.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "team",
+     "task",
+     "deadline",
+     "where"
+    ],
+    "changed_slots": [
+     "where"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "team": {
+      "final": "홍보",
+      "pre_change": null
+     },
+     "task": {
+      "final": "자료 조사",
+      "pre_change": null
+     },
+     "deadline": {
+      "final": "화요일",
+      "pre_change": null
+     },
+     "where": {
+      "final": "메일함",
+      "pre_change": "게시판"
+     }
+    },
+    "tts_text": "안녕하세요, 저는 홍보팀 팀장이에요. 이번 주에 부탁드릴 일은 자료 조사예요. 마감은 화요일이에요. 다 되면 게시판에 올려 주세요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 올리는 곳은 메일함으로 바꿔 주세요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-meeting-2",
+   "text": "안녕하세요, 저는 기획팀 팀장이에요. 다 되면 공유 폴더에 올려 주세요. 아, 잠시만요. 올리는 곳은 게시판으로 바꿔 주세요. 마감은 목요일이에요. 이번 주에 부탁드릴 일은 예산안이에요.",
+   "info_units": [
+    {
+     "forms": [
+      "기획",
+      "기획팀"
+     ]
+    },
+    {
+     "forms": [
+      "게시판"
+     ]
+    },
+    {
+     "forms": [
+      "공유 폴더"
+     ]
+    },
+    {
+     "forms": [
+      "목요일",
+      "목"
+     ]
+    },
+    {
+     "forms": [
+      "예산안"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 24,
+   "sentence_count": 6,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "meeting",
+    "scenario_label": "회의 지시",
+    "style": "spoken_2nd_person",
+    "template_id": "meeting.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "team",
+     "where",
+     "deadline",
+     "task"
+    ],
+    "changed_slots": [
+     "where"
+    ],
+    "change_cue": "아, 잠시만요.",
+    "values": {
+     "team": {
+      "final": "기획",
+      "pre_change": null
+     },
+     "where": {
+      "final": "게시판",
+      "pre_change": "공유 폴더"
+     },
+     "deadline": {
+      "final": "목요일",
+      "pre_change": null
+     },
+     "task": {
+      "final": "예산안",
+      "pre_change": null
+     }
+    },
+    "tts_text": "안녕하세요, 저는 기획팀 팀장이에요. 다 되면 공유 폴더에 올려 주세요. 아, 잠시만요. 올리는 곳은 게시판으로 바꿔 주세요. 마감은 목요일이에요. 이번 주에 부탁드릴 일은 예산안이에요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-delivery-1",
+   "text": "여보세요, 가온택배입니다. 집에 아무도 안 계시면 택배함에 맡겨 둘게요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 아무래도 관리소에 맡겨 두는 게 좋겠어요. 오늘 오전 11시쯤 도착할 거예요. 주문하신 이불이 곧 도착할 거예요.",
+   "info_units": [
+    {
+     "forms": [
+      "가온택배",
+      "가온",
+      "택배",
+      "가온 택배"
+     ]
+    },
+    {
+     "forms": [
+      "관리소"
+     ]
+    },
+    {
+     "forms": [
+      "택배함"
+     ]
+    },
+    {
+     "forms": [
+      "11시",
+      "열한 시",
+      "오전 11시",
+      "오전 열한 시"
+     ]
+    },
+    {
+     "forms": [
+      "이불"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 30,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "delivery",
+    "scenario_label": "택배 기사 통화",
+    "style": "spoken_2nd_person",
+    "template_id": "delivery.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "company",
+     "place",
+     "time",
+     "item"
+    ],
+    "changed_slots": [
+     "place"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "company": {
+      "final": "가온택배",
+      "pre_change": null
+     },
+     "place": {
+      "final": "관리소",
+      "pre_change": "택배함"
+     },
+     "time": {
+      "final": "11시",
+      "pre_change": null
+     },
+     "item": {
+      "final": "이불",
+      "pre_change": null
+     }
+    },
+    "tts_text": "여보세요, 가온택배입니다. 집에 아무도 안 계시면 택배함에 맡겨 둘게요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 아무래도 관리소에 맡겨 두는 게 좋겠어요. 오늘 오전 11시쯤 도착할 거예요. 주문하신 이불이 곧 도착할 거예요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-delivery-2",
+   "text": "여보세요, 새벽택배입니다. 주문하신 냄비가 곧 도착할 거예요. 집에 아무도 안 계시면 택배함에 맡겨 둘게요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 아무래도 관리소에 맡겨 두는 게 좋겠어요. 오늘 낮 12시쯤 도착할 거예요.",
+   "info_units": [
+    {
+     "forms": [
+      "새벽택배",
+      "새벽",
+      "택배",
+      "새벽 택배"
+     ]
+    },
+    {
+     "forms": [
+      "냄비"
+     ]
+    },
+    {
+     "forms": [
+      "관리소"
+     ]
+    },
+    {
+     "forms": [
+      "택배함"
+     ]
+    },
+    {
+     "forms": [
+      "12시",
+      "열두 시",
+      "낮 12시",
+      "낮 열두 시"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 30,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "delivery",
+    "scenario_label": "택배 기사 통화",
+    "style": "spoken_2nd_person",
+    "template_id": "delivery.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "company",
+     "item",
+     "place",
+     "time"
+    ],
+    "changed_slots": [
+     "place"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "company": {
+      "final": "새벽택배",
+      "pre_change": null
+     },
+     "item": {
+      "final": "냄비",
+      "pre_change": null
+     },
+     "place": {
+      "final": "관리소",
+      "pre_change": "택배함"
+     },
+     "time": {
+      "final": "12시",
+      "pre_change": null
+     }
+    },
+    "tts_text": "여보세요, 새벽택배입니다. 주문하신 냄비가 곧 도착할 거예요. 집에 아무도 안 계시면 택배함에 맡겨 둘게요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 아무래도 관리소에 맡겨 두는 게 좋겠어요. 오늘 낮 12시쯤 도착할 거예요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-hospital-1",
+   "text": "안녕하세요, 한솔병원 접수처입니다. 접수 창구는 4층에 있어요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 공사 때문에 8층으로 옮겼어요. 진료 시간은 금요일 오전 11시예요. 예약하신 진료는 가정의학과예요.",
+   "info_units": [
+    {
+     "forms": [
+      "한솔병원",
+      "한솔",
+      "병원"
+     ]
+    },
+    {
+     "forms": [
+      "8층",
+      "팔 층",
+      "8 층"
+     ]
+    },
+    {
+     "forms": [
+      "4층",
+      "사 층",
+      "4 층"
+     ]
+    },
+    {
+     "forms": [
+      "11시",
+      "열한 시",
+      "오전 11시",
+      "오전 열한 시"
+     ]
+    },
+    {
+     "forms": [
+      "가정의학과"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 24,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "hospital",
+    "scenario_label": "병원 예약",
+    "style": "spoken_2nd_person",
+    "template_id": "hospital.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "hosp",
+     "floor",
+     "time",
+     "dept"
+    ],
+    "changed_slots": [
+     "floor"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "hosp": {
+      "final": "한솔병원",
+      "pre_change": null
+     },
+     "floor": {
+      "final": "8층",
+      "pre_change": "4층"
+     },
+     "time": {
+      "final": "11시",
+      "pre_change": null
+     },
+     "dept": {
+      "final": "가정의학과",
+      "pre_change": null
+     }
+    },
+    "tts_text": "안녕하세요, 한솔병원 접수처입니다. 접수 창구는 4층에 있어요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 공사 때문에 8층으로 옮겼어요. 진료 시간은 금요일 오전 11시예요. 예약하신 진료는 가정의학과예요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-hospital-2",
+   "text": "안녕하세요, 늘봄병원 접수처입니다. 진료 시간은 금요일 오전 10시예요. 예약하신 진료는 소아과예요. 접수 창구는 6층에 있어요. 아, 잠깐만요. 다시 확인해 볼게요. 공사 때문에 4층으로 옮겼어요.",
+   "info_units": [
+    {
+     "forms": [
+      "늘봄병원",
+      "늘봄",
+      "병원"
+     ]
+    },
+    {
+     "forms": [
+      "10시",
+      "열 시",
+      "오전 10시",
+      "오전 열 시"
+     ]
+    },
+    {
+     "forms": [
+      "소아과"
+     ]
+    },
+    {
+     "forms": [
+      "4층",
+      "사 층",
+      "4 층"
+     ]
+    },
+    {
+     "forms": [
+      "6층",
+      "육 층",
+      "6 층"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 24,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "hospital",
+    "scenario_label": "병원 예약",
+    "style": "spoken_2nd_person",
+    "template_id": "hospital.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "hosp",
+     "time",
+     "dept",
+     "floor"
+    ],
+    "changed_slots": [
+     "floor"
+    ],
+    "change_cue": "아, 잠깐만요. 다시 확인해 볼게요.",
+    "values": {
+     "hosp": {
+      "final": "늘봄병원",
+      "pre_change": null
+     },
+     "time": {
+      "final": "10시",
+      "pre_change": null
+     },
+     "dept": {
+      "final": "소아과",
+      "pre_change": null
+     },
+     "floor": {
+      "final": "4층",
+      "pre_change": "6층"
+     }
+    },
+    "tts_text": "안녕하세요, 늘봄병원 접수처입니다. 진료 시간은 금요일 오전 10시예요. 예약하신 진료는 소아과예요. 접수 창구는 6층에 있어요. 아, 잠깐만요. 다시 확인해 볼게요. 공사 때문에 4층으로 옮겼어요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-class-1",
+   "text": "여러분, 저는 국어 담당 시우 선생님이에요. 다음 시간에는 풀을 가져오세요. 발표는 급식실에서 해요. 아니다, 잠깐만요. 대강당에서 하는 걸로 바뀌었어요. 발표는 이번 달 23일이에요.",
+   "info_units": [
+    {
+     "forms": [
+      "국어",
+      "국어 선생님"
+     ]
+    },
+    {
+     "forms": [
+      "풀"
+     ]
+    },
+    {
+     "forms": [
+      "대강당"
+     ]
+    },
+    {
+     "forms": [
+      "급식실"
+     ]
+    },
+    {
+     "forms": [
+      "23일",
+      "23",
+      "23일에"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 23,
+   "sentence_count": 6,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "class",
+    "scenario_label": "수업 공지",
+    "style": "spoken_2nd_person",
+    "template_id": "class.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "subject",
+     "bring",
+     "room",
+     "date"
+    ],
+    "changed_slots": [
+     "room"
+    ],
+    "change_cue": "아니다, 잠깐만요.",
+    "values": {
+     "subject": {
+      "final": "국어",
+      "pre_change": null
+     },
+     "bring": {
+      "final": "풀",
+      "pre_change": null
+     },
+     "room": {
+      "final": "대강당",
+      "pre_change": "급식실"
+     },
+     "date": {
+      "final": "23일",
+      "pre_change": null
+     }
+    },
+    "tts_text": "여러분, 저는 국어 담당 시우 선생님이에요. 다음 시간에는 풀을 가져오세요. 발표는 급식실에서 해요. 아니다, 잠깐만요. 대강당에서 하는 걸로 바뀌었어요. 발표는 이번 달 23일이에요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-class-2",
+   "text": "여러분, 저는 수학 담당 도윤 선생님이에요. 발표는 급식실에서 해요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 대강당에서 하는 걸로 바뀌었어요. 발표는 이번 달 23일이에요. 다음 시간에는 물감을 가져오세요.",
+   "info_units": [
+    {
+     "forms": [
+      "수학",
+      "수학 선생님"
+     ]
+    },
+    {
+     "forms": [
+      "대강당"
+     ]
+    },
+    {
+     "forms": [
+      "급식실"
+     ]
+    },
+    {
+     "forms": [
+      "23일",
+      "23",
+      "23일에"
+     ]
+    },
+    {
+     "forms": [
+      "물감"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 26,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "class",
+    "scenario_label": "수업 공지",
+    "style": "spoken_2nd_person",
+    "template_id": "class.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "subject",
+     "room",
+     "date",
+     "bring"
+    ],
+    "changed_slots": [
+     "room"
+    ],
+    "change_cue": "아, 죄송해요. 제가 잘못 말씀드렸어요.",
+    "values": {
+     "subject": {
+      "final": "수학",
+      "pre_change": null
+     },
+     "room": {
+      "final": "대강당",
+      "pre_change": "급식실"
+     },
+     "date": {
+      "final": "23일",
+      "pre_change": null
+     },
+     "bring": {
+      "final": "물감",
+      "pre_change": null
+     }
+    },
+    "tts_text": "여러분, 저는 수학 담당 도윤 선생님이에요. 발표는 급식실에서 해요. 아, 죄송해요. 제가 잘못 말씀드렸어요. 대강당에서 하는 걸로 바뀌었어요. 발표는 이번 달 23일이에요. 다음 시간에는 물감을 가져오세요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-subway-1",
+   "text": "지금 타고 계신 8호선 열차 안내 방송입니다. 갈아타기 편한 5-3칸에서 내리세요. 죄송합니다. 정정해 드리겠습니다. 칸 번호가 바뀌었습니다. 2-4칸에서 내리세요. 나가실 때는 6번 출구를 이용해 주세요. 5호선으로 갈아타실 분은 안내에 따라 주세요.",
+   "info_units": [
+    {
+     "forms": [
+      "8호선",
+      "8"
+     ]
+    },
+    {
+     "forms": [
+      "2-4",
+      "2다시4",
+      "이다시사",
+      "2의 4",
+      "이의 사",
+      "2-4칸",
+      "2다시4칸"
+     ]
+    },
+    {
+     "forms": [
+      "5-3",
+      "5다시3",
+      "오다시삼",
+      "5의 3",
+      "오의 삼",
+      "5-3칸",
+      "5다시3칸"
+     ]
+    },
+    {
+     "forms": [
+      "6번",
+      "6",
+      "육 번",
+      "6번 출구",
+      "6번출구"
+     ]
+    },
+    {
+     "forms": [
+      "5호선",
+      "5"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 31,
+   "sentence_count": 8,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "subway",
+    "scenario_label": "지하철 환승 안내",
+    "style": "spoken_2nd_person",
+    "template_id": "subway.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "cur",
+     "car",
+     "exit",
+     "to"
+    ],
+    "changed_slots": [
+     "car"
+    ],
+    "change_cue": "죄송합니다. 정정해 드리겠습니다.",
+    "values": {
+     "cur": {
+      "final": "8호선",
+      "pre_change": null
+     },
+     "car": {
+      "final": "2-4",
+      "pre_change": "5-3"
+     },
+     "exit": {
+      "final": "6번",
+      "pre_change": null
+     },
+     "to": {
+      "final": "5호선",
+      "pre_change": null
+     }
+    },
+    "tts_text": "지금 타고 계신 8호선 열차 안내 방송입니다. 갈아타기 편한 5의 3칸에서 내리세요. 죄송합니다. 정정해 드리겠습니다. 칸 번호가 바뀌었습니다. 2의 4칸에서 내리세요. 나가실 때는 6번 출구를 이용해 주세요. 5호선으로 갈아타실 분은 안내에 따라 주세요.",
+    "status": "draft_unreviewed"
+   }
+  },
+  {
+   "story_id": "LIN2-subway-2",
+   "text": "지금 타고 계신 4호선 열차 안내 방송입니다. 나가실 때는 5번 출구를 이용해 주세요. 죄송합니다. 정정해 드리겠습니다. 공사 때문에 8번 출구로 바뀌었습니다. 갈아타기 편한 3-3칸에서 내리세요. 6호선으로 갈아타실 분은 안내에 따라 주세요.",
+   "info_units": [
+    {
+     "forms": [
+      "4호선",
+      "4"
+     ]
+    },
+    {
+     "forms": [
+      "8번",
+      "8",
+      "팔 번",
+      "8번 출구",
+      "8번출구"
+     ]
+    },
+    {
+     "forms": [
+      "5번",
+      "5",
+      "오 번",
+      "5번 출구",
+      "5번출구"
+     ]
+    },
+    {
+     "forms": [
+      "3-3",
+      "3다시3",
+      "삼다시삼",
+      "3의 3",
+      "삼의 삼",
+      "3-3칸",
+      "3다시3칸"
+     ]
+    },
+    {
+     "forms": [
+      "6호선",
+      "6"
+     ]
+    }
+   ],
+   "audio_id": null,
+   "duration_ms": null,
+   "word_count": 31,
+   "sentence_count": 7,
+   "difficulty_metadata": {
+    "v2": true,
+    "scenario": "subway",
+    "scenario_label": "지하철 환승 안내",
+    "style": "spoken_2nd_person",
+    "template_id": "subway.colloquial",
+    "info_items": 4,
+    "mid_passage_changes": 1,
+    "sentence_length": "short",
+    "slot_order": [
+     "cur",
+     "exit",
+     "car",
+     "to"
+    ],
+    "changed_slots": [
+     "exit"
+    ],
+    "change_cue": "죄송합니다. 정정해 드리겠습니다.",
+    "values": {
+     "cur": {
+      "final": "4호선",
+      "pre_change": null
+     },
+     "exit": {
+      "final": "8번",
+      "pre_change": "5번"
+     },
+     "car": {
+      "final": "3-3",
+      "pre_change": null
+     },
+     "to": {
+      "final": "6호선",
+      "pre_change": null
+     }
+    },
+    "tts_text": "지금 타고 계신 4호선 열차 안내 방송입니다. 나가실 때는 5번 출구를 이용해 주세요. 죄송합니다. 정정해 드리겠습니다. 공사 때문에 8번 출구로 바뀌었습니다. 갈아타기 편한 3의 3칸에서 내리세요. 6호선으로 갈아타실 분은 안내에 따라 주세요.",
+    "status": "draft_unreviewed"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "question_id": "LIN2-phone-1Q1",
+   "story_id": "LIN2-phone-1",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "person",
+   "question_text": "전화한 사람은 누구인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "현우",
+     "accepted": [
+      "현우"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "who",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-phone-1Q2",
+   "story_id": "LIN2-phone-1",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "만나기로 한 장소는 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "시장",
+     "accepted": [
+      "시장"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "place",
+    "has_change": true,
+    "pre_change_value": "정류장",
+    "pre_change_accepted": [
+     "정류장"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-phone-1Q3",
+   "story_id": "LIN2-phone-1",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "전화한 사람이 챙겨 오겠다고 한 것은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "장갑",
+     "accepted": [
+      "장갑"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "item",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-phone-1Q4",
+   "story_id": "LIN2-phone-1",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "전화한 이유는 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이사 준비",
+     "accepted": [
+      "이사 준비"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "topic",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-phone-2Q1",
+   "story_id": "LIN2-phone-2",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "person",
+   "question_text": "전화한 사람은 누구인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "도윤",
+     "accepted": [
+      "도윤"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "who",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-phone-2Q2",
+   "story_id": "LIN2-phone-2",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "전화한 이유는 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "가족 사진",
+     "accepted": [
+      "가족 사진"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "topic",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-phone-2Q3",
+   "story_id": "LIN2-phone-2",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "만나기로 한 장소는 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "시장",
+     "accepted": [
+      "시장"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "place",
+    "has_change": true,
+    "pre_change_value": "정류장",
+    "pre_change_accepted": [
+     "정류장"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-phone-2Q4",
+   "story_id": "LIN2-phone-2",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "전화한 사람이 챙겨 오겠다고 한 것은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "지도",
+     "accepted": [
+      "지도"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "item",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-1Q1",
+   "story_id": "LIN2-meeting-1",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "말하는 사람은 어느 팀인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "홍보",
+     "accepted": [
+      "홍보",
+      "홍보팀"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "team",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-1Q2",
+   "story_id": "LIN2-meeting-1",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "부탁받은 일은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "자료 조사",
+     "accepted": [
+      "자료 조사"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "task",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-1Q3",
+   "story_id": "LIN2-meeting-1",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "마감은 언제인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "화요일",
+     "accepted": [
+      "화요일",
+      "화"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "deadline",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-1Q4",
+   "story_id": "LIN2-meeting-1",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "완성한 뒤 어디에 올리라고 했나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "메일함",
+     "accepted": [
+      "메일함"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "where",
+    "has_change": true,
+    "pre_change_value": "게시판",
+    "pre_change_accepted": [
+     "게시판"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-2Q1",
+   "story_id": "LIN2-meeting-2",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "말하는 사람은 어느 팀인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "기획",
+     "accepted": [
+      "기획",
+      "기획팀"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "team",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-2Q2",
+   "story_id": "LIN2-meeting-2",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "완성한 뒤 어디에 올리라고 했나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "게시판",
+     "accepted": [
+      "게시판"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "where",
+    "has_change": true,
+    "pre_change_value": "공유 폴더",
+    "pre_change_accepted": [
+     "공유 폴더"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-2Q3",
+   "story_id": "LIN2-meeting-2",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "마감은 언제인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "목요일",
+     "accepted": [
+      "목요일",
+      "목"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "deadline",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-meeting-2Q4",
+   "story_id": "LIN2-meeting-2",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "부탁받은 일은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "예산안",
+     "accepted": [
+      "예산안"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "task",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-1Q1",
+   "story_id": "LIN2-delivery-1",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "전화한 곳은 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "가온택배",
+     "accepted": [
+      "가온택배",
+      "가온",
+      "택배",
+      "가온 택배"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "company",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-1Q2",
+   "story_id": "LIN2-delivery-1",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "집에 아무도 없으면 어디에 맡기나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "관리소",
+     "accepted": [
+      "관리소"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "place",
+    "has_change": true,
+    "pre_change_value": "택배함",
+    "pre_change_accepted": [
+     "택배함"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-1Q3",
+   "story_id": "LIN2-delivery-1",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "물건은 몇 시쯤 도착하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "11시",
+     "accepted": [
+      "11시",
+      "열한 시",
+      "오전 11시",
+      "오전 열한 시"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "time",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-1Q4",
+   "story_id": "LIN2-delivery-1",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "배송되는 물건은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "이불",
+     "accepted": [
+      "이불"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "item",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-2Q1",
+   "story_id": "LIN2-delivery-2",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "전화한 곳은 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "새벽택배",
+     "accepted": [
+      "새벽택배",
+      "새벽",
+      "택배",
+      "새벽 택배"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "company",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-2Q2",
+   "story_id": "LIN2-delivery-2",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "배송되는 물건은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "냄비",
+     "accepted": [
+      "냄비"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "item",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-2Q3",
+   "story_id": "LIN2-delivery-2",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "집에 아무도 없으면 어디에 맡기나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "관리소",
+     "accepted": [
+      "관리소"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "place",
+    "has_change": true,
+    "pre_change_value": "택배함",
+    "pre_change_accepted": [
+     "택배함"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-delivery-2Q4",
+   "story_id": "LIN2-delivery-2",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "물건은 몇 시쯤 도착하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "12시",
+     "accepted": [
+      "12시",
+      "열두 시",
+      "낮 12시",
+      "낮 열두 시"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "time",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-1Q1",
+   "story_id": "LIN2-hospital-1",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "전화한 곳은 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "한솔병원",
+     "accepted": [
+      "한솔병원",
+      "한솔",
+      "병원"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "hosp",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-1Q2",
+   "story_id": "LIN2-hospital-1",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "접수 창구는 몇 층에 있나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "8층",
+     "accepted": [
+      "8층",
+      "팔 층",
+      "8 층"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "floor",
+    "has_change": true,
+    "pre_change_value": "4층",
+    "pre_change_accepted": [
+     "4층",
+     "사 층",
+     "4 층"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-1Q3",
+   "story_id": "LIN2-hospital-1",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "진료는 몇 시인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "11시",
+     "accepted": [
+      "11시",
+      "열한 시",
+      "오전 11시",
+      "오전 열한 시"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "time",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-1Q4",
+   "story_id": "LIN2-hospital-1",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "예약한 진료과는 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "가정의학과",
+     "accepted": [
+      "가정의학과"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "dept",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-2Q1",
+   "story_id": "LIN2-hospital-2",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "전화한 곳은 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "늘봄병원",
+     "accepted": [
+      "늘봄병원",
+      "늘봄",
+      "병원"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "hosp",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-2Q2",
+   "story_id": "LIN2-hospital-2",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "진료는 몇 시인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "10시",
+     "accepted": [
+      "10시",
+      "열 시",
+      "오전 10시",
+      "오전 열 시"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "time",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-2Q3",
+   "story_id": "LIN2-hospital-2",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "예약한 진료과는 어디인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "소아과",
+     "accepted": [
+      "소아과"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "dept",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-hospital-2Q4",
+   "story_id": "LIN2-hospital-2",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "접수 창구는 몇 층에 있나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "4층",
+     "accepted": [
+      "4층",
+      "사 층",
+      "4 층"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "floor",
+    "has_change": true,
+    "pre_change_value": "6층",
+    "pre_change_accepted": [
+     "6층",
+     "육 층",
+     "6 층"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-class-1Q1",
+   "story_id": "LIN2-class-1",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "말하는 사람은 무슨 과목 선생님인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "국어",
+     "accepted": [
+      "국어",
+      "국어 선생님"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "subject",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-class-1Q2",
+   "story_id": "LIN2-class-1",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "다음 시간에 가져오라고 한 것은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "풀",
+     "accepted": [
+      "풀"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "bring",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-class-1Q3",
+   "story_id": "LIN2-class-1",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "발표는 어디에서 하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "대강당",
+     "accepted": [
+      "대강당"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "room",
+    "has_change": true,
+    "pre_change_value": "급식실",
+    "pre_change_accepted": [
+     "급식실"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-class-1Q4",
+   "story_id": "LIN2-class-1",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "발표는 며칠인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "23일",
+     "accepted": [
+      "23일",
+      "23",
+      "23일에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "date",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-class-2Q1",
+   "story_id": "LIN2-class-2",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "말하는 사람은 무슨 과목 선생님인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "수학",
+     "accepted": [
+      "수학",
+      "수학 선생님"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "subject",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-class-2Q2",
+   "story_id": "LIN2-class-2",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "place",
+   "question_text": "발표는 어디에서 하나요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "대강당",
+     "accepted": [
+      "대강당"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "room",
+    "has_change": true,
+    "pre_change_value": "급식실",
+    "pre_change_accepted": [
+     "급식실"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-class-2Q3",
+   "story_id": "LIN2-class-2",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "time",
+   "question_text": "발표는 며칠인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "23일",
+     "accepted": [
+      "23일",
+      "23",
+      "23일에"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "date",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-class-2Q4",
+   "story_id": "LIN2-class-2",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "object",
+   "question_text": "다음 시간에 가져오라고 한 것은 무엇인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "물감",
+     "accepted": [
+      "물감"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "bring",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-subway-1Q1",
+   "story_id": "LIN2-subway-1",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "지금 타고 있는 열차는 몇 호선인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "8호선",
+     "accepted": [
+      "8호선",
+      "8"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "cur",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-subway-1Q2",
+   "story_id": "LIN2-subway-1",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "내려야 하는 칸은 몇 번인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "2-4",
+     "accepted": [
+      "2-4",
+      "2다시4",
+      "이다시사",
+      "2의 4",
+      "이의 사",
+      "2-4칸",
+      "2다시4칸"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "car",
+    "has_change": true,
+    "pre_change_value": "5-3",
+    "pre_change_accepted": [
+     "5-3",
+     "5다시3",
+     "오다시삼",
+     "5의 3",
+     "오의 삼",
+     "5-3칸",
+     "5다시3칸"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-subway-1Q3",
+   "story_id": "LIN2-subway-1",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "이용해야 하는 출구는 몇 번인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "6번",
+     "accepted": [
+      "6번",
+      "6",
+      "육 번",
+      "6번 출구",
+      "6번출구"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "exit",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-subway-1Q4",
+   "story_id": "LIN2-subway-1",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "갈아타야 하는 노선은 몇 호선인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "5호선",
+     "accepted": [
+      "5호선",
+      "5"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "to",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-subway-2Q1",
+   "story_id": "LIN2-subway-2",
+   "order_in_block": 1,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "지금 타고 있는 열차는 몇 호선인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "4호선",
+     "accepted": [
+      "4호선",
+      "4"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "cur",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-subway-2Q2",
+   "story_id": "LIN2-subway-2",
+   "order_in_block": 2,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "이용해야 하는 출구는 몇 번인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "8번",
+     "accepted": [
+      "8번",
+      "8",
+      "팔 번",
+      "8번 출구",
+      "8번출구"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "exit",
+    "has_change": true,
+    "pre_change_value": "5번",
+    "pre_change_accepted": [
+     "5번",
+     "5",
+     "오 번",
+     "5번 출구",
+     "5번출구"
+    ]
+   }
+  },
+  {
+   "question_id": "LIN2-subway-2Q3",
+   "story_id": "LIN2-subway-2",
+   "order_in_block": 3,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "내려야 하는 칸은 몇 번인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "3-3",
+     "accepted": [
+      "3-3",
+      "3다시3",
+      "삼다시삼",
+      "3의 3",
+      "삼의 삼",
+      "3-3칸",
+      "3다시3칸"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "car",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  },
+  {
+   "question_id": "LIN2-subway-2Q4",
+   "story_id": "LIN2-subway-2",
+   "order_in_block": 4,
+   "question_type": "basic",
+   "answer_category": "number",
+   "question_text": "갈아타야 하는 노선은 몇 호선인가요?",
+   "units": [
+    {
+     "unit_id": "u1",
+     "canonical": "6호선",
+     "accepted": [
+      "6호선",
+      "6"
+     ],
+     "pending_accepted": []
+    }
+   ],
+   "confusables": [],
+   "difficulty_metadata": {
+    "slot": "to",
+    "has_change": false,
+    "pre_change_value": null,
+    "pre_change_accepted": []
+   }
+  }
+ ]
+}

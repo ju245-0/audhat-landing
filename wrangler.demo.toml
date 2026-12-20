@@ -1,0 +1,28 @@
+# DEMO server (docs/demo_spec.md). Separate Worker + separate D1 from production; the production wrangler.toml is not touched. Use: wrangler <cmd> -c wrangler.demo.toml
+# No secret belongs in this file. The pepper is set with:  npx wrangler secret put AUDHAT_TOKEN_PEPPER
+name = "audhat-demo"
+main = "dist-worker/index.js"            # npm run worker:build
+compatibility_date = "2025-05-01"
+compatibility_flags = ["nodejs_compat"]  # node:crypto (scrypt for passwords), node:async_hooks
+
+[assets]
+directory = "./dist-demo"                # npm run build:demo (the demo front end)
+binding = "ASSETS"
+run_worker_first = ["/auth", "/auth/*", "/caregivers", "/caregivers/*", "/clients", "/clients/*", "/experts", "/healthz", "/links", "/links/*", "/me", "/my", "/my/*", "/notes", "/notes/*", "/records", "/settings", "/settings/*", "/subjects", "/subjects/*", "/users", "/users/*"]
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "audhat-demo"
+database_id = "8a504f21-21cf-419a-80e9-f1d30c856aaf"   # printed by: npx wrangler d1 create audhat-demo --location apac
+migrations_dir = "worker/migrations"     # 0001_init.sql (generated), 0002_rate_limits.sql
+
+[vars]
+# Free plan: Worker CPU is 10 ms per request, and scrypt N=16384 takes ~32 ms here (docs/d1_free_plan.md). N=2048 is ~4 ms. Applies to NEW password hashes only
+# (login / activation / reset); the cost is stored inside each hash. Raise it (or delete this line for the default 16384) on a paid plan.
+AUDHAT_SCRYPT_N = "2048"
+# AUDHAT_ORIGIN = "https://your-domain.example"   # extra allowed Origin(s) for the CSRF check (comma separated); same-origin needs nothing
+# AUDHAT_HSTS = "1"                               # turn the Strict-Transport-Security header on once HTTPS is final
+
+[triggers]
+crons = ["17 3 * * *"]                   # once a day (03:17 UTC): removes ended sessions and old codes (worker/index.js scheduled())

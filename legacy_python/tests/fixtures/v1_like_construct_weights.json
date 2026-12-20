@@ -1,0 +1,206 @@
+{
+ "_comment": "테스트 전용 fixture: v1의 요소 가중치(SEL->selective, SUS->sustained, PRO->processing_speed, MEM->working_memory)를 그대로 옮긴 값. 실제 config/construct_weights.json은 전부 0이다. [Phase 4] 지표 칸(indicator:*)의 0이 아닌 값을 더했다: 요소 점수(정규화한 지표의 가중 평균) 경로를 시험하는 데만 쓴다. 억제력·전환은 이 fixture에서도 0이다.",
+ "version": 1,
+ "weights": {
+  "voice_react": {
+   "error:LAT": {
+    "selective": 0.2,
+    "sustained": 0.5,
+    "processing_speed": 0.3,
+    "working_memory": 0.0
+   },
+   "error:OMI": {
+    "selective": 0.4,
+    "sustained": 0.5,
+    "processing_speed": 0.1,
+    "working_memory": 0.0
+   },
+   "error:COM": {
+    "selective": 0.5,
+    "sustained": 0.3,
+    "processing_speed": 0.2,
+    "working_memory": 0.0
+   },
+   "error:WRG": {
+    "selective": 0.3,
+    "sustained": 0.1,
+    "processing_speed": 0.6,
+    "working_memory": 0.0
+   },
+   "indicator:activity_score": {
+    "selective": 1,
+    "sustained": 1,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 0,
+    "processing_speed": 0
+   },
+   "indicator:rt_median": {
+    "selective": 0,
+    "sustained": 0,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 0,
+    "processing_speed": 1
+   }
+  },
+  "song_word": {
+   "error:OMI": {
+    "selective": 0.4,
+    "sustained": 0.4,
+    "processing_speed": 0.2,
+    "working_memory": 0.0
+   },
+   "error:LAT": {
+    "selective": 0.2,
+    "sustained": 0.5,
+    "processing_speed": 0.3,
+    "working_memory": 0.0
+   },
+   "error:COM": {
+    "selective": 0.5,
+    "sustained": 0.2,
+    "processing_speed": 0.3,
+    "working_memory": 0.0
+   },
+   "error:CNT": {
+    "selective": 0.0,
+    "sustained": 0.1,
+    "processing_speed": 0.2,
+    "working_memory": 0.7
+   },
+   "indicator:activity_score": {
+    "selective": 1,
+    "sustained": 1,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 0,
+    "processing_speed": 0
+   },
+   "indicator:rt_hit_median": {
+    "selective": 0,
+    "sustained": 0,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:report_accuracy": {
+    "selective": 0,
+    "sustained": 0,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 0
+   }
+  },
+  "flag_game": {
+   "error:SHT": {
+    "selective": 0.1,
+    "sustained": 0.4,
+    "processing_speed": 0.5,
+    "working_memory": 0.0
+   },
+   "error:INS": {
+    "selective": 0.2,
+    "sustained": 0.3,
+    "processing_speed": 0.5,
+    "working_memory": 0.0
+   },
+   "error:NEG": {
+    "selective": 0.2,
+    "sustained": 0.2,
+    "processing_speed": 0.6,
+    "working_memory": 0.0
+   },
+   "error:WRG": {
+    "selective": 0.1,
+    "sustained": 0.1,
+    "processing_speed": 0.8,
+    "working_memory": 0.0
+   },
+   "error:EXT": {
+    "selective": 0.4,
+    "sustained": 0.3,
+    "processing_speed": 0.3,
+    "working_memory": 0.0
+   },
+   "error:NRS": {
+    "selective": 0.1,
+    "sustained": 0.6,
+    "processing_speed": 0.3,
+    "working_memory": 0.0
+   },
+   "indicator:rt_median": {
+    "selective": 0,
+    "sustained": 0,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 0,
+    "processing_speed": 1
+   }
+  },
+  "repeat_say": {
+   "error:DEL": {
+    "selective": 0.0,
+    "sustained": 0.1,
+    "processing_speed": 0.2,
+    "working_memory": 0.7
+   },
+   "error:ADD": {
+    "selective": 0.0,
+    "sustained": 0.0,
+    "processing_speed": 0.5,
+    "working_memory": 0.5
+   },
+   "error:ORD": {
+    "selective": 0.0,
+    "sustained": 0.0,
+    "processing_speed": 0.2,
+    "working_memory": 0.8
+   },
+   "error:NRS": {
+    "selective": 0.0,
+    "sustained": 0.3,
+    "processing_speed": 0.2,
+    "working_memory": 0.5
+   },
+   "indicator:activity_score": {
+    "selective": 0,
+    "sustained": 0,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 0
+   }
+  },
+  "memory_answer": {
+   "error:WRG:fact": {
+    "selective": 0.0,
+    "sustained": 0.0,
+    "processing_speed": 0.3,
+    "working_memory": 0.7
+   },
+   "error:WRG:inference": {
+    "selective": 0.0,
+    "sustained": 0.0,
+    "processing_speed": 0.7,
+    "working_memory": 0.3
+   },
+   "error:NRS": {
+    "selective": 0.0,
+    "sustained": 0.2,
+    "processing_speed": 0.3,
+    "working_memory": 0.5
+   },
+   "indicator:activity_score": {
+    "selective": 0,
+    "sustained": 0,
+    "switching": 0,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 0
+   }
+  }
+ }
+}

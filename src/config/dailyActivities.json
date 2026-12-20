@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 5 part 4. How many activities the STUB personalization returns for one day. ASSUMPTION: the first N of the list in todaysActivities.json (+ todaysActivitiesExtra.json), in that order. The flow, the preference screen and the time estimate use only the list that personalization.getTodaysActivities() returns, so any length works.",
+  "dailyActivityCount": 3
+}

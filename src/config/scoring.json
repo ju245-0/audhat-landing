@@ -1,0 +1,438 @@
+{
+ "version": "0.1.0",
+ "status": "draft",
+ "language": "ko",
+ "error_types": {
+  "OMI": {
+   "label": "누락",
+   "in_score": true,
+   "definition": "목표 자극 제시 후 반응 창 안에 반응이 없음 (지시키 누르기는 횟수 태그",
+   "지시에 한 번도 누르지 않음)": null
+  },
+  "COM": {
+   "label": "오경보",
+   "in_score": true,
+   "definition": "비목표 자극 또는 지시 없는 구간에 반응함. 노래 속 단어 찾기에서는 추가 입력(범위 밖",
+   "이미 처리된 정답에 또 누름": null,
+   "정답 시각보다 일찍 누름)": null
+  },
+  "WRG": {
+   "label": "오반응",
+   "in_score": true,
+   "definition": "반응했으나 규칙·정답과 다름 (지시키 누르기는 키 태그",
+   "요구한 키가 아닌 키를 누름)": null
+  },
+  "DEL": {
+   "label": "탈락",
+   "in_score": true,
+   "definition": "재현 결과에서 원문의 단어가 빠짐 (다른 단어로 바뀐 경우도 빠진 원문 단어는 DEL)"
+  },
+  "ADD": {
+   "label": "첨가",
+   "in_score": true,
+   "definition": "원문에 없는 단어가 추가됨 (다른 단어로 바뀐 경우 들어간 응답 단어는 ADD)"
+  },
+  "ORD": {
+   "label": "도치",
+   "in_score": true,
+   "definition": "단어는 맞지만 순서가 바뀜 (도치)"
+  },
+  "SHT": {
+   "label": "모자람(지시키 누르기)",
+   "in_score": true,
+   "definition": "횟수 태그",
+   "한 번 이상 눌렀지만 총 횟수가 요구보다 적음": null
+  },
+  "LAT": {
+   "label": "지연 정반응",
+   "in_score": true,
+   "definition": "정답 키이지만 늦은 구간(목소리 반응하기 800~1300ms",
+   "노래 속 단어 hit 뒤 +700ms)의 반응. HIT이 아니며 반응 속도 페널티 유형": null
+  },
+  "INS": {
+   "label": "넘침(지시키 누르기)",
+   "in_score": true,
+   "definition": "횟수 태그",
+   "눌린 총 횟수가 요구보다 많음 (부정 지시에서 다른 키를 누른 경우 포함": null,
+   "오경보 계열)": null
+  },
+  "NEG": {
+   "label": "부정 위반(지시키 누르기)",
+   "in_score": true,
+   "definition": "부정 지시에서 부정된 키를 1회 이상 누름 (오경보 계열)"
+  },
+  "EXT": {
+   "label": "추가 입력(지시키 누르기)",
+   "in_score": true,
+   "definition": "어느 지시에도 속하지 않는 입력 (맨 앞에 잘못 누른 키 등)"
+  },
+  "TDL": {
+   "label": "지시 구분 오류(지시키 누르기)",
+   "in_score": false,
+   "definition": "지시 사이 Space가 모자라거나 남음. 설명용(점수·요소에 넣지 않지만 그 문항은 오답)"
+  },
+  "ALN": {
+   "label": "정렬 실패",
+   "in_score": false,
+   "definition": "구분 키로 나눈 조각 수가 지시 수와 다름. 분석 불가"
+  },
+  "NRS": {
+   "label": "무응답",
+   "in_score": true,
+   "definition": "제한 시간 안에 응답이 없음"
+  },
+  "CNT": {
+   "label": "등장 횟수 보고 오차",
+   "in_score": true,
+   "definition": "노래 종료 후 보고한 목표 단어 등장 횟수 R이 실제 횟수 N과 다름. 오류 크기는 R과 N의 절대 차이를 N으로 나눈 값(최대 1)"
+  },
+  "UNA": {
+   "label": "미배정 입력",
+   "in_score": false,
+   "definition": "노래 속 단어 찾기에서 Space가 아닌 키 입력 (기록만",
+   "점수 제외)": null
+  },
+  "INP": {
+   "label": "입력·장치 오류",
+   "in_score": false,
+   "definition": "중복 입력",
+   "장치 지연 등으로 판단된 기록": null
+  },
+  "STT": {
+   "label": "STT 불일치",
+   "in_score": false,
+   "definition": "실제 발화와 인식 결과가 다를 가능성 (사람 검토 플래그)"
+  }
+ },
+ "engines": {
+  "detect_respond": {
+   "response_window_ms": null,
+   "practice_trials": null,
+   "segments": 2,
+   "segment_metrics": [
+    "accuracy",
+    "omission_rate"
+   ]
+  },
+  "voice_answer": {
+   "response_timeout_ms": null,
+   "practice_trials": null,
+   "stt": {
+    "provider": null,
+    "language": "ko",
+    "store_raw_audio": false,
+    "review_flag_threshold": null,
+    "confidence_tiers": {
+     "auto_score_min": 0.9,
+     "review_min": 0.7
+    }
+   },
+   "matching": {
+    "normalize": [
+     "strip_punct",
+     "lowercase",
+     "collapse_space"
+    ],
+    "word_level_alignment": true
+   }
+  }
+ },
+ "activities": {
+  "voice_react": {
+   "label": "목소리 반응하기",
+   "engine": "detect_respond",
+   "response_mode": "key_choice_transition",
+   "keys": {
+    "to_reference": "F",
+    "to_other": "J"
+   },
+   "unit": "utterance",
+   "rt": {
+    "enabled": true,
+    "start": "speaker_audio_onset",
+    "end": "key_press",
+    "implausible_ms": 150
+   },
+   "response_window_ms": 1300,
+   "next_target_margin_ms": 200,
+   "rt_scoring": {
+    "enabled": true,
+    "statistic": "median",
+    "floor_ms": 150,
+    "ceiling_ms": 1300,
+    "weight": 0.2
+   },
+   "late_hit_start_ms": 800,
+   "late_hit": {
+    "code": "LAT",
+    "in_hit": false,
+    "size": 0.5
+   },
+   "input_attribution": "sounding_utterance",
+   "duplicate_press_ms": 1,
+   "extra_press_after_first": "record_only",
+   "out_of_window_press": "omi_and_record",
+   "problem": {
+    "speakers": [
+     2,
+     3
+    ],
+    "gap_ms": 500,
+    "problem_gap_s": 5,
+    "problems_per_block": 2,
+    "blocks_per_session": 1,
+    "reference_replay_allowed": true
+   },
+   "condition_tags": [
+    "speaker_gender_pair",
+    "n_transitions",
+    "utterance_length",
+    "tts_voice_id",
+    "reference_speaker"
+   ],
+   "segments_enabled": true,
+   "error_types": [
+    "WRG",
+    "OMI",
+    "COM",
+    "LAT"
+   ]
+  },
+  "song_word": {
+   "label": "노래 속 단어 찾기",
+   "engine": "detect_respond",
+   "response_mode": "button_single",
+   "unit": "opportunity",
+   "rt": {
+    "enabled": true,
+    "start": "target_word_onset",
+    "end": "button_press",
+    "min_trials": null
+   },
+   "response_window_ms": 800,
+   "response_window_temporary": true,
+   "late_hit": {
+    "code": "LAT",
+    "in_hit": false,
+    "weight": 0.5,
+    "tolerance_ms": 700,
+    "temporary": true,
+    "next_target_margin_ms": 200
+   },
+   "score_method": "hit_late_extra",
+   "outside_score_codes": [
+    "CNT"
+   ],
+   "post_report": {
+    "enabled": true,
+    "question_before_feedback": true,
+    "actual_count_source": "audio_pack",
+    "size": "relative_abs_error",
+    "size_cap": 1.0,
+    "no_response": "exclude_side",
+    "store_separately": true,
+    "derived_record_only": [
+     "signed_error",
+     "abs_error",
+     "press_minus_report",
+     "abs_press_minus_report"
+    ]
+   },
+   "segments_enabled": true,
+   "segment_report": [
+    "n_target",
+    "hit_rate",
+    "omi_rate",
+    "extra_inputs",
+    "rt_median"
+   ],
+   "audio_pack": null,
+   "audio_pack_fields": [
+    "audio_file",
+    "actual_target_count",
+    "target_words_onsets",
+    "onset_verified",
+    "duration",
+    "version"
+   ],
+   "audio_pack_checks": [
+    "target_gap"
+   ],
+   "error_types": [
+    "OMI",
+    "LAT",
+    "COM",
+    "CNT"
+   ]
+  },
+  "flag_game": {
+   "label": "지시키 누르기",
+   "engine": "detect_respond",
+   "response_mode": "button_choice_sequence",
+   "unit": "instruction",
+   "instructions_per_item": [
+    2,
+    3
+   ],
+   "rt": {
+    "enabled": true,
+    "start": "instruction_end",
+    "end": "first_press",
+    "positive_correct_only": true,
+    "min_rt_ms": 10
+   },
+   "segments_enabled": true,
+   "score_method": "item_accuracy",
+   "extra_input_policy": "leading",
+   "self_correction": "restart_suffix",
+   "nrs_size": "per_instruction",
+   "error_types": [
+    "SHT",
+    "INS",
+    "NEG",
+    "WRG",
+    "EXT",
+    "NRS"
+   ]
+  },
+  "repeat_say": {
+   "label": "받아 말하기",
+   "engine": "voice_answer",
+   "response_mode": "voice_sentence",
+   "report_metrics": [
+    "word_accuracy",
+    "sentence_exact",
+    "wer_pooled",
+    "wer_sentence_mean"
+   ],
+   "semantic_preservation": {
+    "enabled": false,
+    "key_units": null
+   },
+   "ord_priority": true,
+   "stt_hold_label": "판정 보류",
+   "rt": {
+    "enabled": true,
+    "start": "stimulus_end",
+    "end": "speech_onset",
+    "record_only": true
+   },
+   "segments_enabled": false,
+   "error_types": [
+    "DEL",
+    "ADD",
+    "ORD",
+    "NRS"
+   ]
+  },
+  "memory_answer": {
+   "label": "기억하고 답변하기",
+   "engine": "voice_answer",
+   "response_mode": "voice_word",
+   "rt": {
+    "enabled": true,
+    "start": "beep_end",
+    "end": "speech_onset",
+    "record_only": true
+   },
+   "beep_after_question": true,
+   "mic_open": "after_beep",
+   "contains_match_min_len": 2,
+   "tags": [
+    "pronunciation_similar"
+   ],
+   "counselor_correction": true,
+   "segments_enabled": false,
+   "question_attribute": "question_type",
+   "error_types": [
+    "WRG",
+    "NRS"
+   ]
+  }
+ },
+ "scoring": {
+  "severity": {
+   "default": 1.0,
+   "LAT": 0.5
+  },
+  "weight_sum_tolerance": 0.001,
+  "activity_score": {
+   "scale": 100,
+   "clamp": true
+  },
+  "element_profile": {
+   "exposure_correction": true,
+   "min_opportunities": null,
+   "min_opportunities_by_element": {
+    "selective": null,
+    "sustained": null,
+    "switching": null,
+    "inhibition": null,
+    "working_memory": null,
+    "processing_speed": null
+   }
+  },
+  "mapping_types": {
+   "primary_min": 0.5,
+   "secondary_min": 0.2,
+   "reference_include_in_score": true
+  },
+  "repeat_say": {
+   "word_level_size": true,
+   "nrs_size": 1.0
+  },
+  "rt_metric": {
+   "statistic": "cv",
+   "correct_trials_only": true,
+   "min_trials": null,
+   "outlier_rule": null
+  }
+ },
+ "test_mode": {
+  "enabled": false,
+  "allow_abort": true,
+  "allow_skip_activity": true,
+  "allow_view_records": true,
+  "show_trial_judgement": true,
+  "aborted_trial_handling": "exclude_from_scoring",
+  "exclude_session_from_weekly": true,
+  "keep_raw_data": true,
+  "hotkeys": {
+   "abort": null,
+   "next_activity": null,
+   "records": null
+  }
+ },
+ "weekly": {
+  "method": "exposure_weighted",
+  "show_performance_index": true,
+  "min_valid_opportunities": null,
+  "activity_multiplier": {
+   "voice_react": 1.0,
+   "song_word": 1.0,
+   "flag_game": 1.0,
+   "repeat_say": 1.0,
+   "memory_answer": 1.0
+  },
+  "difficulty_adjustment": null,
+  "sus_drift": {
+   "enabled": true,
+   "statistic": "median"
+  },
+  "rt_report": "per_activity",
+  "compare_previous_week": "values_only",
+  "show": [
+   "valid_trials",
+   "excluded_trials",
+   "days_done",
+   "days_missing"
+  ]
+ },
+ "report": {
+  "profile_label": "요소별 오류 분포 (참고용 초안)",
+  "disclaimer": "이 자료는 활동 중 기록된 오류를 확정되지 않은 기준에 따라 관련 요소별로 나눈 참고용 정보이며, 진단이나 능력 평가가 아닙니다. 하나의 오류가 여러 원인과 관련될 수 있어 가중치로 나누어 반영했고, 입력·장치 오류와 STT 불일치는 점수에서 제외했습니다.\n",
+  "insufficient_data_label": "자료 부족",
+  "unset_weight_label": "가중치 미설정",
+  "show_raw_counts_first": true
+ }
+}

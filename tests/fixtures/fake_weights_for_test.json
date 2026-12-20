@@ -1,0 +1,1094 @@
+{
+ "_comment": "테스트 전용 가짜 가중치. 값에 의미가 없다. 파이썬과 JS의 계산이 같은지 비교하는 데만 쓰며, 앱 코드(src/)는 이 파일을 읽지 않고 빌드에도 들어가지 않는다. 실제 가중치는 src/config/construct_weights.json(전부 0). tools/py/make_fake_weights.py로 만든다.",
+ "version": 1,
+ "elements": [
+  "selective",
+  "sustained",
+  "switching",
+  "inhibition",
+  "working_memory",
+  "processing_speed"
+ ],
+ "weights": {
+  "repeat_say": {
+   "error:DEL": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:ADD": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:ORD": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:NRS": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:STT": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:INP": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "indicator:activity_score": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:word_accuracy": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:sentence_exact": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:wer_pooled": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:wer_sentence_mean": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:stt_hold_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_mean": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_median": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_sd": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   }
+  },
+  "memory_answer": {
+   "error:WRG": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:NRS": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:STT": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:INP": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:WRG:fact": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:WRG:inference": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "indicator:activity_score": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:accuracy_fact": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:accuracy_inference": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:no_response_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_mean": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_median": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_sd": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   }
+  },
+  "song_word": {
+   "error:OMI": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:LAT": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:COM": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:CNT": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:UNA": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:INP": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "indicator:activity_score": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:hit_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:late_rate": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:omission_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:extra_input_count": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:report_accuracy": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_hit_median": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_late_median": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_mean": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:rt_median": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_sd": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   }
+  },
+  "voice_react": {
+   "error:WRG": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:OMI": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:COM": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:LAT": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:INP": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "indicator:activity_score": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:hit_rate": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:late_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:omission_rate": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:wrong_key_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:false_alarm_rate": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_mean": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_median": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:rt_sd": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   }
+  },
+  "flag_game": {
+   "error:SHT": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:INS": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:NEG": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:WRG": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:EXT": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:NRS": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:TDL": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:ALN": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:INP": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "indicator:activity_score": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:self_correction_count": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:first_correct_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:delimiter_error_count": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:alignment_failure_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_mean": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:rt_median": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_sd": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   }
+  },
+  "cheongbaek_flags": {
+   "error:OMI": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:NEGV": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:FLG": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:DIR": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:FLD": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:ORD": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:LAT": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:EXT": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:NEGV:hasty": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:NEGV:comprehension": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "indicator:accuracy": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:accuracy_single": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:accuracy_compound": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:accuracy_neg_action": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:accuracy_pure_neg": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:negation_violation_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:early_rate_among_correct": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:flag_error_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:direction_error_rate": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:omission_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:extra_input_count": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:rt_mean": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_median": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_sd": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   }
+  },
+  "shape_direction_switch": {
+   "error:SWF": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:RMF": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:WRL": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:OMI": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:EARLY": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:LATE": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "indicator:accuracy": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:accuracy_shape_rule": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:accuracy_direction_rule": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:accuracy_switch_cue_trials": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:accuracy_repeat_cue_trials": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:switch_cost_rt_ms": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:switch_cost_accuracy": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:switch_failure_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rule_maintenance_failure_rate": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:omission_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:early_count": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_mean": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_median": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:rt_sd": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   }
+  },
+  "listening_in_noise": {
+   "error:STT": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "error:INP": {
+    "selective": 0.3333,
+    "sustained": 0.0,
+    "switching": 0.3333,
+    "inhibition": 0.0,
+    "working_memory": 0.3333,
+    "processing_speed": 0.0
+   },
+   "error:NRS": {
+    "selective": 0.25,
+    "sustained": 0.0833,
+    "switching": 0.25,
+    "inhibition": 0.0833,
+    "working_memory": 0.25,
+    "processing_speed": 0.0833
+   },
+   "error:PRE": {
+    "selective": 0.0,
+    "sustained": 0.3333,
+    "switching": 0.0,
+    "inhibition": 0.3333,
+    "working_memory": 0.0,
+    "processing_speed": 0.3333
+   },
+   "error:CRS": {
+    "selective": 0.0833,
+    "sustained": 0.25,
+    "switching": 0.0833,
+    "inhibition": 0.25,
+    "working_memory": 0.0833,
+    "processing_speed": 0.25
+   },
+   "indicator:accuracy": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:accuracy_changed_info": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:no_response_rate": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:pre_change_rate": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   },
+   "indicator:cross_info_rate": {
+    "selective": 1,
+    "sustained": 2,
+    "switching": 3,
+    "inhibition": 0,
+    "working_memory": 1,
+    "processing_speed": 2
+   },
+   "indicator:rt_mean": {
+    "selective": 0,
+    "sustained": 1,
+    "switching": 2,
+    "inhibition": 3,
+    "working_memory": 0,
+    "processing_speed": 1
+   },
+   "indicator:rt_median": {
+    "selective": 3,
+    "sustained": 0,
+    "switching": 1,
+    "inhibition": 2,
+    "working_memory": 3,
+    "processing_speed": 0
+   },
+   "indicator:rt_sd": {
+    "selective": 2,
+    "sustained": 3,
+    "switching": 0,
+    "inhibition": 1,
+    "working_memory": 2,
+    "processing_speed": 3
+   }
+  }
+ }
+}

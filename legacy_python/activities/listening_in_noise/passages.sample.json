@@ -1,0 +1,472 @@
+{
+  "_comment": "소음 속 듣기 샘플 지문(구어체). 검수 전. 본 지문 은행은 Phase 3에서 만들고, 음원은 사용자 확인 후에 만든다. 형식은 기억하고 답변하기 문제은행과 같고, 변경된 정보의 변경 전 값은 질문의 difficulty_metadata.pre_change_accepted에 저장한다.",
+  "stories": [
+    {
+      "story_id": "LIN_S01",
+      "text": "여보세요, 한빛택배입니다. 주문하신 운동화가 오늘 오후 2시쯤 도착할 거예요. 집에 아무도 안 계시면 경비실에 맡겨 둘게요. 아, 잠시만요. 물건이 많아서 4시쯤 도착할 것 같아요.",
+      "info_units": [
+        {
+          "forms": [
+            "택배",
+            "한빛택배",
+            "택배 회사"
+          ]
+        },
+        {
+          "forms": [
+            "운동화",
+            "신발"
+          ]
+        },
+        {
+          "forms": [
+            "4시",
+            "네 시",
+            "오후 4시"
+          ]
+        },
+        {
+          "forms": [
+            "2시",
+            "두 시",
+            "오후 2시"
+          ]
+        },
+        {
+          "forms": [
+            "경비실"
+          ]
+        }
+      ],
+      "audio_id": null,
+      "duration_ms": null,
+      "word_count": 24,
+      "sentence_count": 5,
+      "difficulty_metadata": {
+        "scenario": "delivery_call",
+        "template_id": "delivery_call.sample1",
+        "style": "spoken_2nd_person",
+        "info_items": 3,
+        "mid_passage_changes": 1,
+        "sentence_length": "short",
+        "values": {
+          "caller": "택배",
+          "item": "운동화",
+          "time": "4시",
+          "time_before": "2시",
+          "place": "경비실"
+        },
+        "status": "sample_unreviewed"
+      }
+    },
+    {
+      "story_id": "LIN_S02",
+      "text": "안녕하세요, 푸른병원 접수처입니다. 예약하신 진료는 금요일 오전 9시예요. 진료과는 정형외과이고, 3층 접수 창구로 오시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 11시로 바뀌었어요.",
+      "info_units": [
+        {
+          "forms": [
+            "병원",
+            "푸른병원"
+          ]
+        },
+        {
+          "forms": [
+            "정형외과"
+          ]
+        },
+        {
+          "forms": [
+            "11시",
+            "열한 시",
+            "오전 11시"
+          ]
+        },
+        {
+          "forms": [
+            "9시",
+            "아홉 시",
+            "오전 9시"
+          ]
+        },
+        {
+          "forms": [
+            "3층",
+            "삼 층",
+            "삼층"
+          ]
+        }
+      ],
+      "audio_id": null,
+      "duration_ms": null,
+      "word_count": 22,
+      "sentence_count": 5,
+      "difficulty_metadata": {
+        "scenario": "hospital_appointment",
+        "template_id": "hospital_appointment.sample1",
+        "style": "spoken_2nd_person",
+        "info_items": 3,
+        "mid_passage_changes": 1,
+        "sentence_length": "short",
+        "values": {
+          "caller": "병원",
+          "department": "정형외과",
+          "time": "11시",
+          "time_before": "9시",
+          "floor": "3층"
+        },
+        "status": "sample_unreviewed"
+      }
+    },
+    {
+      "story_id": "LIN_S03",
+      "text": "승객 여러분께 환승 안내를 드립니다. 2호선에서 6호선으로 갈아타실 분은 3-2 칸에서 내려 주세요. 출구는 5번입니다. 아, 잠시만요. 칸 번호가 바뀌었습니다. 7-4 칸에서 내려 주세요.",
+      "info_units": [
+        {
+          "forms": [
+            "6호선",
+            "육호선",
+            "6"
+          ]
+        },
+        {
+          "forms": [
+            "7-4",
+            "7다시4",
+            "칠다시사",
+            "7의 4"
+          ]
+        },
+        {
+          "forms": [
+            "3-2",
+            "3다시2",
+            "삼다시이",
+            "3의 2"
+          ]
+        },
+        {
+          "forms": [
+            "5번",
+            "오번",
+            "5"
+          ]
+        }
+      ],
+      "audio_id": null,
+      "duration_ms": null,
+      "word_count": 24,
+      "sentence_count": 6,
+      "difficulty_metadata": {
+        "scenario": "subway_transfer",
+        "template_id": "subway_transfer.sample1",
+        "style": "spoken_2nd_person",
+        "info_items": 3,
+        "mid_passage_changes": 1,
+        "sentence_length": "short",
+        "values": {
+          "caller": "지하철",
+          "to_line": "6호선",
+          "car": "7-4",
+          "car_before": "3-2",
+          "exit": "5번"
+        },
+        "status": "sample_unreviewed"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "LIN_S01Q1",
+      "story_id": "LIN_S01",
+      "order_in_block": 1,
+      "question_type": "basic",
+      "answer_category": "person",
+      "question_text": "전화한 곳은 어디인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "택배",
+          "accepted": [
+            "택배",
+            "한빛택배",
+            "택배 회사"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S01Q2",
+      "story_id": "LIN_S01",
+      "order_in_block": 2,
+      "question_type": "basic",
+      "answer_category": "object",
+      "question_text": "배송되는 물건은 무엇인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "운동화",
+          "accepted": [
+            "운동화",
+            "신발"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S01Q3",
+      "story_id": "LIN_S01",
+      "order_in_block": 3,
+      "question_type": "basic",
+      "answer_category": "time",
+      "question_text": "물건은 몇 시쯤 도착하나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "4시",
+          "accepted": [
+            "4시",
+            "네 시",
+            "오후 4시",
+            "네시"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [
+          "2시",
+          "두 시",
+          "오후 2시",
+          "두시"
+        ],
+        "has_change": true
+      }
+    },
+    {
+      "question_id": "LIN_S01Q4",
+      "story_id": "LIN_S01",
+      "order_in_block": 4,
+      "question_type": "basic",
+      "answer_category": "place",
+      "question_text": "집에 아무도 없으면 어디에 맡기나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "경비실",
+          "accepted": [
+            "경비실"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S02Q1",
+      "story_id": "LIN_S02",
+      "order_in_block": 1,
+      "question_type": "basic",
+      "answer_category": "place",
+      "question_text": "전화한 곳은 어디인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "병원",
+          "accepted": [
+            "병원",
+            "푸른병원"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S02Q2",
+      "story_id": "LIN_S02",
+      "order_in_block": 2,
+      "question_type": "basic",
+      "answer_category": "object",
+      "question_text": "진료과는 어디인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "정형외과",
+          "accepted": [
+            "정형외과"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S02Q3",
+      "story_id": "LIN_S02",
+      "order_in_block": 3,
+      "question_type": "basic",
+      "answer_category": "time",
+      "question_text": "진료는 몇 시인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "11시",
+          "accepted": [
+            "11시",
+            "열한 시",
+            "열한시",
+            "오전 11시"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [
+          "9시",
+          "아홉 시",
+          "아홉시",
+          "오전 9시"
+        ],
+        "has_change": true
+      }
+    },
+    {
+      "question_id": "LIN_S02Q4",
+      "story_id": "LIN_S02",
+      "order_in_block": 4,
+      "question_type": "basic",
+      "answer_category": "number",
+      "question_text": "접수 창구는 몇 층인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "3층",
+          "accepted": [
+            "3층",
+            "삼 층",
+            "삼층"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S03Q1",
+      "story_id": "LIN_S03",
+      "order_in_block": 1,
+      "question_type": "basic",
+      "answer_category": "number",
+      "question_text": "몇 호선으로 갈아타나요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "6호선",
+          "accepted": [
+            "6호선",
+            "육호선",
+            "6"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    },
+    {
+      "question_id": "LIN_S03Q2",
+      "story_id": "LIN_S03",
+      "order_in_block": 2,
+      "question_type": "basic",
+      "answer_category": "number",
+      "question_text": "내려야 하는 칸은 몇 번인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "7-4",
+          "accepted": [
+            "7-4",
+            "7다시4",
+            "7다시 4",
+            "칠다시사",
+            "칠 다시 사",
+            "7의 4",
+            "7의4"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [
+          "3-2",
+          "3다시2",
+          "3다시 2",
+          "삼다시이",
+          "삼 다시 이",
+          "3의 2",
+          "3의2"
+        ],
+        "has_change": true
+      }
+    },
+    {
+      "question_id": "LIN_S03Q3",
+      "story_id": "LIN_S03",
+      "order_in_block": 3,
+      "question_type": "basic",
+      "answer_category": "number",
+      "question_text": "출구는 몇 번인가요?",
+      "units": [
+        {
+          "unit_id": "u1",
+          "canonical": "5번",
+          "accepted": [
+            "5번",
+            "오번",
+            "5"
+          ],
+          "pending_accepted": []
+        }
+      ],
+      "confusables": [],
+      "difficulty_metadata": {
+        "pre_change_accepted": [],
+        "has_change": false
+      }
+    }
+  ]
+}

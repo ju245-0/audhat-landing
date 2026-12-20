@@ -1,0 +1,202 @@
+{
+ "bab_SunHi_BAB001": {
+  "text": "오늘은 날씨가 맑아서 산책하기 좋아요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB002": {
+  "text": "냉장고에 우유가 거의 다 떨어졌어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB003": {
+  "text": "버스를 기다리는 동안 노래를 들었어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB004": {
+  "text": "주말에는 친구들과 영화를 보기로 했어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB005": {
+  "text": "창문을 열었더니 바람이 시원하네요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB006": {
+  "text": "이번 달 전기 요금이 조금 올랐어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB007": {
+  "text": "저녁에는 국수를 끓여 먹을까 해요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB008": {
+  "text": "신발이 젖어서 양말을 갈아 신었어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB009": {
+  "text": "공원에서 아이들이 공을 차고 있어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB010": {
+  "text": "아침마다 커피를 한 잔씩 마셔요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB011": {
+  "text": "책상 위에 안경이 놓여 있었어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB012": {
+  "text": "비가 그치면 빨래를 널어야겠어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB013": {
+  "text": "동네 빵집에서 갓 구운 빵을 샀어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB014": {
+  "text": "고장 난 시계를 새것으로 바꿨어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB015": {
+  "text": "겨울이 오기 전에 이불을 꺼냈어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB016": {
+  "text": "마트에서 사과와 귤을 골랐어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB017": {
+  "text": "길가에 꽃이 하나둘 피기 시작했어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB018": {
+  "text": "밤늦게까지 이웃집 불이 켜져 있었어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB019": {
+  "text": "우체통에 편지를 넣고 돌아왔어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB020": {
+  "text": "새로 산 의자가 생각보다 편해요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "pass_d3ab9d09ef75": {
+  "text": "여보세요, 한빛택배입니다. 주문하신 운동화가 오늘 오후 2시쯤 도착할 거예요. 집에 아무도 안 계시면 경비실에 맡겨 둘게요. 아, 잠시만요. 물건이 많아서 4시쯤 도착할 것 같아요.",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "bab_SunHi_BAB021": {
+  "text": "라디오에서 옛날 노래가 흘러나왔어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB022": {
+  "text": "오랜만에 자전거를 타고 강가에 갔어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB023": {
+  "text": "방이 좀 더워서 선풍기를 켰어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_SunHi_BAB024": {
+  "text": "시장은 아침부터 사람들로 붐볐어요.",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "bab_HyunsuMultilingual_BAB001": {
+  "text": "오늘은 날씨가 맑아서 산책하기 좋아요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB002": {
+  "text": "냉장고에 우유가 거의 다 떨어졌어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB003": {
+  "text": "버스를 기다리는 동안 노래를 들었어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB004": {
+  "text": "주말에는 친구들과 영화를 보기로 했어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB005": {
+  "text": "창문을 열었더니 바람이 시원하네요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB006": {
+  "text": "이번 달 전기 요금이 조금 올랐어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB007": {
+  "text": "저녁에는 국수를 끓여 먹을까 해요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB008": {
+  "text": "신발이 젖어서 양말을 갈아 신었어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB009": {
+  "text": "공원에서 아이들이 공을 차고 있어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB010": {
+  "text": "아침마다 커피를 한 잔씩 마셔요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB011": {
+  "text": "책상 위에 안경이 놓여 있었어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB012": {
+  "text": "비가 그치면 빨래를 널어야겠어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB013": {
+  "text": "동네 빵집에서 갓 구운 빵을 샀어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB014": {
+  "text": "고장 난 시계를 새것으로 바꿨어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB015": {
+  "text": "겨울이 오기 전에 이불을 꺼냈어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB016": {
+  "text": "마트에서 사과와 귤을 골랐어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB017": {
+  "text": "길가에 꽃이 하나둘 피기 시작했어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB018": {
+  "text": "밤늦게까지 이웃집 불이 켜져 있었어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB019": {
+  "text": "우체통에 편지를 넣고 돌아왔어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB020": {
+  "text": "새로 산 의자가 생각보다 편해요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB021": {
+  "text": "라디오에서 옛날 노래가 흘러나왔어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB022": {
+  "text": "오랜만에 자전거를 타고 강가에 갔어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB023": {
+  "text": "방이 좀 더워서 선풍기를 켰어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "bab_HyunsuMultilingual_BAB024": {
+  "text": "시장은 아침부터 사람들로 붐볐어요.",
+  "voice": "ko-KR-HyunsuMultilingualNeural"
+ },
+ "pass_d1adda7daed9": {
+  "text": "안녕하세요, 푸른병원 접수처입니다. 예약하신 진료는 금요일 오전 9시예요. 진료과는 정형외과이고, 3층 접수 창구로 오시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 11시로 바뀌었어요.",
+  "voice": "ko-KR-InJoonNeural"
+ }
+}

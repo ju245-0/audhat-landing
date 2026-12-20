@@ -1,0 +1,7 @@
+{
+  "_comment": "Key-press feedback: a small gray dot, copied from the legacy app (legacy_python/ui/flow/input_dot.py + core/integration/config.py INPUT_DOT_MS). Legacy: color #B8B8B8, diameter 28 px, horizontally centered, 36 px above the bottom of the activity area, shown for 200 ms (the 200 ms start again when another key comes in while it is visible). Always the same gray dot: no color or shape tells right from wrong. In the web app the bottom bar of the test modes is added to the bottom distance by CSS so the dot is not hidden by the bar.",
+  "durationMs": 200,
+  "diameterPx": 28,
+  "color": "#B8B8B8",
+  "bottomPx": 36
+}

@@ -1,0 +1,464 @@
+{
+ "_comment": "활동별 지표와 오류 유형 목록. 가중치 행렬(config/construct_weights.json)은 이 목록 x 요소 목록에서 자동 생성된다. 활동·지표·오류를 추가하면 행렬에는 0으로 자동 추가된다. direction: higher_better|lower_better|neutral (neutral = 높고 낮음이 좋고 나쁨이 아닌 지표, 정규화 방향이 정해지면 바꾼다) (정규화에서 높을수록 좋게 맞추는 방향), unit: percent|ms|count|ratio.",
+ "version": 1,
+ "common_indicators": [
+  {
+   "id": "rt_mean",
+   "label": "반응시간 평균",
+   "unit": "ms",
+   "direction": "lower_better"
+  },
+  {
+   "id": "rt_median",
+   "label": "반응시간 중앙값",
+   "unit": "ms",
+   "direction": "lower_better"
+  },
+  {
+   "id": "rt_sd",
+   "label": "반응시간 표준편차",
+   "unit": "ms",
+   "direction": "lower_better"
+  }
+ ],
+ "activities": {
+  "repeat_say": {
+   "label": "받아 말하기",
+   "indicators": [
+    {
+     "id": "activity_score",
+     "label": "활동 점수",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "word_accuracy",
+     "label": "단어 정확도",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "sentence_exact",
+     "label": "문장 완전 일치율",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "wer_pooled",
+     "label": "단어 오류율(전체)",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "wer_sentence_mean",
+     "label": "단어 오류율(문장 평균)",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "stt_hold_rate",
+     "label": "판정 보류 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "STT",
+    "INP"
+   ],
+   "error_variants": []
+  },
+  "memory_answer": {
+   "label": "기억하고 답변하기",
+   "indicators": [
+    {
+     "id": "activity_score",
+     "label": "활동 점수",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_fact",
+     "label": "사실 질문 정답률",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_inference",
+     "label": "추론 질문 정답률",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "no_response_rate",
+     "label": "무응답 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "STT",
+    "INP"
+   ],
+   "error_variants": [
+    "WRG:fact",
+    "WRG:inference"
+   ]
+  },
+  "song_word": {
+   "label": "노래 속 단어 찾기",
+   "indicators": [
+    {
+     "id": "activity_score",
+     "label": "정답률(활동 점수)",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "hit_rate",
+     "label": "정반응(hit) 비율",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "late_rate",
+     "label": "늦은 정반응(late) 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "omission_rate",
+     "label": "누락 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "extra_input_count",
+     "label": "추가 입력 건수",
+     "unit": "count",
+     "direction": "lower_better"
+    },
+    {
+     "id": "report_accuracy",
+     "label": "보고 정확도",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "rt_hit_median",
+     "label": "hit 반응시간 중앙값",
+     "unit": "ms",
+     "direction": "lower_better"
+    },
+    {
+     "id": "rt_late_median",
+     "label": "late 반응시간 중앙값",
+     "unit": "ms",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "UNA",
+    "INP"
+   ],
+   "error_variants": []
+  },
+  "voice_react": {
+   "label": "목소리 반응하기",
+   "indicators": [
+    {
+     "id": "activity_score",
+     "label": "활동 점수",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "hit_rate",
+     "label": "정반응(HIT) 비율",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "late_rate",
+     "label": "늦은 정반응(LAT) 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "omission_rate",
+     "label": "누락 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "wrong_key_rate",
+     "label": "오반응 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "false_alarm_rate",
+     "label": "오경보 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "INP"
+   ],
+   "error_variants": []
+  },
+  "flag_game": {
+   "label": "지시키 누르기",
+   "indicators": [
+    {
+     "id": "activity_score",
+     "label": "문항 정답률(활동 점수)",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "self_correction_count",
+     "label": "자기 수정 건수",
+     "unit": "count",
+     "direction": "lower_better"
+    },
+    {
+     "id": "first_correct_rate",
+     "label": "첫 반응 정확 비율",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "delimiter_error_count",
+     "label": "지시 구분 오류 건수",
+     "unit": "count",
+     "direction": "lower_better"
+    },
+    {
+     "id": "alignment_failure_rate",
+     "label": "정렬 실패 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "TDL",
+    "ALN",
+    "INP"
+   ],
+   "error_variants": []
+  },
+  "cheongbaek_flags": {
+   "label": "청기백기",
+   "new_activity": true,
+   "indicators": [
+    {
+     "id": "accuracy",
+     "label": "정답률(전체)",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_single",
+     "label": "정답률: 단일 지시",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_compound",
+     "label": "정답률: 복합 지시",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_neg_action",
+     "label": "정답률: 부정+동작 지시",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_pure_neg",
+     "label": "정답률: 순수 부정(No-Go)",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "negation_violation_rate",
+     "label": "부정 위반 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "early_rate_among_correct",
+     "label": "정반응 중 이른 반응 비율",
+     "unit": "percent",
+     "direction": "neutral"
+    },
+    {
+     "id": "flag_error_rate",
+     "label": "깃발 오류 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "direction_error_rate",
+     "label": "방향 오류 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "omission_rate",
+     "label": "무반응 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "extra_input_count",
+     "label": "추가 입력 수",
+     "unit": "count",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "OMI",
+    "NEGV",
+    "FLG",
+    "DIR",
+    "FLD",
+    "ORD",
+    "LAT",
+    "EXT"
+   ],
+   "error_variants": [
+    "NEGV:hasty",
+    "NEGV:comprehension"
+   ]
+  },
+  "shape_direction_switch": {
+   "label": "모양 방향 바꾸기",
+   "new_activity": true,
+   "indicators": [
+    {
+     "id": "accuracy",
+     "label": "정답률(전체)",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_shape_rule",
+     "label": "정답률: 모양 규칙",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_direction_rule",
+     "label": "정답률: 방향 규칙",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_switch_cue_trials",
+     "label": "정답률: 전환 단서 직후",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_repeat_cue_trials",
+     "label": "정답률: 같은 규칙 단서 직후",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "switch_cost_rt_ms",
+     "label": "전환 비용(반응시간)",
+     "unit": "ms",
+     "direction": "lower_better"
+    },
+    {
+     "id": "switch_cost_accuracy",
+     "label": "전환 비용(정확도)",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "switch_failure_rate",
+     "label": "전환 실패 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "rule_maintenance_failure_rate",
+     "label": "규칙 유지 실패 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "omission_rate",
+     "label": "무반응 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "early_count",
+     "label": "이른 반응 수",
+     "unit": "count",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "SWF",
+    "RMF",
+    "WRL",
+    "OMI",
+    "EARLY",
+    "LATE"
+   ],
+   "error_variants": []
+  },
+  "listening_in_noise": {
+   "label": "소음 속 듣기",
+   "new_activity": true,
+   "indicators": [
+    {
+     "id": "accuracy",
+     "label": "정답률",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "accuracy_changed_info",
+     "label": "정답률: 도중에 바뀐 정보",
+     "unit": "percent",
+     "direction": "higher_better"
+    },
+    {
+     "id": "no_response_rate",
+     "label": "무응답 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "pre_change_rate",
+     "label": "변경 전 값으로 답한 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    },
+    {
+     "id": "cross_info_rate",
+     "label": "다른 정보로 답한 비율",
+     "unit": "percent",
+     "direction": "lower_better"
+    }
+   ],
+   "extra_error_types": [
+    "STT",
+    "INP",
+    "NRS",
+    "PRE",
+    "CRS"
+   ],
+   "error_variants": []
+  }
+ }
+}

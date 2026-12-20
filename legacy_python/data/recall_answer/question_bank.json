@@ -1,0 +1,46 @@
+{
+  "stories": [
+    {
+      "story_id": "S01",
+      "text": "서진은 토요일 아침에 시장에 갔다. 시장에서 파란색 모자를 쓴 할머니에게 사과를 세 개 샀다. 옆 가게에서는 우유도 한 병 샀다. 집에 돌아온 서진은 사과를 식탁 위에 올려 두었다.",
+      "info_units": ["서진", "토요일", "아침", "시장", "파란색", "모자", "할머니", {"forms": ["세개", "3개", "세", "3"]}, "우유", {"forms": ["한병", "1병", "한", "1"]}, "집", "식탁"],
+      "audio_id": null, "duration_ms": null, "word_count": 28, "sentence_count": 4, "difficulty_metadata": {}
+    },
+    {
+      "story_id": "S02",
+      "text": "하은은 금요일 저녁에 도서관에서 지아를 만났다. 둘은 먼저 카페에 가서 따뜻한 차를 마셨다. 그다음에는 영화관에 가서 영화를 봤다. 영화가 끝난 뒤 하은은 버스를 타고 집에 갔다.",
+      "info_units": ["하은", "금요일", "저녁", "도서관", "지아", "카페", "차", "영화관", "영화", "버스", "집"],
+      "audio_id": null, "duration_ms": null, "word_count": 26, "sentence_count": 4, "difficulty_metadata": {}
+    },
+    {
+      "story_id": "S03",
+      "text": "도현은 일요일 오후에 공원에서 친구 태오를 만났다. 태오는 갈색 강아지와 함께 왔다. 둘은 벤치에 앉아 샌드위치를 나눠 먹었다. 해가 지기 전에 도현은 먼저 집으로 돌아갔다.",
+      "info_units": ["도현", "일요일", "오후", "공원", "태오", "갈색", "강아지", "벤치", "샌드위치", "집"],
+      "audio_id": null, "duration_ms": null, "word_count": 25, "sentence_count": 4, "difficulty_metadata": {}
+    },
+    {
+      "story_id": "S04",
+      "text": "재민은 월요일 아침에 학교에 가기 전에 가방을 쌌다. 가방에는 공책 두 권과 연필 다섯 자루를 넣었다. 마지막으로 초록색 물병을 챙기고 집을 나섰다.",
+      "info_units": ["재민", "월요일", "아침", "학교", "가방", {"forms": ["두권", "2권", "두", "2"]}, "연필", {"forms": ["다섯자루", "5자루", "다섯", "5"]}, "초록색", "물병", "집"],
+      "audio_id": null, "duration_ms": null, "word_count": 22, "sentence_count": 3, "difficulty_metadata": {}
+    },
+    {
+      "story_id": "S05",
+      "text": "소율은 수요일 점심에 학교 앞 식당에 갔다. 먼저 따뜻한 국수를 주문했고, 다 먹은 뒤에는 시원한 주스를 마셨다. 계산하고 나오는데 비가 내리기 시작해서 소율은 우산을 펼쳤다.",
+      "info_units": ["소율", "수요일", "점심", "학교", "식당", "국수", "주스", "비", "우산"],
+      "audio_id": null, "duration_ms": null, "word_count": 25, "sentence_count": 3, "difficulty_metadata": {}
+    }
+  ],
+  "questions": [
+    {"question_id":"S01Q1","story_id":"S01","order_in_block":1,"question_type":"basic","answer_category":"object","question_text":"서진이 식탁 위에 올려 둔 것은 무엇인가요?","units":[{"unit_id":"u1","canonical":"사과","accepted":["사과"],"pending_accepted":[]}],"confusables":["사자","사고"]},
+    {"question_id":"S01Q2","story_id":"S01","order_in_block":2,"question_type":"attribute","answer_category":"attribute","question_text":"할머니가 쓴 모자는 무슨 색인가요?","units":[{"unit_id":"u1","canonical":"파란색","accepted":["파란색","파랑","파랑색"],"pending_accepted":[]}],"confusables":["하얀색"]},
+    {"question_id":"S02Q1","story_id":"S02","order_in_block":1,"question_type":"relation_order","answer_category":"person","question_text":"하은이 도서관에서 만난 사람은 누구인가요?","units":[{"unit_id":"u1","canonical":"지아","accepted":["지아"],"pending_accepted":[]}],"confusables":["지우"]},
+    {"question_id":"S02Q2","story_id":"S02","order_in_block":2,"question_type":"relation_order","answer_category":"place","question_text":"영화관에 가기 전에 간 곳은 어디인가요?","units":[{"unit_id":"u1","canonical":"카페","accepted":["카페"],"pending_accepted":[]}],"confusables":["커피"]},
+    {"question_id":"S03Q1","story_id":"S03","order_in_block":1,"question_type":"basic","answer_category":"person_place","question_text":"도현은 누구를 어디에서 만났나요?","units":[{"unit_id":"u1","canonical":"태오","accepted":["태오"],"pending_accepted":[]},{"unit_id":"u2","canonical":"공원","accepted":["공원"],"pending_accepted":[]}],"confusables":["태우","공연"]},
+    {"question_id":"S03Q2","story_id":"S03","order_in_block":2,"question_type":"attribute","answer_category":"attribute","question_text":"강아지는 무슨 색인가요?","units":[{"unit_id":"u1","canonical":"갈색","accepted":["갈색"],"pending_accepted":[]}],"confusables":["감색"]},
+    {"question_id":"S04Q1","story_id":"S04","order_in_block":1,"question_type":"attribute","answer_category":"number","question_text":"공책은 몇 권을 넣었나요?","units":[{"unit_id":"u1","canonical":"두권","accepted":["두권","2권","두","2"],"pending_accepted":[]}],"confusables":[]},
+    {"question_id":"S04Q2","story_id":"S04","order_in_block":2,"question_type":"attribute","answer_category":"attribute","question_text":"물병은 무슨 색인가요?","units":[{"unit_id":"u1","canonical":"초록색","accepted":["초록색","초록"],"pending_accepted":["녹색"]}],"confusables":[]},
+    {"question_id":"S05Q1","story_id":"S05","order_in_block":1,"question_type":"relation_order","answer_category":"object","question_text":"국수를 먹은 뒤에 소율이 마신 것은 무엇인가요?","units":[{"unit_id":"u1","canonical":"주스","accepted":["주스"],"pending_accepted":["쥬스"]}],"confusables":[]},
+    {"question_id":"S05Q2","story_id":"S05","order_in_block":2,"question_type":"basic","answer_category":"place","question_text":"소율이 점심에 간 곳은 어디인가요?","units":[{"unit_id":"u1","canonical":"식당","accepted":["식당","학교앞식당"],"pending_accepted":[]}],"confusables":["시장"]}
+  ]
+}

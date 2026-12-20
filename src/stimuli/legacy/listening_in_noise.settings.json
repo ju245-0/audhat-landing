@@ -1,0 +1,22 @@
+{
+  "_comment": "Step 7. 소음 속 듣기 = the 기억하고 답변하기 flow (same timing) with babble noise under the passage. Values copied from legacy_python/activities/listening_in_noise/config.py: 2 babble talkers, SNR 10 dB (passage RMS minus babble RMS), voices SunHi + HyunsuMultilingual (never the passage voice), 1500 ms of noise before the passage and 800 ms after it, pauses of 150-600 ms between a talker's sentences, RMS target -23 dBFS, peak limit 0.98 (the whole mix is scaled, SNR is kept). The legacy noise level comes from a level table (config/difficulty.json); here the default values are used [ASSUMPTION]. A NEW noise is mixed at every playback.",
+  "storyHz": 880,
+  "questionHz": 1320,
+  "beepMs": 160,
+  "gapStoryToQuestionMs": 1000,
+  "answerWindowS": 10,
+  "questionsPerStory": 2,
+  "betweenStoriesMs": 1000,
+  "passageVoice": "ko-KR-InJoonNeural",
+  "babble": {
+    "talkers": 2,
+    "snrDb": 10,
+    "voices": ["ko-KR-SunHiNeural", "ko-KR-HyunsuMultilingualNeural"],
+    "leadInMs": 1500,
+    "tailMs": 800,
+    "gapMs": [150, 600],
+    "targetRmsDbfs": -23,
+    "peakLimit": 0.98
+  },
+  "settingsSource": "legacy_python/activities/listening_in_noise/config.py"
+}

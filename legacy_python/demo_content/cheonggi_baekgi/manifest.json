@@ -1,0 +1,51 @@
+{
+  "failures": {},
+  "generated_at": "2026-10-29T08:20:40.354981+00:00",
+  "items": {
+    "F2,~J1,J1": {
+      "audio_file": "cb_F2_nJ1_J1.wav",
+      "clauses": [
+        {
+          "count": 2,
+          "key": "F",
+          "neg": false,
+          "offset_ms": 1555,
+          "onset_ms": 365,
+          "predicate_onset_ms": 1135
+        },
+        {
+          "count": 1,
+          "key": "J",
+          "neg": true,
+          "offset_ms": 3665,
+          "onset_ms": 2090,
+          "predicate_onset_ms": 2930
+        },
+        {
+          "count": 1,
+          "key": "J",
+          "neg": false,
+          "offset_ms": 5565,
+          "onset_ms": 4205,
+          "predicate_onset_ms": 4915
+        }
+      ],
+      "duration_ms": 6768.0,
+      "item_id": "cb_F2_nJ1_J1",
+      "sha256": "a4dac7fcc79c0c299771444e2545a0386ab31862e88dac854335d05088f849bb",
+      "text": "에프를 두 번 누르고, 제이를 한 번 누르지 말고, 제이를 한 번 누르세요.",
+      "timing_method": "energy+prefix",
+      "timing_ok": true
+    }
+  },
+  "manifest_hash": "2c055c932eb21427145ca0bba3aff139d9e550c818dec65fac3d4d10b160fd3b",
+  "manifest_version": 1,
+  "sample_rate": 24000,
+  "timing_quality": "unverified",
+  "tts": {
+    "edge_tts_version": "7.3.1",
+    "pitch": "+0Hz",
+    "rate": "+0%",
+    "voice": "ko-KR-InJoonNeural"
+  }
+}

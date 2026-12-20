@@ -1,0 +1,23 @@
+{
+  "provenance": {
+    "copiedFrom": "legacy_python/activities/shape_direction_switch/config.py + config/difficulty.json (level 1 base)",
+    "provisional": true,
+    "note": "Values copied from the legacy app (most are marked [가정] there). PROVISIONAL: passed into the activity as a settings object, never hard-coded in logic."
+  },
+  "responseWindowMs": [150, 2000],
+  "leadInMs": 400,
+  "level": { "prepS": 1.5, "cueInterval": "fixed4", "itiS": 3.0 },
+  "cueDurationMsFallback": 800,
+  "stimulusDurationMsFallback": 800,
+  "speechThresholdDb": -40,
+  "generator": {
+    "repeatCueRatio": 0.3,
+    "minSwitches": 2,
+    "betweenCuesRange": [2, 5],
+    "betweenCuesFixed": 4,
+    "generationMaxAttempts": 500,
+    "practicePhaseTrials": { "shape_only": 4, "direction_only": 4, "mixed": 4 }
+  },
+  "practiceEnabled": true,
+  "practiceShowCorrectAnswer": true
+}

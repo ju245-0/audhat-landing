@@ -1,0 +1,4 @@
+{
+  "_comment": "Step 5 part 11 (user decision). Every block of shape_direction_switch must contain at least this many SWITCH EVENTS. A switch event = a rule cue that is presented after the first trial of the block; a cue that repeats the SAME rule counts (모양 -> 모양, 방향 -> 방향) as long as the cue is presented again. If a generated block has fewer, src/activities/shapeDirectionSwitch/blockRules.js adds repeat cues (seeded, reproducible) in the web activity layer; the ported legacy generator is not changed. A block of one trial cannot contain a switch event (the limit is trials - 1).",
+  "minSwitchesPerBlock": 1
+}

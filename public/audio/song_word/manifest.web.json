@@ -1,0 +1,76 @@
+{
+  "manifestVersion": 1,
+  "stimulusSetVersion": "legacy-v0",
+  "provisional": true,
+  "activityId": "song_word",
+  "clips": [
+    {
+      "id": "apple_like",
+      "path": "demo/song_word/apple_like/사과처럼.mp3",
+      "sha256": "5fc51032797c47686ba3aa9b86c7bd856497ab2baae9fe5ec17025db59730aff",
+      "bytes": 1230931,
+      "duration_ms": 53960,
+      "source": "demo_content",
+      "meta": {
+        "version": "1",
+        "title": "사과처럼",
+        "target_word": "사과",
+        "actual_count": 6,
+        "verified": true,
+        "target_onsets_ms": [
+          3580,
+          10360,
+          28940,
+          35560,
+          38940,
+          44920
+        ]
+      }
+    },
+    {
+      "id": "blue_whale",
+      "path": "demo/song_word/blue_whale/파란 바다의 고래.mp3",
+      "sha256": "abb7b518f67107d25f88d689a4519858eca02ca95ea4583ea109a77fb538b6dc",
+      "bytes": 950528,
+      "duration_ms": 43280,
+      "source": "demo_content",
+      "meta": {
+        "version": "1",
+        "title": "파란 바다의 고래",
+        "target_word": "고래",
+        "actual_count": 4,
+        "verified": true,
+        "target_onsets_ms": [
+          3380,
+          11880,
+          27000,
+          37560
+        ]
+      }
+    },
+    {
+      "id": "duck_family",
+      "path": "demo/song_word/duck_family/오리 가족.mp3",
+      "sha256": "92aae74ade9c09db668ee6f67f9650e2492e03ce5ffa18df450c551b5f38a0cb",
+      "bytes": 1024879,
+      "duration_ms": 45960,
+      "source": "demo_content",
+      "meta": {
+        "version": "1",
+        "title": "오리 가족",
+        "target_word": "오리",
+        "actual_count": 5,
+        "verified": true,
+        "target_onsets_ms": [
+          3520,
+          12080,
+          21460,
+          30320,
+          39560
+        ]
+      }
+    }
+  ],
+  "collisions": [],
+  "unlisted_duplicates": []
+}

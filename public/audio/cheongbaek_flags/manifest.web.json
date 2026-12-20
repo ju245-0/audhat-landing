@@ -1,0 +1,298 @@
+{
+  "manifestVersion": 1,
+  "stimulusSetVersion": "legacy-v0",
+  "provisional": true,
+  "activityId": "cheongbaek_flags",
+  "clips": [
+    {
+      "id": "cbf_bd",
+      "path": "cheongbaek_flags/cbf_bd.mp3",
+      "sha256": "ab671616c34ec850c5d139b70c66f404ea6a34b3dfdb3fa10d4079e7478ded97",
+      "bytes": 12816,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_bd__wd",
+      "path": "cheongbaek_flags/cbf_bd__wd.mp3",
+      "sha256": "0f2d8d5d60efb966ab0d7d8ccc5455dc441840bdf9aca1ad6132516477bfd232",
+      "bytes": 17424,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 내리고 백기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_bd__wu",
+      "path": "cheongbaek_flags/cbf_bd__wu.mp3",
+      "sha256": "c5e3739b52fc713d3fe9d90d09817befd5a4735ab22bedf810e79903bffdf539",
+      "bytes": 16992,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 내리고 백기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_bu",
+      "path": "cheongbaek_flags/cbf_bu.mp3",
+      "sha256": "8d4ef0613fc56e33a4a4198388ba94a04b44770670880ad2381838a038adeeea",
+      "bytes": 12528,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_bu__wd",
+      "path": "cheongbaek_flags/cbf_bu__wd.mp3",
+      "sha256": "3c298777d9cf921f2c670998f3e1b47dc99fd3eaaaba222653bf41b6c6a4dc1e",
+      "bytes": 17280,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 올리고 백기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_bu__wu",
+      "path": "cheongbaek_flags/cbf_bu__wu.mp3",
+      "sha256": "4ee62f355dc4893b74b62ccc1a9bcbd399e3c03afb140d1f9cdde1059f1f1751",
+      "bytes": 16992,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 올리고 백기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_bd",
+      "path": "cheongbaek_flags/cbf_n_bd.mp3",
+      "sha256": "990c41df336d9ac044bd49a9d66851dfbc75814c5881393aff6ad12f70d940c6",
+      "bytes": 14976,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 내리지 마",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_bd__wd",
+      "path": "cheongbaek_flags/cbf_n_bd__wd.mp3",
+      "sha256": "a9e9858d2f27ecae4b2a9039ec081cfc2513184e78a7e76af3182cbb5cfe07af",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 내리지 말고 백기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_bd__wu",
+      "path": "cheongbaek_flags/cbf_n_bd__wu.mp3",
+      "sha256": "902f598e31a62971e28b36bbf388712df2ceebf348dd1e3ec7c6644add5227eb",
+      "bytes": 18864,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 내리지 말고 백기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_bu",
+      "path": "cheongbaek_flags/cbf_n_bu.mp3",
+      "sha256": "802ddaea13bafd7fdd7ecc65ea1eb01ce6901221fbeacfcbba0d07064a673e02",
+      "bytes": 16128,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 올리지 마",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_bu__wd",
+      "path": "cheongbaek_flags/cbf_n_bu__wd.mp3",
+      "sha256": "8ef4ee38bbb07b3235306a26ff71c06c13b793744684103ae3a0ab801c1385ef",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 올리지 말고 백기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_bu__wu",
+      "path": "cheongbaek_flags/cbf_n_bu__wu.mp3",
+      "sha256": "ef398f849e3db4ef9cd1ee97f8ee125092382533428fcf927cbd30fe5b581b42",
+      "bytes": 18720,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "청기 올리지 말고 백기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_wd",
+      "path": "cheongbaek_flags/cbf_n_wd.mp3",
+      "sha256": "709349a145827787463665434847098d9f009b22e66a70b7092a032962637677",
+      "bytes": 15696,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 내리지 마",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_wd__bd",
+      "path": "cheongbaek_flags/cbf_n_wd__bd.mp3",
+      "sha256": "2c19255fc85187e35b9366bcdda6c0f887dfd57842df7ae61a6dd03b9a746ac6",
+      "bytes": 19584,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 내리지 말고 청기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_wd__bu",
+      "path": "cheongbaek_flags/cbf_n_wd__bu.mp3",
+      "sha256": "0f466275c1fd6465bc5ff8c2ef2ae7ddfa410a12af00b9131f41209821376fd2",
+      "bytes": 19152,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 내리지 말고 청기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_wu",
+      "path": "cheongbaek_flags/cbf_n_wu.mp3",
+      "sha256": "9a6c4f6790fa79897a7ec42c46ea99f3964a9516c5fca3f52543c280414104cb",
+      "bytes": 15984,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 올리지 마",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_wu__bd",
+      "path": "cheongbaek_flags/cbf_n_wu__bd.mp3",
+      "sha256": "4ea168db45dfb81dd31676061d52944ac4fb375cb2ef0ca4477209477e8838e2",
+      "bytes": 19296,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 올리지 말고 청기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_n_wu__bu",
+      "path": "cheongbaek_flags/cbf_n_wu__bu.mp3",
+      "sha256": "5c58359118c99c23cb734948b7818ed599f9136d0ad837af8ceeb1ea8fcbc180",
+      "bytes": 18720,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 올리지 말고 청기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_wd",
+      "path": "cheongbaek_flags/cbf_wd.mp3",
+      "sha256": "b6da94d3039ac66fd0a36ebb0263051bad5f98d0f24246a04f22d6f85c34f0b8",
+      "bytes": 12528,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_wd__bd",
+      "path": "cheongbaek_flags/cbf_wd__bd.mp3",
+      "sha256": "fa9a37cd5f953794b1bbde80ffe9a302354e5276c5956e846a8c25210966b88a",
+      "bytes": 720,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 내리고 청기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_wd__bu",
+      "path": "cheongbaek_flags/cbf_wd__bu.mp3",
+      "sha256": "95200efe545d2aa5bc9e3008b8e5e76d53d2a90ff99afe9fd0de8329950694e0",
+      "bytes": 16848,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 내리고 청기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_wu",
+      "path": "cheongbaek_flags/cbf_wu.mp3",
+      "sha256": "ddccb7c0e5a93591c0e2edbfd70c5b6c2e755c35e0127b813361382580686788",
+      "bytes": 11664,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_wu__bd",
+      "path": "cheongbaek_flags/cbf_wu__bd.mp3",
+      "sha256": "b278bf427fb2d02246a438ad77d1dad535db63a98f4d3a450cebdf5f00c85a03",
+      "bytes": 17280,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 올리고 청기 내려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "cbf_wu__bu",
+      "path": "cheongbaek_flags/cbf_wu__bu.mp3",
+      "sha256": "f48f3a72e92332934d8e57b025923efac25850041183fc9b388793a989287b42",
+      "bytes": 16992,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "백기 올리고 청기 올려",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    }
+  ],
+  "collisions": [],
+  "unlisted_duplicates": []
+}

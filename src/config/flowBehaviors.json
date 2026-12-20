@@ -1,0 +1,9 @@
+{
+  "_comment": "Which screens of the daily flow each mode shows (step 5 part 3). Legacy: regular, test and demo run the SAME flow (start screen, blocks with reward screens, participation rating, daily evaluation, results); regular starts with the preference screen and ends at the home screen, test / demo end at the start screen and have no preference screen. 'check' is web-only: ASSUMPTION = the tester sees the activity start and block-end screens but no rating, no daily evaluation and no results (the single note is its own end step).",
+  "modes": {
+    "regular": { "activityStartScreen": true, "blockEndScreen": true, "participationRating": true, "dailyEvaluation": true, "resultsScreen": true, "preferenceScreen": true, "endsAt": "home" },
+    "test": { "activityStartScreen": true, "blockEndScreen": true, "participationRating": true, "dailyEvaluation": true, "resultsScreen": true, "preferenceScreen": false, "endsAt": "start" },
+    "demo": { "activityStartScreen": true, "blockEndScreen": true, "participationRating": true, "dailyEvaluation": true, "resultsScreen": true, "preferenceScreen": false, "endsAt": "start" },
+    "check": { "activityStartScreen": true, "blockEndScreen": true, "participationRating": false, "dailyEvaluation": false, "resultsScreen": false, "preferenceScreen": false, "endsAt": "start" }
+  }
+}

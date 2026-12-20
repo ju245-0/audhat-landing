@@ -1,0 +1,157 @@
+[
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "작은 새가 노래한다.",
+    "file": "dictation/audio/DEMO_S001.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "하얀 고양이가 잔다.",
+    "file": "dictation/audio/DEMO_S002.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "뜨거운 물이 끓는다.",
+    "file": "dictation/audio/DEMO_S003.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "높은 나무가 바람에 흔들린다.",
+    "file": "dictation/audio/DEMO_S004.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "귀여운 아기가 엄마를 부른다.",
+    "file": "dictation/audio/DEMO_S005.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "동그란 공이 언덕을 굴러간다.",
+    "file": "dictation/audio/DEMO_S006.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "친절한 아저씨가 무거운 짐을 옮긴다.",
+    "file": "dictation/audio/DEMO_S007.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "배고픈 강아지가 밥그릇을 천천히 비운다.",
+    "file": "dictation/audio/DEMO_S008.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "따뜻한 햇살이 넓은 마당을 비춘다.",
+    "file": "dictation/audio/DEMO_S009.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "작은 소녀가 예쁜 꽃을 정원에 심었다.",
+    "file": "dictation/audio/DEMO_S010.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "늦은 밤에 시원한 바람이 창문으로 들어온다.",
+    "file": "dictation/audio/DEMO_S011.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "씩씩한 형이 무거운 상자를 번쩍 들었다.",
+    "file": "dictation/audio/DEMO_S012.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "어린 동생이 따뜻한 방에서 동화책을 조용히 읽는다.",
+    "file": "dictation/audio/DEMO_S013.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "부지런한 농부가 이른 아침에 밭에서 감자를 캔다.",
+    "file": "dictation/audio/DEMO_S014.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "커다란 배가 푸른 바다 위를 천천히 지나간다.",
+    "file": "dictation/audio/DEMO_S015.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "하린은 일요일 오후에 도서관에 갔다. 도서관에서 초록색 표지의 동화책을 두 권 빌렸다. 돌아오는 길에 빵집에 들러 식빵을 하나 샀다. 집에 온 하린은 책을 침대 옆에 두었다.",
+    "file": "recall_answer/audio/DEMO_S01.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "준호는 금요일 저녁에 친구와 공원에서 만났다. 준호와 도윤은 빨간색 연을 함께 날렸다. 바람이 세게 불어서 연이 나무에 걸렸다. 준호는 긴 막대기로 연을 겨우 꺼냈다.",
+    "file": "recall_answer/audio/DEMO_S02.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "수아는 화요일 아침에 엄마와 꽃집에 갔다. 꽃집에서 노란색 장미를 다섯 송이 샀다. 수아는 꽃을 하얀 꽃병에 꽂았다. 그 꽃병은 거실 창가에 놓여 있다.",
+    "file": "recall_answer/audio/DEMO_S03.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "하린이 빵집에서 산 것은 무엇인가요?",
+    "file": "recall_answer/audio/DEMO_S01Q1.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "하린이 빌린 동화책의 표지는 무슨 색인가요?",
+    "file": "recall_answer/audio/DEMO_S01Q2.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "하린은 동화책을 몇 권 빌렸나요?",
+    "file": "recall_answer/audio/DEMO_S01Q3.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "하린이 도서관에 간 날은 무슨 요일인가요?",
+    "file": "recall_answer/audio/DEMO_S01Q4.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "준호가 공원에서 친구와 함께 날린 것은 무엇인가요?",
+    "file": "recall_answer/audio/DEMO_S02Q1.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "연은 무슨 색인가요?",
+    "file": "recall_answer/audio/DEMO_S02Q2.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "준호의 친구 이름은 무엇인가요?",
+    "file": "recall_answer/audio/DEMO_S02Q3.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "준호는 무엇으로 연을 꺼냈나요?",
+    "file": "recall_answer/audio/DEMO_S02Q4.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "수아가 꽃집에서 산 꽃은 무엇인가요?",
+    "file": "recall_answer/audio/DEMO_S03Q1.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "수아가 산 장미는 무슨 색인가요?",
+    "file": "recall_answer/audio/DEMO_S03Q2.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "수아는 장미를 몇 송이 샀나요?",
+    "file": "recall_answer/audio/DEMO_S03Q3.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "꽃병은 어디에 놓여 있나요?",
+    "file": "recall_answer/audio/DEMO_S03Q4.mp3"
+  },
+  {
+    "voice": "ko-KR-InJoonNeural",
+    "text": "다음 질문입니다.",
+    "file": "recall_answer/audio/NEXT_QUESTION.mp3"
+  }
+]

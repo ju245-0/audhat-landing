@@ -1,0 +1,588 @@
+{
+  "utterances": [
+    {
+      "script_id": "proto_001",
+      "index": 0,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_0_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4315
+    },
+    {
+      "script_id": "proto_001",
+      "index": 0,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_0_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4226
+    },
+    {
+      "script_id": "proto_001",
+      "index": 0,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_0_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4871
+    },
+    {
+      "script_id": "proto_001",
+      "index": 1,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_1_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4809
+    },
+    {
+      "script_id": "proto_001",
+      "index": 1,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_1_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4515
+    },
+    {
+      "script_id": "proto_001",
+      "index": 1,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_1_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4899
+    },
+    {
+      "script_id": "proto_001",
+      "index": 2,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_2_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4869
+    },
+    {
+      "script_id": "proto_001",
+      "index": 2,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_2_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4830
+    },
+    {
+      "script_id": "proto_001",
+      "index": 2,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_2_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 5201
+    },
+    {
+      "script_id": "proto_001",
+      "index": 3,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_3_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4597
+    },
+    {
+      "script_id": "proto_001",
+      "index": 3,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_3_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4516
+    },
+    {
+      "script_id": "proto_001",
+      "index": 3,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_3_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 5115
+    },
+    {
+      "script_id": "proto_001",
+      "index": 4,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_4_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4012
+    },
+    {
+      "script_id": "proto_001",
+      "index": 4,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_4_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3815
+    },
+    {
+      "script_id": "proto_001",
+      "index": 4,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_4_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4330
+    },
+    {
+      "script_id": "proto_001",
+      "index": 5,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_5_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4546
+    },
+    {
+      "script_id": "proto_001",
+      "index": 5,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_5_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4322
+    },
+    {
+      "script_id": "proto_001",
+      "index": 5,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_5_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4708
+    },
+    {
+      "script_id": "proto_001",
+      "index": 6,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_6_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4720
+    },
+    {
+      "script_id": "proto_001",
+      "index": 6,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_6_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4642
+    },
+    {
+      "script_id": "proto_001",
+      "index": 6,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_6_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4855
+    },
+    {
+      "script_id": "proto_001",
+      "index": 7,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_7_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 3371
+    },
+    {
+      "script_id": "proto_001",
+      "index": 7,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_7_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3338
+    },
+    {
+      "script_id": "proto_001",
+      "index": 7,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_7_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 3799
+    },
+    {
+      "script_id": "proto_001",
+      "index": 8,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_8_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 3934
+    },
+    {
+      "script_id": "proto_001",
+      "index": 8,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_8_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3702
+    },
+    {
+      "script_id": "proto_001",
+      "index": 8,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_8_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4373
+    },
+    {
+      "script_id": "proto_001",
+      "index": 9,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_9_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 3796
+    },
+    {
+      "script_id": "proto_001",
+      "index": 9,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_9_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3750
+    },
+    {
+      "script_id": "proto_001",
+      "index": 9,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_9_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4213
+    },
+    {
+      "script_id": "proto_001",
+      "index": 10,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_10_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 3930
+    },
+    {
+      "script_id": "proto_001",
+      "index": 10,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_10_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3634
+    },
+    {
+      "script_id": "proto_001",
+      "index": 10,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_10_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4151
+    },
+    {
+      "script_id": "proto_001",
+      "index": 11,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_001_11_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4230
+    },
+    {
+      "script_id": "proto_001",
+      "index": 11,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_001_11_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4093
+    },
+    {
+      "script_id": "proto_001",
+      "index": 11,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_001_11_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4562
+    },
+    {
+      "script_id": "proto_002",
+      "index": 0,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_0_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4394
+    },
+    {
+      "script_id": "proto_002",
+      "index": 0,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_0_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4202
+    },
+    {
+      "script_id": "proto_002",
+      "index": 0,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_0_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4573
+    },
+    {
+      "script_id": "proto_002",
+      "index": 1,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_1_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4473
+    },
+    {
+      "script_id": "proto_002",
+      "index": 1,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_1_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4226
+    },
+    {
+      "script_id": "proto_002",
+      "index": 1,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_1_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4589
+    },
+    {
+      "script_id": "proto_002",
+      "index": 2,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_2_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4011
+    },
+    {
+      "script_id": "proto_002",
+      "index": 2,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_2_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4144
+    },
+    {
+      "script_id": "proto_002",
+      "index": 2,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_2_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4274
+    },
+    {
+      "script_id": "proto_002",
+      "index": 3,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_3_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4798
+    },
+    {
+      "script_id": "proto_002",
+      "index": 3,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_3_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4852
+    },
+    {
+      "script_id": "proto_002",
+      "index": 3,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_3_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4963
+    },
+    {
+      "script_id": "proto_002",
+      "index": 4,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_4_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4075
+    },
+    {
+      "script_id": "proto_002",
+      "index": 4,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_4_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4101
+    },
+    {
+      "script_id": "proto_002",
+      "index": 4,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_4_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4340
+    },
+    {
+      "script_id": "proto_002",
+      "index": 5,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_5_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4117
+    },
+    {
+      "script_id": "proto_002",
+      "index": 5,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_5_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3955
+    },
+    {
+      "script_id": "proto_002",
+      "index": 5,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_5_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4418
+    },
+    {
+      "script_id": "proto_002",
+      "index": 6,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_6_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 3614
+    },
+    {
+      "script_id": "proto_002",
+      "index": 6,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_6_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3549
+    },
+    {
+      "script_id": "proto_002",
+      "index": 6,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_6_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4074
+    },
+    {
+      "script_id": "proto_002",
+      "index": 7,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_7_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4527
+    },
+    {
+      "script_id": "proto_002",
+      "index": 7,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_7_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4915
+    },
+    {
+      "script_id": "proto_002",
+      "index": 7,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_7_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 5066
+    },
+    {
+      "script_id": "proto_002",
+      "index": 8,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_8_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 3460
+    },
+    {
+      "script_id": "proto_002",
+      "index": 8,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_8_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 3564
+    },
+    {
+      "script_id": "proto_002",
+      "index": 8,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_8_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4010
+    },
+    {
+      "script_id": "proto_002",
+      "index": 9,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_9_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4939
+    },
+    {
+      "script_id": "proto_002",
+      "index": 9,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_9_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 5455
+    },
+    {
+      "script_id": "proto_002",
+      "index": 9,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_9_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 5279
+    },
+    {
+      "script_id": "proto_002",
+      "index": 10,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_10_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4584
+    },
+    {
+      "script_id": "proto_002",
+      "index": 10,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_10_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4639
+    },
+    {
+      "script_id": "proto_002",
+      "index": 10,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_10_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4972
+    },
+    {
+      "script_id": "proto_002",
+      "index": 11,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_11_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4508
+    },
+    {
+      "script_id": "proto_002",
+      "index": 11,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_11_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4717
+    },
+    {
+      "script_id": "proto_002",
+      "index": 11,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_11_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4947
+    },
+    {
+      "script_id": "proto_002",
+      "index": 12,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_12_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 5066
+    },
+    {
+      "script_id": "proto_002",
+      "index": 12,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_12_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 5309
+    },
+    {
+      "script_id": "proto_002",
+      "index": 12,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_12_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 5318
+    },
+    {
+      "script_id": "proto_002",
+      "index": 13,
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/proto_002_13_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 4257
+    },
+    {
+      "script_id": "proto_002",
+      "index": 13,
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/proto_002_13_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 4003
+    },
+    {
+      "script_id": "proto_002",
+      "index": 13,
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/proto_002_13_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 4458
+    }
+  ],
+  "voice_lines": [
+    {
+      "kind": "guide",
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/guide_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 10337
+    },
+    {
+      "kind": "guide",
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/guide_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 10764
+    },
+    {
+      "kind": "guide",
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/guide_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 9954
+    },
+    {
+      "kind": "cue",
+      "voice": "ko-KR-SunHiNeural",
+      "file": "data/voice_reaction/audio/cue_ko-KR-SunHiNeural.mp3",
+      "duration_ms": 2130
+    },
+    {
+      "kind": "cue",
+      "voice": "ko-KR-InJoonNeural",
+      "file": "data/voice_reaction/audio/cue_ko-KR-InJoonNeural.mp3",
+      "duration_ms": 2003
+    },
+    {
+      "kind": "cue",
+      "voice": "ko-KR-HyunsuMultilingualNeural",
+      "file": "data/voice_reaction/audio/cue_ko-KR-HyunsuMultilingualNeural.mp3",
+      "duration_ms": 2243
+    }
+  ]
+}

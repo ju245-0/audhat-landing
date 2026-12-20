@@ -1,0 +1,10 @@
+{
+  "_comment": "Step 7: how the answer of the text / speech activities (받아 말하기, 기억하고 답변하기, 소음 속 듣기) is entered. method: 'auto' = on-device speech recognition when this browser can do it for Korean, otherwise the keyboard; 'speech' = speech when available, otherwise the keyboard (NEVER cloud recognition); 'keyboard' = always the keyboard. Test / demo / check mode may override the method on the settings screen (keyboardOptionInTestModes). ASSUMPTION: every number below.",
+  "method": "auto",
+  "lang": "ko-KR",
+  "keyboardOptionInTestModes": true,
+  "maxListenSeconds": 20,
+  "stopWaitMs": 2500,
+  "installPollMs": 1000,
+  "installMaxPolls": 900
+}

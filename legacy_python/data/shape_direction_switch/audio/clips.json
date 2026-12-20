@@ -1,0 +1,22 @@
+{
+ "sds_cue_shape": {
+  "text": "모양",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "sds_cue_direction": {
+  "text": "방향",
+  "voice": "ko-KR-SunHiNeural"
+ },
+ "sds_stim_triangle_up": {
+  "text": "세모 위",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "sds_stim_triangle_down": {
+  "text": "세모 아래",
+  "voice": "ko-KR-InJoonNeural"
+ },
+ "sds_stim_square_down": {
+  "text": "네모 아래",
+  "voice": "ko-KR-InJoonNeural"
+ }
+}

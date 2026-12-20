@@ -1,0 +1,13 @@
+{
+  "_comment": "Phase R2. What a participant sees on the results tab and the day-end card, when the designer settings document has no `resultVisibility` block. PROVISIONAL (잠정): the designer decides. Scores are shown only after ALL activities of the day are done.",
+  "provisional": true,
+  "defaults": { "activityScores": true, "elementScores": false, "processingSpeedMs": false, "trend": true },
+  "labels": { "activityScores": "활동 점수", "elementScores": "요소 점수(정확도형 5개)", "processingSpeedMs": "처리 속도(ms)", "trend": "날짜별 변화" },
+  "texts": {
+    "tab": "기록 확인", "title": "기록 확인", "incompleteToday": "오늘 활동을 모두 마치면 볼 수 있어요", "noDays": "아직 결과가 없어요. 하루 활동을 모두 마치면 여기에 날짜가 나와요.",
+    "noRecord": "기록 없음", "noParticipation": "활동에 참여하지 않았습니다.", "more": "더보기", "pickDate": "날짜 고르기", "kindLabel": "활동 종류", "nothingToShow": "이 날짜에 보여 줄 결과가 없어요.",
+    "back": "← 돌아가기",
+    "settingsNote": "설정 버전", "exampleNote": "예시 가중치로 계산됨", "approx": "근사값", "ms": "ms",
+    "elementsNote": "요소 점수는 정확도(비율)로 계산되는 것만 보여요.", "speedNote": "처리 속도는 점수와 따로 보여 줘요. 빠를수록 좋은 점수라는 뜻은 아니에요."
+  }
+}

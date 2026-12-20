@@ -1,0 +1,13 @@
+{
+  "_comment": "Report R1 defaults. [TBD/PROVISIONAL] values are used only when the designer settings document has no `report` block (settings.report = { pairs: [{ id, label, left, right }], gapThreshold, minItemCount }).",
+  "pairs": [
+    { "id": "cheongbaek-instruction", "label": "청기백기 - 지시키 누르기", "left": "cheongbaek_flags", "right": "instruction_key" },
+    { "id": "noise-recall", "label": "소음 속 듣기 - 기억하고 답변하기", "left": "listening_in_noise", "right": "recall_answer" }
+  ],
+  "gapThreshold": 0.15,
+  "gapThresholdProvisional": true,
+  "minItemCount": 10,
+  "minItemCountProvisional": true,
+  "rtBinsMs": [0, 300, 600, 900, 1200, 1500, 2000, 3000],
+  "windowDays": { "1d": 1, "2d": 2, "1w": 7 }
+}

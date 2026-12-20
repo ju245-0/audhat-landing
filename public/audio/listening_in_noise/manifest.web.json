@@ -1,0 +1,1566 @@
+{
+  "manifestVersion": 1,
+  "stimulusSetVersion": "legacy-v0",
+  "provisional": true,
+  "activityId": "listening_in_noise",
+  "clips": [
+    {
+      "id": "LIN_D01Q1",
+      "path": "listening_in_noise/LIN_D01Q1.mp3",
+      "sha256": "fb213e73b9f04f2d07fa4b6643f3fb1e4880821d7368f99113407ad7f539d2f2",
+      "bytes": 20016,
+      "duration_ms": 3336,
+      "source": "data",
+      "meta": {
+        "text": "진료는 몇 시에 시작하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D01Q2",
+      "path": "listening_in_noise/LIN_D01Q2.mp3",
+      "sha256": "b4e1546f5f14d3ec6158018135883aa742e5b08a3b0ab1b193ea2b85f8cbe52b",
+      "bytes": 19296,
+      "duration_ms": 3216,
+      "source": "data",
+      "meta": {
+        "text": "접수는 몇 층에서 하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D02Q1",
+      "path": "listening_in_noise/LIN_D02Q1.mp3",
+      "sha256": "0f0b1dccebe8f259432cbcab9d6d910f0a5548f2b3978337b55ae78d2d801d18",
+      "bytes": 18288,
+      "duration_ms": 3048,
+      "source": "data",
+      "meta": {
+        "text": "어느 자리로 안내되나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D02Q2",
+      "path": "listening_in_noise/LIN_D02Q2.mp3",
+      "sha256": "d9756ca2446d15161807ee283524b85b5339a2db5aecc438b201ecd607509618",
+      "bytes": 19440,
+      "duration_ms": 3240,
+      "source": "data",
+      "meta": {
+        "text": "예약한 인원은 몇 명인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D03Q1",
+      "path": "listening_in_noise/LIN_D03Q1.mp3",
+      "sha256": "b8cf8288ed3e3d1b5d6542b8e1331dc78166657ebe2a243de9bac8a534fe1b99",
+      "bytes": 19296,
+      "duration_ms": 3216,
+      "source": "data",
+      "meta": {
+        "text": "택배는 어디에 맡기나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D03Q2",
+      "path": "listening_in_noise/LIN_D03Q2.mp3",
+      "sha256": "8ce33f939a4bbedb4a32293f09fd0f4ccd3a61c9497d26cd4a91b45efe1eaa75",
+      "bytes": 20592,
+      "duration_ms": 3432,
+      "source": "data",
+      "meta": {
+        "text": "주문한 물건은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D04Q1",
+      "path": "listening_in_noise/LIN_D04Q1.mp3",
+      "sha256": "73fc5218799899b264295b77c19b4f69e1c80d056f01a22e4446d93713bf2f8d",
+      "bytes": 19872,
+      "duration_ms": 3312,
+      "source": "data",
+      "meta": {
+        "text": "내리는 문은 어느 쪽인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D04Q2",
+      "path": "listening_in_noise/LIN_D04Q2.mp3",
+      "sha256": "673f48540b90c111e6d81b3c7ebb4a669201d8fd18107f0e050179549a1e5a06",
+      "bytes": 17856,
+      "duration_ms": 2976,
+      "source": "data",
+      "meta": {
+        "text": "다음 역은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D05Q1",
+      "path": "listening_in_noise/LIN_D05Q1.mp3",
+      "sha256": "4e7964debbb0e0f6631aeea3b7f585def383b3b3cee25c8e49ad97b98f6ccd12",
+      "bytes": 22320,
+      "duration_ms": 3720,
+      "source": "data",
+      "meta": {
+        "text": "책은 무슨 요일까지 반납하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D05Q2",
+      "path": "listening_in_noise/LIN_D05Q2.mp3",
+      "sha256": "dfabb0aadeaaacd12aedafea9c644249ce78cb8a271c0de9ddd6393912fd0d3e",
+      "bytes": 18720,
+      "duration_ms": 3120,
+      "source": "data",
+      "meta": {
+        "text": "반납은 어디에서 받나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D06Q1",
+      "path": "listening_in_noise/LIN_D06Q1.mp3",
+      "sha256": "cefcca52e8bac0b4a5d58958c9b964e42fa08cf6789c79e6bd75f9a56e856bde",
+      "bytes": 19872,
+      "duration_ms": 3312,
+      "source": "data",
+      "meta": {
+        "text": "어느 상영관으로 입장하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D06Q2",
+      "path": "listening_in_noise/LIN_D06Q2.mp3",
+      "sha256": "689065a8aaa9aa9d3bdb8698d0ae734ae199900de8405238bb29e06718f1a4ea",
+      "bytes": 17568,
+      "duration_ms": 2928,
+      "source": "data",
+      "meta": {
+        "text": "좌석은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D07Q1",
+      "path": "listening_in_noise/LIN_D07Q1.mp3",
+      "sha256": "cac34c55d50b437b3ce07450f9207ec706c3e5611c04fffa252093000da5c777",
+      "bytes": 17424,
+      "duration_ms": 2904,
+      "source": "data",
+      "meta": {
+        "text": "사과는 얼마인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D07Q2",
+      "path": "listening_in_noise/LIN_D07Q2.mp3",
+      "sha256": "ed84bc60c9a14d8e0b7a44e0b4086c4b95033d616c6579fad9eba1efe5cea832",
+      "bytes": 21312,
+      "duration_ms": 3552,
+      "source": "data",
+      "meta": {
+        "text": "함께 할인하는 것은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D08Q1",
+      "path": "listening_in_noise/LIN_D08Q1.mp3",
+      "sha256": "c1502c4dac56db93e6c33da0412bcc72586f5e8f6e2c27bd7b80408f92d7bd52",
+      "bytes": 19728,
+      "duration_ms": 3288,
+      "source": "data",
+      "meta": {
+        "text": "소포는 언제 도착하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D08Q2",
+      "path": "listening_in_noise/LIN_D08Q2.mp3",
+      "sha256": "26b5f30e8e9699cb52e49fb869754f354c693dfc1a08a404e6256ed489bd2f64",
+      "bytes": 19440,
+      "duration_ms": 3240,
+      "source": "data",
+      "meta": {
+        "text": "소포는 어느 도시로 가나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D09Q1",
+      "path": "listening_in_noise/LIN_D09Q1.mp3",
+      "sha256": "a68fa370ffbabcd7ccd2291d4c9346ecbc2a7046d5fe549a8074072628ffdd05",
+      "bytes": 19872,
+      "duration_ms": 3312,
+      "source": "data",
+      "meta": {
+        "text": "약은 하루에 몇 번 먹나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D09Q2",
+      "path": "listening_in_noise/LIN_D09Q2.mp3",
+      "sha256": "d7539d9399b6747a1a384d3669109575dd594293d2f814ac84b56924ce674eec",
+      "bytes": 17568,
+      "duration_ms": 2928,
+      "source": "data",
+      "meta": {
+        "text": "약은 언제 먹나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D10Q1",
+      "path": "listening_in_noise/LIN_D10Q1.mp3",
+      "sha256": "598f701a2f16b8d770dd82cf436423a0a797dc3a97322dcde1e4232e4720e0a9",
+      "bytes": 20736,
+      "duration_ms": 3456,
+      "source": "data",
+      "meta": {
+        "text": "담당 선생님은 누구인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D10Q2",
+      "path": "listening_in_noise/LIN_D10Q2.mp3",
+      "sha256": "dcf47e692ab421c37bb22b89495a2ff17975edce246418c70895cb8accdf9410",
+      "bytes": 19152,
+      "duration_ms": 3192,
+      "source": "data",
+      "meta": {
+        "text": "예약은 무슨 요일인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D11Q1",
+      "path": "listening_in_noise/LIN_D11Q1.mp3",
+      "sha256": "112ad6370fcdf274dc70709ae1cf5aebe7522cadaf25b7396117e550b9f8f208",
+      "bytes": 20016,
+      "duration_ms": 3336,
+      "source": "data",
+      "meta": {
+        "text": "소풍은 무슨 요일에 가나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D11Q2",
+      "path": "listening_in_noise/LIN_D11Q2.mp3",
+      "sha256": "84cceb956325fcae2fd9aaa74c52a523b86c3b5383c52c7c245504d540767945",
+      "bytes": 18144,
+      "duration_ms": 3024,
+      "source": "data",
+      "meta": {
+        "text": "무엇을 싸 와야 하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D12Q1",
+      "path": "listening_in_noise/LIN_D12Q1.mp3",
+      "sha256": "fd8e9fd676b10e296b17985b293a8f80572ebd7c59a15f4f86e4b5623b48f19c",
+      "bytes": 17712,
+      "duration_ms": 2952,
+      "source": "data",
+      "meta": {
+        "text": "어느 게이트로 가나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D12Q2",
+      "path": "listening_in_noise/LIN_D12Q2.mp3",
+      "sha256": "a9a70acdfa0960020f8209281aeed9ba707cea1e0ffd748a32b9bb7d23383b5c",
+      "bytes": 18720,
+      "duration_ms": 3120,
+      "source": "data",
+      "meta": {
+        "text": "비행기는 어디로 가나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D13Q1",
+      "path": "listening_in_noise/LIN_D13Q1.mp3",
+      "sha256": "254a69329dd66e0f58211c95631f36d789d5d05b90bf743eb30966ca40df66d3",
+      "bytes": 17856,
+      "duration_ms": 2976,
+      "source": "data",
+      "meta": {
+        "text": "수리비는 얼마인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D13Q2",
+      "path": "listening_in_noise/LIN_D13Q2.mp3",
+      "sha256": "efaefafc2dcc04fdb8fadd7ccc3e566b3e852e1e2abdcf7f5063ecd481d95b4c",
+      "bytes": 16992,
+      "duration_ms": 2832,
+      "source": "data",
+      "meta": {
+        "text": "무엇을 고치나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D14Q1",
+      "path": "listening_in_noise/LIN_D14Q1.mp3",
+      "sha256": "eff7024389fc482bbb57e33705b63d9f6689fe5b0955bd43adc37b8f7690918f",
+      "bytes": 21312,
+      "duration_ms": 3552,
+      "source": "data",
+      "meta": {
+        "text": "수영 수업은 무슨 요일인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D14Q2",
+      "path": "listening_in_noise/LIN_D14Q2.mp3",
+      "sha256": "89c629c90c7d0a5b1c356ba02393eda01e3b5d4aed3d175a47fac5299fb4ef6e",
+      "bytes": 22176,
+      "duration_ms": 3696,
+      "source": "data",
+      "meta": {
+        "text": "수영 수업은 하루 중 언제 있나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D15Q1",
+      "path": "listening_in_noise/LIN_D15Q1.mp3",
+      "sha256": "12272d9ebfef1bcee83596ca92b2c59babfa30b21f38306283497de6fa82cf04",
+      "bytes": 18288,
+      "duration_ms": 3048,
+      "source": "data",
+      "meta": {
+        "text": "어느 정류장에서 타나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D15Q2",
+      "path": "listening_in_noise/LIN_D15Q2.mp3",
+      "sha256": "b8d8d176abf0d9c27d99b3810e845f9a59ef89151309203b4f3f9313969243cc",
+      "bytes": 19296,
+      "duration_ms": 3216,
+      "source": "data",
+      "meta": {
+        "text": "버스 요금은 얼마인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D16Q1",
+      "path": "listening_in_noise/LIN_D16Q1.mp3",
+      "sha256": "2f2dfc5db569ae1002e5fb0e85af0aa374bc5f98fbd673aade480489272c4bea",
+      "bytes": 18144,
+      "duration_ms": 3024,
+      "source": "data",
+      "meta": {
+        "text": "입장료는 얼마인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D16Q2",
+      "path": "listening_in_noise/LIN_D16Q2.mp3",
+      "sha256": "33f8a94e91473fe31c13bed14d1d991f2147a191e5103b36b5380d928e620b54",
+      "bytes": 19296,
+      "duration_ms": 3216,
+      "source": "data",
+      "meta": {
+        "text": "전시는 몇 층에서 하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D17Q1",
+      "path": "listening_in_noise/LIN_D17Q1.mp3",
+      "sha256": "b6b4a124031dd91c3fd58e05802dac7b43229422c65eb0f5717220b07dfe29e9",
+      "bytes": 17424,
+      "duration_ms": 2904,
+      "source": "data",
+      "meta": {
+        "text": "무엇을 타고 가나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D17Q2",
+      "path": "listening_in_noise/LIN_D17Q2.mp3",
+      "sha256": "27cdb989c14ffac585d0d43e1033f872a4a3b4d8fb6b7bd11eda5469dd2257e9",
+      "bytes": 15120,
+      "duration_ms": 2520,
+      "source": "data",
+      "meta": {
+        "text": "어디로 가나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D18Q1",
+      "path": "listening_in_noise/LIN_D18Q1.mp3",
+      "sha256": "2ad596d1da810fc4e7eb52762cfd3e3a447fca8766d6afd8c66f2ea4ead5e448",
+      "bytes": 18576,
+      "duration_ms": 3096,
+      "source": "data",
+      "meta": {
+        "text": "코트는 무슨 색인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_D18Q2",
+      "path": "listening_in_noise/LIN_D18Q2.mp3",
+      "sha256": "782172d2c487f246b7202aec7ba2f401bf8f0a4269037e6113ee205a3921e3bf",
+      "bytes": 20304,
+      "duration_ms": 3384,
+      "source": "data",
+      "meta": {
+        "text": "코트는 무슨 요일에 찾나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S01Q1",
+      "path": "listening_in_noise/LIN_S01Q1.mp3",
+      "sha256": "5a930e8fb60a421b8902d089a6250777c87ccfffa72f84081be5a4d9c786fa93",
+      "bytes": 18576,
+      "duration_ms": 3096,
+      "source": "data",
+      "meta": {
+        "text": "전화한 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S01Q2",
+      "path": "listening_in_noise/LIN_S01Q2.mp3",
+      "sha256": "ac98db27e042511e924f47c550f5e9d70bdf0a2ad8470e9b48d3375d7172889d",
+      "bytes": 21312,
+      "duration_ms": 3552,
+      "source": "data",
+      "meta": {
+        "text": "배송되는 물건은 무엇인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S01Q3",
+      "path": "listening_in_noise/LIN_S01Q3.mp3",
+      "sha256": "0fd71ce808b383b06414cf390542e6fd7026eb4831141e8969fe20f2fa9d8308",
+      "bytes": 20736,
+      "duration_ms": 3456,
+      "source": "data",
+      "meta": {
+        "text": "물건은 몇 시쯤 도착하나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S01Q4",
+      "path": "listening_in_noise/LIN_S01Q4.mp3",
+      "sha256": "265a1b559d81c72c56c8cdae5af7e9ae81a94c47ee040e8c1b137baf2c34373b",
+      "bytes": 23328,
+      "duration_ms": 3888,
+      "source": "data",
+      "meta": {
+        "text": "집에 아무도 없으면 어디에 맡기나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S02Q1",
+      "path": "listening_in_noise/LIN_S02Q1.mp3",
+      "sha256": "a37f0c2ff2b51db884bf24a9886dca236282c814bc3bd5f6a704be29078e10cb",
+      "bytes": 18576,
+      "duration_ms": 3096,
+      "source": "data",
+      "meta": {
+        "text": "전화한 곳은 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S02Q2",
+      "path": "listening_in_noise/LIN_S02Q2.mp3",
+      "sha256": "81cb62ccc337359883b6179ad2014f56069664480237d2605b5159975e9d779e",
+      "bytes": 18288,
+      "duration_ms": 3048,
+      "source": "data",
+      "meta": {
+        "text": "진료과는 어디인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S02Q3",
+      "path": "listening_in_noise/LIN_S02Q3.mp3",
+      "sha256": "8f3a425b76b9faaabdf6713bd2b2241d0e3c342d04e87ea7fff52cc2eaad28dd",
+      "bytes": 18144,
+      "duration_ms": 3024,
+      "source": "data",
+      "meta": {
+        "text": "진료는 몇 시인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S02Q4",
+      "path": "listening_in_noise/LIN_S02Q4.mp3",
+      "sha256": "66b506225d501a22303e9e23d2d5946e76ed7a4e0123edbe1b0c5579c316345d",
+      "bytes": 20160,
+      "duration_ms": 3360,
+      "source": "data",
+      "meta": {
+        "text": "접수 창구는 몇 층인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S03Q1",
+      "path": "listening_in_noise/LIN_S03Q1.mp3",
+      "sha256": "dc576e85309087c88118071d798f70f09a3924e9168539f5f58f0b58d2366bf5",
+      "bytes": 18432,
+      "duration_ms": 3072,
+      "source": "data",
+      "meta": {
+        "text": "몇 호선으로 갈아타나요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S03Q2",
+      "path": "listening_in_noise/LIN_S03Q2.mp3",
+      "sha256": "d3031529aa8a55ec019a80174e320ea00ff28a19afeb755c198e9d81444b9b05",
+      "bytes": 20016,
+      "duration_ms": 3336,
+      "source": "data",
+      "meta": {
+        "text": "내려야 하는 칸은 몇 번인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "LIN_S03Q3",
+      "path": "listening_in_noise/LIN_S03Q3.mp3",
+      "sha256": "662c2f593bce9ec7c27a020d0f92a5076b25cfafd8f76db7e30e6535cf50ca2f",
+      "bytes": 17424,
+      "duration_ms": 2904,
+      "source": "data",
+      "meta": {
+        "text": "출구는 몇 번인가요?",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB001",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB001.mp3",
+      "sha256": "248af263f035bc482964dc39ed96cc3a4bf655e4652f64a7a06ab1412aabc2cf",
+      "bytes": 21168,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "오늘은 날씨가 맑아서 산책하기 좋아요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB002",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB002.mp3",
+      "sha256": "c439400cd3288d2362b5b142c1a399de5f8d2c018ed4547e637be9464c352538",
+      "bytes": 21456,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "냉장고에 우유가 거의 다 떨어졌어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB003",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB003.mp3",
+      "sha256": "40927776a8446b625473ec97781bfb29fe5853de72879c605765e0482b600c65",
+      "bytes": 20016,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "버스를 기다리는 동안 노래를 들었어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB004",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB004.mp3",
+      "sha256": "964cb000a74c55a303cdc9382e1e8afb2fd793c6b8046e32a19a4fa8d1dbf88b",
+      "bytes": 22320,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "주말에는 친구들과 영화를 보기로 했어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB005",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB005.mp3",
+      "sha256": "eea4a5f76ab958acedde135db4439f2028e38816931ea503eabfc97a106c6374",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "창문을 열었더니 바람이 시원하네요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB006",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB006.mp3",
+      "sha256": "0c169ae24786a109327c0264333078e5dde73f4f6772c866e44feab2e40aeff0",
+      "bytes": 21600,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "이번 달 전기 요금이 조금 올랐어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB007",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB007.mp3",
+      "sha256": "4d5dbb4cbb0da20f71e3f85f915978bcf66f62cabe14d3287f6163e79b0ee5d8",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "저녁에는 국수를 끓여 먹을까 해요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB008",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB008.mp3",
+      "sha256": "16f34bcd5538acfb0e807e1d2bd67d4ec54dd8c0f2d15a5ae0ef608e8bdb0fd1",
+      "bytes": 21168,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "신발이 젖어서 양말을 갈아 신었어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB009",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB009.mp3",
+      "sha256": "69013fffd65257bcb740ece1500f77bd6a19dd3753aaf9c0ef2b3770d10a9c53",
+      "bytes": 19728,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "공원에서 아이들이 공을 차고 있어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB010",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB010.mp3",
+      "sha256": "c6a52185851862543159eb14c6e76f40ac6b65d39034e1324f77273d108dbecd",
+      "bytes": 19152,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "아침마다 커피를 한 잔씩 마셔요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB011",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB011.mp3",
+      "sha256": "33c8e3f799afc95bbef4c29d2c632fb3942aa48a2681127b434acbd9b572fd9a",
+      "bytes": 17856,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "책상 위에 안경이 놓여 있었어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB012",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB012.mp3",
+      "sha256": "d86a2c9d6248b12c729309c504901cd0144fe575858ec8a9906109e744535657",
+      "bytes": 19152,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "비가 그치면 빨래를 널어야겠어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB013",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB013.mp3",
+      "sha256": "7b81bf4cc2d9d91d729557001ace9473641d70c8a0b15987f02f357a2e4e743d",
+      "bytes": 20016,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "동네 빵집에서 갓 구운 빵을 샀어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB014",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB014.mp3",
+      "sha256": "7d06c2cb86e6b494f4912b0b77e9b0cc1d18dae55697f39fd3476151ac2870b1",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "고장 난 시계를 새것으로 바꿨어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB015",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB015.mp3",
+      "sha256": "018d700e3f8d12b25d844dd14ad38d46e0af7c47173e82f1bbe13f6beae88522",
+      "bytes": 18720,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "겨울이 오기 전에 이불을 꺼냈어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB016",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB016.mp3",
+      "sha256": "463c9780ac69042252a3cfe8c4687594b6018bcfd278429396adaaa4801d776d",
+      "bytes": 19008,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "마트에서 사과와 귤을 골랐어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB017",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB017.mp3",
+      "sha256": "5aa1e606082b7064c6415866b2663135fcd24217dc3fe60575a8f9565748f966",
+      "bytes": 20448,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "길가에 꽃이 하나둘 피기 시작했어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB018",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB018.mp3",
+      "sha256": "e5da39f64692a3f74d08c88f667ca6462dba297d3bd9e3c368234e24076dab6a",
+      "bytes": 21600,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "밤늦게까지 이웃집 불이 켜져 있었어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB019",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB019.mp3",
+      "sha256": "78983af8f3480e52cac39e4fde99dc0c79ab8f37a8e4b75d0bf092094407a3f3",
+      "bytes": 18864,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "우체통에 편지를 넣고 돌아왔어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB020",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB020.mp3",
+      "sha256": "846b133a26c42d01aca1895a17b479b23f84755dfe500c748497fd9d14d15305",
+      "bytes": 18432,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "새로 산 의자가 생각보다 편해요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB021",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB021.mp3",
+      "sha256": "947c799875cf1bbecf987cce05bbe4c53b18b0ae2b12f8a918458f0ab0806b8f",
+      "bytes": 21456,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "라디오에서 옛날 노래가 흘러나왔어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB022",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB022.mp3",
+      "sha256": "7d681b1e99a6fa665a3bd1c1cb6e28b06e259959d9375d0ba8c91a451b21e97e",
+      "bytes": 22320,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "오랜만에 자전거를 타고 강가에 갔어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB023",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB023.mp3",
+      "sha256": "f0390cceb9a044c32d305bac0593b230d12fe1d4f5bf755c8a1eac33353beb12",
+      "bytes": 19728,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "방이 좀 더워서 선풍기를 켰어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_HyunsuMultilingual_BAB024",
+      "path": "listening_in_noise/bab_HyunsuMultilingual_BAB024.mp3",
+      "sha256": "e7a190f1dc0a36ec06b60f5512fe6d84d786f78542d8e8100a49ad6900b6341e",
+      "bytes": 21600,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "시장은 아침부터 사람들로 붐볐어요.",
+        "voice": "ko-KR-HyunsuMultilingualNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB001",
+      "path": "listening_in_noise/bab_SunHi_BAB001.mp3",
+      "sha256": "228f7a4275756313221c3c2a166447d3a7eee9e669d21ed4658de08e06e38750",
+      "bytes": 21888,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "오늘은 날씨가 맑아서 산책하기 좋아요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB002",
+      "path": "listening_in_noise/bab_SunHi_BAB002.mp3",
+      "sha256": "a57920e2a6011fbca52d9e47b05402b9f44ca9ac084072e875deb5fc8acc7873",
+      "bytes": 22608,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "냉장고에 우유가 거의 다 떨어졌어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB003",
+      "path": "listening_in_noise/bab_SunHi_BAB003.mp3",
+      "sha256": "798a8ef21b0568fbf8345560ea2c43aa46bb2d0c3a2b7871b14e45b9e3d6ece0",
+      "bytes": 21600,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "버스를 기다리는 동안 노래를 들었어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB004",
+      "path": "listening_in_noise/bab_SunHi_BAB004.mp3",
+      "sha256": "5b9870f710b6076a75803a0bb8a1ebcbe60dbc581ec37bd0009f1272b0e309be",
+      "bytes": 22176,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "주말에는 친구들과 영화를 보기로 했어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB005",
+      "path": "listening_in_noise/bab_SunHi_BAB005.mp3",
+      "sha256": "369616935ed6bf01dcec2cad1ff940f520777a3ae462c319e06d6f2b92715b8e",
+      "bytes": 20448,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "창문을 열었더니 바람이 시원하네요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB006",
+      "path": "listening_in_noise/bab_SunHi_BAB006.mp3",
+      "sha256": "33323b1323a87f7daf47ea1dbda1179e64b636b51159e4de7c4e85a0c9beaaca",
+      "bytes": 20592,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "이번 달 전기 요금이 조금 올랐어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB007",
+      "path": "listening_in_noise/bab_SunHi_BAB007.mp3",
+      "sha256": "d12eb9a1061d3aeb6653490e5bb5d9420af4bdd7f1fb538b585d63ed6d3d69ad",
+      "bytes": 19872,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "저녁에는 국수를 끓여 먹을까 해요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB008",
+      "path": "listening_in_noise/bab_SunHi_BAB008.mp3",
+      "sha256": "17826aa4f47266e3e52dbe647642ba9eb19fd4c2d05b6db75138b684fc3d8b87",
+      "bytes": 21456,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "신발이 젖어서 양말을 갈아 신었어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB009",
+      "path": "listening_in_noise/bab_SunHi_BAB009.mp3",
+      "sha256": "849ef1442e5a973723f43be36022baa4a47c89e1ce1625bd0020d94e19d6359b",
+      "bytes": 20304,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "공원에서 아이들이 공을 차고 있어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB010",
+      "path": "listening_in_noise/bab_SunHi_BAB010.mp3",
+      "sha256": "38cf9bd76e9a2f3275ec22818c7e8f90bfe5afd8cf1a7c7ea4f2c9079c28b3ad",
+      "bytes": 19728,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "아침마다 커피를 한 잔씩 마셔요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB011",
+      "path": "listening_in_noise/bab_SunHi_BAB011.mp3",
+      "sha256": "2cf9cf7cd7afb4e424bdb64429caded157d8f44854a6b03c7342c043395e8694",
+      "bytes": 18864,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "책상 위에 안경이 놓여 있었어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB012",
+      "path": "listening_in_noise/bab_SunHi_BAB012.mp3",
+      "sha256": "53e1886883011ccc75f3e45323af61def5a670883b68c94c960eef2a8f0f9efd",
+      "bytes": 20016,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "비가 그치면 빨래를 널어야겠어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB013",
+      "path": "listening_in_noise/bab_SunHi_BAB013.mp3",
+      "sha256": "de006bc0990e707781e3d1398bbbbbd5e83350cf6572ae559e5f171dfc715d5f",
+      "bytes": 21888,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "동네 빵집에서 갓 구운 빵을 샀어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB014",
+      "path": "listening_in_noise/bab_SunHi_BAB014.mp3",
+      "sha256": "402dea860e473a937122ba4980c5db75e1e31d76f3a1c937f7de9362e6efb51b",
+      "bytes": 19872,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "고장 난 시계를 새것으로 바꿨어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB015",
+      "path": "listening_in_noise/bab_SunHi_BAB015.mp3",
+      "sha256": "b3e2512f943663b8458e336c617b1a1510fbb8f5f441ba62725152f8de1fb0fd",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "겨울이 오기 전에 이불을 꺼냈어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB016",
+      "path": "listening_in_noise/bab_SunHi_BAB016.mp3",
+      "sha256": "6d347eebb2de52b49237142abd87bb6e8e02454e9cbfac439f8ebc0ae36bcfae",
+      "bytes": 19872,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "마트에서 사과와 귤을 골랐어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB017",
+      "path": "listening_in_noise/bab_SunHi_BAB017.mp3",
+      "sha256": "2206dc8cf435648d7bf0fd3e1781e6b2f4f3c22c13003b62e181c36ef80d581f",
+      "bytes": 21456,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "길가에 꽃이 하나둘 피기 시작했어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB018",
+      "path": "listening_in_noise/bab_SunHi_BAB018.mp3",
+      "sha256": "7d43a91ba77b664a5c6bdc10271506877b71d83bc0ce07be93a6568ecc8a2a13",
+      "bytes": 21744,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "밤늦게까지 이웃집 불이 켜져 있었어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB019",
+      "path": "listening_in_noise/bab_SunHi_BAB019.mp3",
+      "sha256": "44cb4507131a4d85f0119c0c76305e08d222a07941415ff70440548f1249c1e1",
+      "bytes": 19728,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "우체통에 편지를 넣고 돌아왔어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB020",
+      "path": "listening_in_noise/bab_SunHi_BAB020.mp3",
+      "sha256": "1c3e68ec9646a229b71a64e2b9e7f4b21c2148bf32d423f7fb6ce032c7254178",
+      "bytes": 19440,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "새로 산 의자가 생각보다 편해요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB021",
+      "path": "listening_in_noise/bab_SunHi_BAB021.mp3",
+      "sha256": "4110249b153f64134fcb099d65859146dc34d51b61c1de37fa22da4768fcbb45",
+      "bytes": 22320,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "라디오에서 옛날 노래가 흘러나왔어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB022",
+      "path": "listening_in_noise/bab_SunHi_BAB022.mp3",
+      "sha256": "bb94829d32b9149c42028654573cfe0d12afea2fdd85d67833408db25f01f273",
+      "bytes": 21456,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "오랜만에 자전거를 타고 강가에 갔어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB023",
+      "path": "listening_in_noise/bab_SunHi_BAB023.mp3",
+      "sha256": "80b3edb089edeb2158c6b62d7aae00d2d2ebc683bbb60c358673cf1b0f29b0e1",
+      "bytes": 20304,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "방이 좀 더워서 선풍기를 켰어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "bab_SunHi_BAB024",
+      "path": "listening_in_noise/bab_SunHi_BAB024.mp3",
+      "sha256": "ef9c1e9efcfabc0c75ec640a5e67cfba467f9e5db279d047986d1b2e4c09d2aa",
+      "bytes": 22608,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "시장은 아침부터 사람들로 붐볐어요.",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "pass_22e5c63cc16a",
+      "path": "listening_in_noise/pass_22e5c63cc16a.mp3",
+      "sha256": "b4ea878bd6084633c470a99c44098a7c97a075a7b5d81acd1f89ac211c4eca78",
+      "bytes": 100512,
+      "duration_ms": 16752,
+      "source": "data",
+      "meta": {
+        "text": "학교 알림입니다. 이번 소풍은 다음 주 수요일에 가요. 장소는 큰 공원이고 도시락을 싸 오세요. 아, 비 소식이 있어요. 소풍은 목요일로 미룹니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_24fa45479fd9",
+      "path": "listening_in_noise/pass_24fa45479fd9.mp3",
+      "sha256": "f777651aea1abcc8d4076b3175dc5b91b1e91e21da6d5aef805b1d9d73e839fc",
+      "bytes": 107280,
+      "duration_ms": 17880,
+      "source": "data",
+      "meta": {
+        "text": "마트 안내 방송입니다. 오늘 사과는 한 봉지에 삼천 원입니다. 계란도 함께 할인 중이에요. 잠시만요, 사과 가격이 달라졌습니다. 사과는 이천 원으로 더 싸게 드립니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_297908f1ec74",
+      "path": "listening_in_noise/pass_297908f1ec74.mp3",
+      "sha256": "2b75bb7d355cee048854545740e0906bbe53e7157c5880498c25380228413049",
+      "bytes": 107568,
+      "duration_ms": 17928,
+      "source": "data",
+      "meta": {
+        "text": "여행 모임 안내예요. 이번 주 토요일 아침 일곱 시에 서울역에서 만나요. 우리는 기차를 타고 강릉에 갈 거예요. 아, 기차표가 매진됐어요. 대신 버스로 가기로 했어요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_340c578449b6",
+      "path": "listening_in_noise/pass_340c578449b6.mp3",
+      "sha256": "57ff6f23f50329de90d789f6650a08552f51a75b667783c5bacd9fcbfc63681e",
+      "bytes": 112608,
+      "duration_ms": 18768,
+      "source": "data",
+      "meta": {
+        "text": "안녕하세요, 에어컨 수리 기사입니다. 내일 오전에 방문해서 고장 난 에어컨을 고칠게요. 수리비는 오만 원쯤 나와요. 아, 부품을 확인해 보니 더 싸네요. 삼만 원이면 됩니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_3aa6a39ab561",
+      "path": "listening_in_noise/pass_3aa6a39ab561.mp3",
+      "sha256": "8f838fdd33f8f573cf1af4dbf664db203e6d4529d511661df3f9c560cb9f143a",
+      "bytes": 109008,
+      "duration_ms": 18168,
+      "source": "data",
+      "meta": {
+        "text": "영화 시간 안내입니다. 예매하신 영화는 오후 세 시 이십 분에 시작해요. 상영관은 이관이고 좌석은 맨 뒷줄이에요. 앗, 상영관이 바뀌었어요. 삼관으로 입장해 주세요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_3d03a48cb532",
+      "path": "listening_in_noise/pass_3d03a48cb532.mp3",
+      "sha256": "4b1e85f70558904e8cb871d636e4587f2e066eb3c8a9011c3c635e205207d4d8",
+      "bytes": 101088,
+      "duration_ms": 16848,
+      "source": "data",
+      "meta": {
+        "text": "세탁소입니다. 맡기신 코트는 수요일에 찾으러 오세요. 영업은 저녁 일곱 시까지예요. 코트는 파란색이었죠. 아, 아니에요, 검은색이네요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_4ca45ab9cc97",
+      "path": "listening_in_noise/pass_4ca45ab9cc97.mp3",
+      "sha256": "1d16cc87214253a4b3feb5e58deebfab049c8ef79622b2e67b20a933d93125fe",
+      "bytes": 100800,
+      "duration_ms": 16800,
+      "source": "data",
+      "meta": {
+        "text": "우체국입니다. 보내신 소포는 내일 오전에 부산에 도착해요. 받는 분 이름은 김민수 님이에요. 아, 날씨 때문에 하루 늦어져요. 모레 오전에 도착합니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_5b31fd0c223f",
+      "path": "listening_in_noise/pass_5b31fd0c223f.mp3",
+      "sha256": "cc1385c45b8dbe95a6c21725a218facfce2a26a304cd07b4d14a545a945bb5ff",
+      "bytes": 105552,
+      "duration_ms": 17592,
+      "source": "data",
+      "meta": {
+        "text": "전시회 안내입니다. 그림 전시는 이층 전시실에서 열려요. 입장은 오전 아홉 시부터 가능합니다. 입장료는 오천 원이에요. 아, 오늘만 무료로 바뀌었어요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_6176f96ffb04",
+      "path": "listening_in_noise/pass_6176f96ffb04.mp3",
+      "sha256": "ad2f16e090fabad3ec05b3f08280a66a2a58742b399e1e7d2733fc014f8c798c",
+      "bytes": 101088,
+      "duration_ms": 16848,
+      "source": "data",
+      "meta": {
+        "text": "이번 열차는 삼호선 대화행입니다. 다음 역은 교대역입니다. 내리실 문은 왼쪽입니다. 아, 방금 안내를 바로잡습니다. 내리실 문은 오른쪽입니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_707e707b7ee1",
+      "path": "listening_in_noise/pass_707e707b7ee1.mp3",
+      "sha256": "461a848ecc89c81989c36ebc9484f90e89835a14a9a4f9980b750af2518a6b04",
+      "bytes": 115056,
+      "duration_ms": 19176,
+      "source": "data",
+      "meta": {
+        "text": "안녕하세요, 시립도서관입니다. 빌리신 책은 다음 주 월요일까지 돌려주세요. 반납은 일층 안내데스크에서 받습니다. 아, 정정할게요. 월요일은 휴관이라 화요일까지 반납하시면 돼요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_737f3de1860d",
+      "path": "listening_in_noise/pass_737f3de1860d.mp3",
+      "sha256": "2e5fe1c0bf9abcd6a62df58fb591e67ac0c0852c09f7f5a747cbcb3270d43804",
+      "bytes": 111312,
+      "duration_ms": 18552,
+      "source": "data",
+      "meta": {
+        "text": "여보세요, 노랑택배입니다. 주문하신 책 두 권을 오늘 저녁에 가져다 드릴게요. 집에 아무도 안 계시면 문 앞에 놓을게요. 아, 잠시만요. 문 앞 말고 옆집에 맡기겠습니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_87557b6fe63c",
+      "path": "listening_in_noise/pass_87557b6fe63c.mp3",
+      "sha256": "65982f2221ad2c6bfb20e5f6f83751d59c97a160395f6170510f43482772d6e4",
+      "bytes": 127152,
+      "duration_ms": 21192,
+      "source": "data",
+      "meta": {
+        "text": "승객 여러분께 환승 안내를 드립니다. 2호선에서 6호선으로 갈아타실 분은 3-2 칸에서 내려 주세요. 출구는 5번입니다. 아, 잠시만요. 칸 번호가 바뀌었습니다. 7-4 칸에서 내려 주세요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_a446a5179d0b",
+      "path": "listening_in_noise/pass_a446a5179d0b.mp3",
+      "sha256": "e0e768cf60f4cf1e9fdee770e3198e339894bccc67e271adc69c41c04eb16c37",
+      "bytes": 101952,
+      "duration_ms": 16992,
+      "source": "data",
+      "meta": {
+        "text": "체육관 안내입니다. 수영 수업은 매주 화요일 아침에 있어요. 준비물은 수영모와 수건이에요. 아, 수업 요일이 바뀌었습니다. 이제 금요일 아침에 해요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_a50393999fe1",
+      "path": "listening_in_noise/pass_a50393999fe1.mp3",
+      "sha256": "5887d66576335b20c105119814a94e75a9d57e4f38af30b8dcf0877672c65bc4",
+      "bytes": 99792,
+      "duration_ms": 16632,
+      "source": "data",
+      "meta": {
+        "text": "약국입니다. 처방받으신 약은 하루 세 번 드세요. 식사 후 삼십 분에 드시면 돼요. 아, 죄송해요, 잘못 말했어요. 하루 두 번으로 드세요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_a5f9faf9ab6d",
+      "path": "listening_in_noise/pass_a5f9faf9ab6d.mp3",
+      "sha256": "3b7750312305023e5c9d93dbfd8fdfa72a7ece682f32187b50c436b8c771a289",
+      "bytes": 99936,
+      "duration_ms": 16656,
+      "source": "data",
+      "meta": {
+        "text": "버스 안내입니다. 공항으로 가는 버스는 오번 정류장에서 타세요. 요금은 이천 원이에요. 어, 정류장 공사가 있어요. 칠번 정류장으로 가 주세요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_b698c83e30df",
+      "path": "listening_in_noise/pass_b698c83e30df.mp3",
+      "sha256": "15af779989609b36380fb3b47bfecc6a280574e0c297178e78a481aa2edc8611",
+      "bytes": 110880,
+      "duration_ms": 18480,
+      "source": "data",
+      "meta": {
+        "text": "미용실입니다. 예약하신 머리 손질은 금요일 오후 네 시예요. 담당은 하나 선생님이세요. 어머, 선생님께 급한 일이 생겼어요. 담당이 다솜 선생님으로 바뀌었습니다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_c300c17781e2",
+      "path": "listening_in_noise/pass_c300c17781e2.mp3",
+      "sha256": "1a820dec51f89c8f43cc3740d0cd6e6545dcd795e3975c25c02ae4c31eb72b7c",
+      "bytes": 125856,
+      "duration_ms": 20976,
+      "source": "data",
+      "meta": {
+        "text": "안녕하세요, 푸른병원 접수처입니다. 예약하신 진료는 금요일 오전 9시예요. 진료과는 정형외과이고, 삼층 접수 창구로 오시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 11시로 바뀌었어요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_c5ac61f23e9f",
+      "path": "listening_in_noise/pass_c5ac61f23e9f.mp3",
+      "sha256": "e08c4249a22851a62f37d0dcef57851f770aa6d8621914b7342dfd5697e6e7ed",
+      "bytes": 105264,
+      "duration_ms": 17544,
+      "source": "data",
+      "meta": {
+        "text": "공항 안내입니다. 제주행 비행기는 십이번 게이트에서 탑승해요. 출발 시간은 오후 다섯 시입니다. 어, 게이트가 바뀌었네요. 이십삼번 게이트로 가 주세요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_cf70d09c73c9",
+      "path": "listening_in_noise/pass_cf70d09c73c9.mp3",
+      "sha256": "d079c193882259eac8859912c0d5b635ac1f774f8142a118dd5f5039cc659c19",
+      "bytes": 109440,
+      "duration_ms": 18240,
+      "source": "data",
+      "meta": {
+        "text": "여기는 바다식당입니다. 토요일 저녁 여섯 시에 네 분 자리를 예약해 두었어요. 창가 자리로 준비할게요. 잠깐만요, 창가 자리가 다 찼네요. 안쪽 방으로 안내해 드릴게요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_d1adda7daed9",
+      "path": "listening_in_noise/pass_d1adda7daed9.mp3",
+      "sha256": "6aede09ccb7f9beb80a04731e4d05e1baa04708346f2cde59adf7d73be3fbe3d",
+      "bytes": 125856,
+      "duration_ms": 20976,
+      "source": "data",
+      "meta": {
+        "text": "안녕하세요, 푸른병원 접수처입니다. 예약하신 진료는 금요일 오전 9시예요. 진료과는 정형외과이고, 3층 접수 창구로 오시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 11시로 바뀌었어요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_d3ab9d09ef75",
+      "path": "listening_in_noise/pass_d3ab9d09ef75.mp3",
+      "sha256": "3b61081fabda4c658e6f8c2c254e930e6b151ae272666c7601813e84a478c9b6",
+      "bytes": 118800,
+      "duration_ms": 19800,
+      "source": "data",
+      "meta": {
+        "text": "여보세요, 한빛택배입니다. 주문하신 운동화가 오늘 오후 2시쯤 도착할 거예요. 집에 아무도 안 계시면 경비실에 맡겨 둘게요. 아, 잠시만요. 물건이 많아서 4시쯤 도착할 것 같아요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_e7a2234b5aef",
+      "path": "listening_in_noise/pass_e7a2234b5aef.mp3",
+      "sha256": "41fb66a878a9ad0dd98ce8a66abd31689d007e920ff148d6d90192f14e971a19",
+      "bytes": 113904,
+      "duration_ms": 18984,
+      "source": "data",
+      "meta": {
+        "text": "안녕하세요, 푸른병원입니다. 내일 오전 열 시에 진료 예약이 잡혀 있어요. 접수는 이층 창구에서 하시면 돼요. 아, 죄송합니다. 의사 선생님 사정으로 열한 시로 바뀌었어요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "pass_eb894635013a",
+      "path": "listening_in_noise/pass_eb894635013a.mp3",
+      "sha256": "4f7b10c3042394fa4d75af757903d9a8c52497a750eadb942553babc482b7a6c",
+      "bytes": 126576,
+      "duration_ms": 21096,
+      "source": "data",
+      "meta": {
+        "text": "승객 여러분께 환승 안내를 드립니다. 이호선에서 육호선으로 갈아타실 분은 3대2 칸에서 내려 주세요. 출구는 오번입니다. 아, 잠시만요. 칸 번호가 바뀌었습니다. 7대4 칸에서 내려 주세요.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    }
+  ],
+  "collisions": [],
+  "unlisted_duplicates": []
+}

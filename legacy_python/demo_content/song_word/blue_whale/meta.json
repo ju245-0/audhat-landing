@@ -1,0 +1,11 @@
+{
+  "pack_id": "blue_whale",
+  "version": "1",
+  "title": "파란 바다의 고래",
+  "audio_file": "파란 바다의 고래.mp3",
+  "timing_file": "timing.json",
+  "duration_ms": 43280,
+  "target_word": "고래",
+  "actual_count": 4,
+  "verified": true
+}

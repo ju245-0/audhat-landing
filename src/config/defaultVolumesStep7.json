@@ -1,0 +1,6 @@
+{
+  "_comment": "Step 7: default volume (blocks x problems per block) of the three text / speech activities; defaultVolumes.json is left as it was and this file is laid over it. One problem = one sentence (dictation) / one story with 2 questions (recall_answer, listening_in_noise). Chosen with the time estimate (activityTimeBudget.json, real clip lengths): about 5 minutes each when the pool is large enough (regular: dictation 20 sentences = 4 x 5; recall_answer 5 stories = 5 x 1; listening_in_noise has only the 3 sample passages, so it is cut to 3 x 1 = about 3.3 minutes until the passage bank is approved). ASSUMPTION; replace after the pilot.",
+  "dictation": { "blocks": 4, "itemsPerBlock": 5 },
+  "recall_answer": { "blocks": 5, "itemsPerBlock": 1 },
+  "listening_in_noise": { "blocks": 5, "itemsPerBlock": 1 }
+}

@@ -1,0 +1,89 @@
+{
+  "provenance": {
+    "copiedFrom": [
+      "legacy_python/core/integration/config.py (BLOCK_REWARD_MESSAGES, ACTIVITY_END_MESSAGE, INPUT_DEVICE_TEXT)",
+      "legacy_python/ui/flow/screens.py (참여도 평가 질문·얼굴 이름, 오늘의 활동 평가, 결과 확인 대기)",
+      "legacy_python/ui/daily_flow/daily_flow_controller.py (중단 질문)",
+      "legacy_python/ui/daily_flow/screen_result_reveal.py, screen_home.py, screen_my_records.py"
+    ],
+    "note": "Wording is copied from the legacy app WITHOUT edits. Where the web app needs a sentence that legacy does not have (the legacy flow speaks it by TTS or draws it as an icon), the key says 'web' and the text is an ASSUMPTION. The legacy flow SPEAKS the block rewards, the activity end message and the activity guide by TTS; the web pool has no such clips, so the same text is SHOWN on screen instead (ASSUMPTION)."
+  },
+  "blockEnd": {
+    "rewardMessages": [
+      "{M}번째 블록을 마쳤습니다. 수고하셨어요. 다음 블록으로 넘어가겠습니다.",
+      "{M}번째 블록 완료! 잘하고 있어요. 다음 블록으로 가볼게요.",
+      "좋아요, {M}번째 블록을 끝냈어요. 이어서 다음 블록을 시작할게요.",
+      "{M}번째 블록까지 마쳤어요. 정말 잘하셨어요.",
+      "수고하셨습니다. {M}번째 블록이 끝났어요. 다음 블록도 힘내봐요."
+    ],
+    "activityEnd": "{A} 활동을 마쳤습니다. 수고하셨습니다.",
+    "doneLabel": "블록을 마쳤어요",
+    "countTemplate": "{M} / {N}",
+    "continueButton": "계속하기"
+  },
+  "activityStart": {
+    "nextButton": "다음으로",
+    "blocksLine": "오늘의 블록 : {blocks}개",
+    "minutesLine": "예상 시간 : {minutes}분",
+    "inputLabel": "입력 버튼 :",
+    "readyLine": "준비되면 다음으로 버튼을 누르세요."
+  },
+  "participation": {
+    "titleTemplate": "{name} 활동 참여도 평가",
+    "question": "이번 활동에 얼마나 적극적으로 참여했나요?",
+    "faces": [
+      { "value": 1, "mood": "😞", "name": "전혀 참여하지 않았어요" },
+      { "value": 2, "mood": "🙁", "name": "조금 참여했어요" },
+      { "value": 3, "mood": "😐", "name": "보통이에요" },
+      { "value": 4, "mood": "🙂", "name": "적극적으로 참여했어요" },
+      { "value": 5, "mood": "😄", "name": "매우 적극적으로 참여했어요" }
+    ],
+    "next": "다음"
+  },
+  "dailyEvaluation": {
+    "title": "오늘의 활동 평가하기",
+    "prompt": "오늘 한 활동을 자유롭게 적어 주세요.",
+    "placeholder": "여기에 적어 주세요",
+    "submit": "제출"
+  },
+  "resultsReady": {
+    "title": "오늘의 활동을 모두 마쳤어요",
+    "button": "결과 확인하기"
+  },
+  "results": {
+    "summaryTemplate": "{n}개의 활동을 완료했어요",
+    "completedLabel": "완료",
+    "abortedLabel": "중단 (web)",
+    "next": "다음",
+    "confirm": "확인"
+  },
+  "sessionEnd": {
+    "interrupted": "중단했어요. 지금까지의 기록이 저장되었어요. (web)",
+    "toStart": "처음으로"
+  },
+  "preference": {
+    "title": "오늘의 활동",
+    "countTemplate": "오늘은 활동 {n}개를 준비했어요",
+    "question": "오늘 가장 마음에 드는 활동을 골라주세요.",
+    "start": "시작하기"
+  },
+  "home": {
+    "title": "홈 화면",
+    "todayNone": "아직 오늘 활동을 하지 않았어요",
+    "todayDoneTemplate": "오늘의 기록: 완료 활동 {n}개",
+    "streakTemplate": "연속 참여 {n}일째",
+    "weekLabel": "이번 주 참여기록",
+    "weekdays": ["월", "화", "수", "목", "금", "토", "일"],
+    "todayTab": "오늘의 활동",
+    "recordsTab": "참여 이력",
+    "homeTab": "홈",
+    "export": "기록 내보내기"
+  },
+  "records": {
+    "title": "참여 이력",
+    "participationLabel": "참여 기록",
+    "empty": "아직 기록이 없어요",
+    "completedTemplate": "{date} · 완료 활동 {n}개",
+    "interruptedTemplate": "{date} · 중단"
+  }
+}

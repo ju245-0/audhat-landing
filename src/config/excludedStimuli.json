@@ -1,0 +1,7 @@
+{
+  "_comment": "Stimuli that must NOT be used in the web app. The provider filters them out even if a manifest still lists them. Step 5 part 3 (user decision): the three songs 사과처럼 / 파란 바다의 고래 / 오리 가족 are cleared and usable again; only dev_rabbit_play stays excluded. ASSUMPTION: matched by pack id or by title. (samples_audio and dev_placeholder are not song_word packs and were never listed here.)",
+  "songWord": {
+    "packIds": ["dev_rabbit_play"],
+    "titles": []
+  }
+}

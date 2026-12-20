@@ -1,0 +1,27 @@
+{
+  "_comment": "Report R1 (counselor-facing report): every fixed label of src/report/. Tag meanings follow docs/activity_specs.md (read from the activities' tagging.js comments); NEW labels, to be confirmed.",
+  "notice": "이 리포트는 전문가 판단을 돕는 자료이며 진단 자체가 아닙니다.",
+  "noData": "자료 없음",
+  "windowLabels": { "1d": "최근 1일", "2d": "최근 2일", "1w": "최근 1주", "custom": "직접 고른 기간" },
+  "tagLabels": {
+    "COR": "맞음", "HIT": "맞음(목표 반응)", "CRJ": "맞음(누르지 않아야 할 때 누르지 않음)",
+    "OMI": "빠뜨림", "WRG": "틀린 반응", "COM": "하지 말아야 할 반응", "LAT": "늦은 반응", "ANT": "너무 일찍 누름",
+    "ANT:PREP": "일찍 누름(자극 전)", "ANT:POST": "일찍 누름(자극 직후)", "NRS": "응답 없음", "SWF": "규칙 전환 실패", "RMF": "규칙 유지 실패",
+    "FLG": "깃발 색 틀림", "DIR": "방향 틀림", "FLD": "색·방향 모두 틀림", "ORD": "순서 틀림", "SHT": "적게 누름", "INS": "많이 누름",
+    "MUL": "두 번째 이후 입력", "ADI": "추가 입력", "CRY": "앞 지시 반응이 넘어옴", "INP": "입력 오타 가능"
+  },
+  "sections": {
+    "summary": "한눈에 보기", "progress": "시간에 따른 변화", "dataQuality": "자료 품질", "reactionTime": "반응 시간(처리 속도)", "errorTypes": "오류 유형 분포",
+    "allocation": "활동 배정 기록", "basis": "계산 근거", "activityNotes": "활동별 특이사항", "pairs": "짝 활동 비교"
+  },
+  "approxNote": "근사값(음성 입력이 섞일 수 있어 정확한 반응 시각이 아니에요)",
+  "exampleNote": "예시 가중치로 계산됨",
+  "provisionalGapNote": "격차 기준값은 임시 기본값이에요(설계자가 정하면 바뀌어요)",
+  "missing": {
+    "tabClose": "탭을 닫은 순간은 브라우저가 허용할 때만 '닫힘 표시'로 남아요. 표시가 없다고 닫히지 않았다는 뜻은 아니고, 닫힘과 비정상 종료는 구분되지 않아요(둘 다 '중단됨, 사유: 탭 닫힘 또는 비정상 종료').",
+    "sttFallback": "옛 세션(이번 기록 방식 이전)은 음성 인식에서 키보드로 바뀐 순간이 따로 기록되지 않았어요. 음성 인식 오류 건수와 한 세션 안에서 두 입력 방식이 섞인 횟수로만 보여요.",
+    "focusDuration": "옛 세션(이번 기록 방식 이전)은 창에서 벗어난 시간의 길이가 기록되지 않았어요(건수만 있어요).",
+    "device": "기기·브라우저 정보는 아직 이 리포트에서 쓰지 않아요(범위 밖).",
+    "resultsViewed": "참가자가 결과 화면을 본 시각은 서버 사본에 없을 수 있어요."
+  }
+}

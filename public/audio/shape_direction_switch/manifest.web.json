@@ -1,0 +1,86 @@
+{
+  "manifestVersion": 1,
+  "stimulusSetVersion": "legacy-v0",
+  "provisional": true,
+  "activityId": "shape_direction_switch",
+  "clips": [
+    {
+      "id": "sds_cue_direction",
+      "path": "shape_direction_switch/sds_cue_direction.mp3",
+      "sha256": "dfe9e9576363a35a4b6c46e31d3dc050c1f1d2780b2e4fa94d8cafbcc2c5fae1",
+      "bytes": 11232,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "방향",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "sds_cue_shape",
+      "path": "shape_direction_switch/sds_cue_shape.mp3",
+      "sha256": "95e0f182ba3777d6a4540537179e9c0ef60ce81a18bd7a0a5b6014d7a566e540",
+      "bytes": 11232,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "모양",
+        "voice": "ko-KR-SunHiNeural"
+      }
+    },
+    {
+      "id": "sds_stim_square_down",
+      "path": "shape_direction_switch/sds_stim_square_down.mp3",
+      "sha256": "d6426d908846ace036cbea705906fd0859966d07130dd12283f703fd558a2c41",
+      "bytes": 13680,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "네모 아래",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "sds_stim_square_up",
+      "path": "shape_direction_switch/sds_stim_square_up.mp3",
+      "sha256": "cf0ee87c94ffc58e147ba0131df6b85de08b97ec3d392262cd8764b4cc0edd99",
+      "bytes": 11232,
+      "duration_ms": 1872,
+      "source": "data",
+      "meta": {
+        "text": "네모 위",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus",
+        "rate": "+4%",
+        "volume": "+19%"
+      }
+    },
+    {
+      "id": "sds_stim_triangle_down",
+      "path": "shape_direction_switch/sds_stim_triangle_down.mp3",
+      "sha256": "4ef9fd308055bcfb3c155d657e3a86dd4177c211c37cc006e52f68e52cb16fad",
+      "bytes": 13824,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "세모 아래",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "sds_stim_triangle_up",
+      "path": "shape_direction_switch/sds_stim_triangle_up.mp3",
+      "sha256": "277ab98bbb270e1e4fcc39911d4789420390f66b500eedde2976c1f31809538a",
+      "bytes": 11232,
+      "duration_ms": null,
+      "source": "data",
+      "meta": {
+        "text": "세모 위",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    }
+  ],
+  "collisions": [],
+  "unlisted_duplicates": []
+}

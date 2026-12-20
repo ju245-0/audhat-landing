@@ -1,0 +1,1198 @@
+{
+  "manifestVersion": 1,
+  "stimulusSetVersion": "legacy-v0",
+  "provisional": true,
+  "activityId": "dictation",
+  "clips": [
+    {
+      "id": "DEMO_D01",
+      "path": "dictation/DEMO_D01.mp3",
+      "sha256": "c1cb0e39efe06f2007927b6fa1df55d6f68df35972e89dd282379000929482d0",
+      "bytes": 17712,
+      "duration_ms": 2952,
+      "source": "data",
+      "meta": {
+        "text": "빨간 사과가 떨어졌다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D02",
+      "path": "dictation/DEMO_D02.mp3",
+      "sha256": "83f8eda4f3608de00cacf64b777872f093ac6f179bb29024aa5aadde31e9adb3",
+      "bytes": 19872,
+      "duration_ms": 3312,
+      "source": "data",
+      "meta": {
+        "text": "작은 토끼가 풀을 먹는다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D03",
+      "path": "dictation/DEMO_D03.mp3",
+      "sha256": "0af28ef057d4d92b0259d2acac8b91e9bfd7ed2d80e620de352eb492cd90465c",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "누나가 방에서 조용히 그림을 그린다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D04",
+      "path": "dictation/DEMO_D04.mp3",
+      "sha256": "062b83a822df1bc07ab2c31f18d425e79f6cd7a434444c82942c0ad6067fee54",
+      "bytes": 22896,
+      "duration_ms": 3816,
+      "source": "data",
+      "meta": {
+        "text": "비 오는 날 우산을 쓰고 학교에 갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D05",
+      "path": "dictation/DEMO_D05.mp3",
+      "sha256": "bff2bef42a673b19e60926e48b3faadd63febc609861126aedde1b827a79012f",
+      "bytes": 27792,
+      "duration_ms": 4632,
+      "source": "data",
+      "meta": {
+        "text": "추운 겨울 아침에 아빠가 따뜻한 죽을 끓여 주셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D06",
+      "path": "dictation/DEMO_D06.mp3",
+      "sha256": "461cbcc8666a6b9bbf6eb5a51bf1e48aca175112b5eeffae9ce844c684e6739f",
+      "bytes": 17568,
+      "duration_ms": 2928,
+      "source": "data",
+      "meta": {
+        "text": "아기가 방긋 웃는다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D07",
+      "path": "dictation/DEMO_D07.mp3",
+      "sha256": "16e455a2ad5f096fc43aedf6d1f95fed17661891a8c4420e627ee32c9f7b9b67",
+      "bytes": 20448,
+      "duration_ms": 3408,
+      "source": "data",
+      "meta": {
+        "text": "할머니가 따뜻한 차를 마신다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D08",
+      "path": "dictation/DEMO_D08.mp3",
+      "sha256": "94c9e7e9ae8c5a7ff8b17cf6302ec2e774df08668eb90d197c5adafc2e8918ee",
+      "bytes": 25488,
+      "duration_ms": 4248,
+      "source": "data",
+      "meta": {
+        "text": "아저씨가 시장에서 싱싱한 생선을 팔았다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D09",
+      "path": "dictation/DEMO_D09.mp3",
+      "sha256": "f8192c292f4cde4c4e3bed754600354f49bde4db34d5d64c3dc8e5172a6ecd55",
+      "bytes": 24336,
+      "duration_ms": 4056,
+      "source": "data",
+      "meta": {
+        "text": "노란 버스가 학교 앞에 천천히 멈춰 섰다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D10",
+      "path": "dictation/DEMO_D10.mp3",
+      "sha256": "a954ffbc5210ff08b3b82945574fa87331c743ae22adaf8760570f3d2d20b0ea",
+      "bytes": 29376,
+      "duration_ms": 4896,
+      "source": "data",
+      "meta": {
+        "text": "시장 골목에서 할머니가 빨간 사과를 한 봉지 사셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D11",
+      "path": "dictation/DEMO_D11.mp3",
+      "sha256": "b1b66557740c3954f3dcda8416535a7fb0bd4f2b236f10d15ae1d3f3a6e451f8",
+      "bytes": 15552,
+      "duration_ms": 2592,
+      "source": "data",
+      "meta": {
+        "text": "하얀 눈이 내린다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D12",
+      "path": "dictation/DEMO_D12.mp3",
+      "sha256": "0a08158353bfbae2b0416b18e0d32dca65184acb4bd1d608e52560baf2b04bfb",
+      "bytes": 20736,
+      "duration_ms": 3456,
+      "source": "data",
+      "meta": {
+        "text": "어린 아이들이 운동장에서 뛴다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D13",
+      "path": "dictation/DEMO_D13.mp3",
+      "sha256": "1bf72fded97910ce9e591e90ac12a09c4868b70f03cf9de8705617e7fdb2f4a6",
+      "bytes": 24624,
+      "duration_ms": 4104,
+      "source": "data",
+      "meta": {
+        "text": "어머니가 부엌에서 맛있는 국을 끓이신다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D14",
+      "path": "dictation/DEMO_D14.mp3",
+      "sha256": "ad5c1b17c9ea5fe8ccee59a41301a0679a842439195ffc81efcae58cf9390f19",
+      "bytes": 28800,
+      "duration_ms": 4800,
+      "source": "data",
+      "meta": {
+        "text": "도서관에서 조용히 책을 읽던 아이가 갑자기 일어났다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D15",
+      "path": "dictation/DEMO_D15.mp3",
+      "sha256": "83bf3e1c765d1394f4cd63a0a24a9c952270de9af2cdfad5afb58ad948a1b437",
+      "bytes": 30672,
+      "duration_ms": 5112,
+      "source": "data",
+      "meta": {
+        "text": "가을 단풍이 곱게 물든 산길을 가족과 함께 걸었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D16",
+      "path": "dictation/DEMO_D16.mp3",
+      "sha256": "9efec6660a29d93efed3a28ca054f0873fa2f406881a335b86a2c238572ddbd8",
+      "bytes": 16272,
+      "duration_ms": 2712,
+      "source": "data",
+      "meta": {
+        "text": "친구가 공을 찬다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D17",
+      "path": "dictation/DEMO_D17.mp3",
+      "sha256": "181be6f1c25e9f84cd859cf60cbeac927a39f44564864ffb40accd0088b17e10",
+      "bytes": 19296,
+      "duration_ms": 3216,
+      "source": "data",
+      "meta": {
+        "text": "아빠가 새 신발을 샀다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D18",
+      "path": "dictation/DEMO_D18.mp3",
+      "sha256": "bc864214229709fb764a0aa38a9a68089fd67bfc87c8ab79287b3ab3a46e0415",
+      "bytes": 23904,
+      "duration_ms": 3984,
+      "source": "data",
+      "meta": {
+        "text": "친구들과 함께 공원에서 연을 날렸다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D19",
+      "path": "dictation/DEMO_D19.mp3",
+      "sha256": "4f875b29477ef513801e7fe7f16aedc57e5577a2b1f7634b99afb71031e843b6",
+      "bytes": 29520,
+      "duration_ms": 4920,
+      "source": "data",
+      "meta": {
+        "text": "선생님이 아이들에게 새로 나온 동화책을 읽어 주셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D20",
+      "path": "dictation/DEMO_D20.mp3",
+      "sha256": "1223fe8053d095117145b6631b713d884334ce7f3bede27a9ab9c0bad762b8c4",
+      "bytes": 29520,
+      "duration_ms": 4920,
+      "source": "data",
+      "meta": {
+        "text": "어제 저녁에 동생과 함께 마트에서 우유와 빵을 샀다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D21",
+      "path": "dictation/DEMO_D21.mp3",
+      "sha256": "2dcf4cb2b2dba28c416770d4692225b720bb4882d26f88be16d30f8a0e5d89b7",
+      "bytes": 17856,
+      "duration_ms": 2976,
+      "source": "data",
+      "meta": {
+        "text": "엄마가 밥을 짓는다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D22",
+      "path": "dictation/DEMO_D22.mp3",
+      "sha256": "3d6b14910e30d867697d7488d211ea5f53583f21a6f324a3c41690addcde167b",
+      "bytes": 21456,
+      "duration_ms": 3576,
+      "source": "data",
+      "meta": {
+        "text": "따뜻한 햇살이 창문으로 들어온다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D23",
+      "path": "dictation/DEMO_D23.mp3",
+      "sha256": "4e0fe7aa2d86fac159b37bbbe3d1b6087aba7049f47956b2aa4be6e4b274d378",
+      "bytes": 22608,
+      "duration_ms": 3768,
+      "source": "data",
+      "meta": {
+        "text": "동생이 새로 산 가방을 메고 나갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D24",
+      "path": "dictation/DEMO_D24.mp3",
+      "sha256": "00c2e85a25399018d232596e9897a91b9247fbe76f0f904438b3b999d73b9933",
+      "bytes": 25344,
+      "duration_ms": 4224,
+      "source": "data",
+      "meta": {
+        "text": "눈이 오는 날 아이들이 마당에서 뛰어놀았다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D25",
+      "path": "dictation/DEMO_D25.mp3",
+      "sha256": "d85513bae6cdd59b5d6f0faa54501495f6ee13748885fe1aa80ab50b6423143f",
+      "bytes": 31248,
+      "duration_ms": 5208,
+      "source": "data",
+      "meta": {
+        "text": "키 큰 아저씨가 높은 나무 위의 고양이를 조심스럽게 안았다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D26",
+      "path": "dictation/DEMO_D26.mp3",
+      "sha256": "0e70f5c6a2a79d5486500fc6faf1c9b419db58d95cd79e20ab06474b909df039",
+      "bytes": 15840,
+      "duration_ms": 2640,
+      "source": "data",
+      "meta": {
+        "text": "새가 하늘을 난다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D27",
+      "path": "dictation/DEMO_D27.mp3",
+      "sha256": "675c1b3e54bcc8bd17416766211a6f845c1bb1a832e77e039064d2cca6a7c100",
+      "bytes": 18432,
+      "duration_ms": 3072,
+      "source": "data",
+      "meta": {
+        "text": "우리 반이 노래를 부른다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D28",
+      "path": "dictation/DEMO_D28.mp3",
+      "sha256": "233108f3dcfea42a651aad0e479bc184eaba3380f135c68127159fe8e8c332c1",
+      "bytes": 23760,
+      "duration_ms": 3960,
+      "source": "data",
+      "meta": {
+        "text": "할아버지가 마당에 작은 꽃을 심으셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D29",
+      "path": "dictation/DEMO_D29.mp3",
+      "sha256": "7961bcfdb9f4c55257e99ad2201e76b5618c99715d3fda4991eee825f80710aa",
+      "bytes": 29088,
+      "duration_ms": 4848,
+      "source": "data",
+      "meta": {
+        "text": "저녁에 아버지가 시장에서 싱싱한 과일을 사 오셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D30",
+      "path": "dictation/DEMO_D30.mp3",
+      "sha256": "eb3d74d0996906e502cd9724d332aa7ed8ae0e207b2bf910dd584447fbc31536",
+      "bytes": 33696,
+      "duration_ms": 5616,
+      "source": "data",
+      "meta": {
+        "text": "토요일 아침마다 우리 가족은 동네 공원에서 가볍게 달린다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D31",
+      "path": "dictation/DEMO_D31.mp3",
+      "sha256": "54204b80248f66fb84f24f2c35ba49f9ea4b68f4cd3cc82418d9ebd37831c593",
+      "bytes": 17568,
+      "duration_ms": 2928,
+      "source": "data",
+      "meta": {
+        "text": "동생이 책을 읽는다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D32",
+      "path": "dictation/DEMO_D32.mp3",
+      "sha256": "544dd7c13825fefdd58ca7c3416e99599a3c19edb5b8dce0f620c17944ec635b",
+      "bytes": 18432,
+      "duration_ms": 3072,
+      "source": "data",
+      "meta": {
+        "text": "큰 배가 바다를 건넌다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D33",
+      "path": "dictation/DEMO_D33.mp3",
+      "sha256": "171b166eba96517abf3f23d34359a0beda34791a469ddcef204933318837347a",
+      "bytes": 23184,
+      "duration_ms": 3864,
+      "source": "data",
+      "meta": {
+        "text": "저녁 늦게 아빠가 집으로 돌아오셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D34",
+      "path": "dictation/DEMO_D34.mp3",
+      "sha256": "c3dda54e1e8dec7239a87e6f05a77e14e0a2d54bbd305d9153cd8c69bcd1e97e",
+      "bytes": 28368,
+      "duration_ms": 4728,
+      "source": "data",
+      "meta": {
+        "text": "토요일 아침마다 우리 가족은 공원에서 달린다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D35",
+      "path": "dictation/DEMO_D35.mp3",
+      "sha256": "81aa38157b18e2344c563d3acf85e327e62db8668da2446257013ef6c4e311bf",
+      "bytes": 33264,
+      "duration_ms": 5544,
+      "source": "data",
+      "meta": {
+        "text": "눈이 많이 내린 날 아이들은 마당에서 커다란 눈사람을 만들었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D36",
+      "path": "dictation/DEMO_D36.mp3",
+      "sha256": "681cbf14f3b012197f0469c2bcfbd268c19a7560e06f8c4c2929010c1eb132fe",
+      "bytes": 20736,
+      "duration_ms": 3456,
+      "source": "data",
+      "meta": {
+        "text": "고양이가 살금살금 걷는다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D37",
+      "path": "dictation/DEMO_D37.mp3",
+      "sha256": "96b577464a3aeb19cbd7e4c90fd1d11a740005f69c1e736e67acbacedc82a2e3",
+      "bytes": 22176,
+      "duration_ms": 3696,
+      "source": "data",
+      "meta": {
+        "text": "선생님이 칠판에 글씨를 쓰셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D38",
+      "path": "dictation/DEMO_D38.mp3",
+      "sha256": "924378508c87ddbb7f4d3245059ca61436992152c02c3d61de467ce107de5123",
+      "bytes": 25344,
+      "duration_ms": 4224,
+      "source": "data",
+      "meta": {
+        "text": "아이들이 놀이터에서 신나게 미끄럼틀을 탄다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D39",
+      "path": "dictation/DEMO_D39.mp3",
+      "sha256": "3bcf7296527ab2eee1052fc3129ed9a6903553121a507d870e172e5a15a34137",
+      "bytes": 22320,
+      "duration_ms": 3720,
+      "source": "data",
+      "meta": {
+        "text": "비가 그친 뒤 하늘에 무지개가 떴다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D40",
+      "path": "dictation/DEMO_D40.mp3",
+      "sha256": "12657b29738517689cd495f78a7b9a4b920680a007d6e9d67fda6ea865fe37c4",
+      "bytes": 31968,
+      "duration_ms": 5328,
+      "source": "data",
+      "meta": {
+        "text": "비가 그친 뒤 하늘에는 일곱 빛깔 무지개가 선명하게 떠올랐다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D41",
+      "path": "dictation/DEMO_D41.mp3",
+      "sha256": "0e9b3d1cac1b3ad8361ae1f2619a44b63d13c5c84ee6c5d5624d41fd0a673713",
+      "bytes": 16416,
+      "duration_ms": 2736,
+      "source": "data",
+      "meta": {
+        "text": "바람이 솔솔 분다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D42",
+      "path": "dictation/DEMO_D42.mp3",
+      "sha256": "b8da80688406107125c03f9611ffd9c77d8b0ef03a8892fe936bcfa8e1b3974a",
+      "bytes": 19440,
+      "duration_ms": 3240,
+      "source": "data",
+      "meta": {
+        "text": "형이 빠르게 자전거를 탄다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D43",
+      "path": "dictation/DEMO_D43.mp3",
+      "sha256": "d6fb8997fba4678a69e1f0cb324a220440a7fd07123623248243d9b00a2e183e",
+      "bytes": 25344,
+      "duration_ms": 4224,
+      "source": "data",
+      "meta": {
+        "text": "우리 가족은 주말마다 근처 산에 오른다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D44",
+      "path": "dictation/DEMO_D44.mp3",
+      "sha256": "0df842014f32ab56e8bddba39922208e127fbc465d4d9e5bf48019d6f89269c3",
+      "bytes": 26064,
+      "duration_ms": 4344,
+      "source": "data",
+      "meta": {
+        "text": "할머니 댁 마당에 노란 국화가 활짝 피었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D45",
+      "path": "dictation/DEMO_D45.mp3",
+      "sha256": "d935069ad8518742b20715f4afb25ee163b5aa3a9ee84de3a78e8eb1d0c2d675",
+      "bytes": 35568,
+      "duration_ms": 5928,
+      "source": "data",
+      "meta": {
+        "text": "오랜만에 만난 친구와 카페에서 따뜻한 차를 마시며 즐겁게 이야기했다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D46",
+      "path": "dictation/DEMO_D46.mp3",
+      "sha256": "752f5a3eee06e7f03eb49857cb366a9e4c876b1ba3df872c7dcdbbf362b683b9",
+      "bytes": 14976,
+      "duration_ms": 2496,
+      "source": "data",
+      "meta": {
+        "text": "달이 높이 떴다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D47",
+      "path": "dictation/DEMO_D47.mp3",
+      "sha256": "37fe1859666023c798176ef21d2f4673a6469fb23966dfd8b97ce4f4e3e9d0ac",
+      "bytes": 21744,
+      "duration_ms": 3624,
+      "source": "data",
+      "meta": {
+        "text": "하얀 오리가 연못에서 헤엄친다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D48",
+      "path": "dictation/DEMO_D48.mp3",
+      "sha256": "50d24b3413eaa2760785219f9176bd5006d0ecac73b0e6e2672f149d7d37cb71",
+      "bytes": 27648,
+      "duration_ms": 4608,
+      "source": "data",
+      "meta": {
+        "text": "수영장에서 친구가 물장구를 치며 크게 웃었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D49",
+      "path": "dictation/DEMO_D49.mp3",
+      "sha256": "f380ae04b413b92fa651bf6e067119e7adbda9a9795b0f46dd659fb389e8466a",
+      "bytes": 27504,
+      "duration_ms": 4584,
+      "source": "data",
+      "meta": {
+        "text": "친구와 카페에서 따뜻한 차를 마시며 이야기했다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D50",
+      "path": "dictation/DEMO_D50.mp3",
+      "sha256": "b3f7d5047634b568345a18ecd27038cdcb3d40ea2024b7f04b1b897648d74f2e",
+      "bytes": 34128,
+      "duration_ms": 5688,
+      "source": "data",
+      "meta": {
+        "text": "방학 동안 동생과 함께 바닷가에서 조개를 줍고 모래성을 쌓았다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D51",
+      "path": "dictation/DEMO_D51.mp3",
+      "sha256": "c4af3affac8ae93309951a6bbee67390628b6eb765b825e90ff20a52b181f18f",
+      "bytes": 26928,
+      "duration_ms": 4488,
+      "source": "data",
+      "meta": {
+        "text": "방학 동안 동생과 바닷가에서 조개를 주웠다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_D52",
+      "path": "dictation/DEMO_D52.mp3",
+      "sha256": "9f2cfa9c68cad4d7e5d7f6555053fbe5de89a659a37fb2af3050efd320ad08a2",
+      "bytes": 25056,
+      "duration_ms": 4176,
+      "source": "data",
+      "meta": {
+        "text": "새로 이사한 집 창문으로 푸른 산이 보였다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S001",
+      "path": "dictation/S001.mp3",
+      "sha256": "ef88a8a8697c053f2601b7562e52e9181c8f07a5e5a0640f0959700fd8195760",
+      "bytes": 18576,
+      "duration_ms": 3096,
+      "source": "data",
+      "meta": {
+        "text": "노란 나비가 날아간다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S002",
+      "path": "dictation/S002.mp3",
+      "sha256": "231dee1d0680204894a50a54edab57fe249fb49d007b700c1d214e45156de508",
+      "bytes": 20736,
+      "duration_ms": 3456,
+      "source": "data",
+      "meta": {
+        "text": "작은 강아지가 크게 짖는다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S003",
+      "path": "dictation/S003.mp3",
+      "sha256": "d9e7dcc9c0a882d0dc5694a362f5a0b955db4648edfb8983e6624cb79112cd60",
+      "bytes": 20304,
+      "duration_ms": 3384,
+      "source": "data",
+      "meta": {
+        "text": "빨간 사과를 맛있게 먹었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S004",
+      "path": "dictation/S004.mp3",
+      "sha256": "32d46c493379996e5089e09dd18e0730e2fb79850e09045c1d733386335e5d07",
+      "bytes": 18720,
+      "duration_ms": 3120,
+      "source": "data",
+      "meta": {
+        "text": "하얀 눈이 조용히 내린다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S005",
+      "path": "dictation/S005.mp3",
+      "sha256": "dfb5f354668617b8aea9eec18297d864f1fc39365fb307f2b3285598e1102976",
+      "bytes": 16992,
+      "duration_ms": 2832,
+      "source": "data",
+      "meta": {
+        "text": "아이가 크게 웃었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S006",
+      "path": "dictation/S006.mp3",
+      "sha256": "d98d43221fa5ccdb14303592ca74e6d804e3960b694ad4227ce6fc98224a5e6d",
+      "bytes": 19152,
+      "duration_ms": 3192,
+      "source": "data",
+      "meta": {
+        "text": "예쁜 꽃이 활짝 피었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S007",
+      "path": "dictation/S007.mp3",
+      "sha256": "39041bc53eb33eb99b4142b5175eefd5b5cdbe099bc7aa963a3606cca9bfc03f",
+      "bytes": 17568,
+      "duration_ms": 2928,
+      "source": "data",
+      "meta": {
+        "text": "동생이 우유를 마셨다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S008",
+      "path": "dictation/S008.mp3",
+      "sha256": "ce9e1ddae08e8f5a8ec08d302cb2cda443b384d01e1fedd9d7f4c7d3103c03f4",
+      "bytes": 21744,
+      "duration_ms": 3624,
+      "source": "data",
+      "meta": {
+        "text": "노란 모자를 쓴 아이가 뛰어간다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S009",
+      "path": "dictation/S009.mp3",
+      "sha256": "247d6056d9dd7ae514346f4802efd81530f403480c2edb24bca04b8ab6eafafc",
+      "bytes": 24480,
+      "duration_ms": 4080,
+      "source": "data",
+      "meta": {
+        "text": "커다란 강아지가 공원에서 신나게 뛰었다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S010",
+      "path": "dictation/S010.mp3",
+      "sha256": "f6f66dd9cf4f8064ec21ca8117a8cecbd113a66a0608800cc4170f059d51e8f4",
+      "bytes": 24048,
+      "duration_ms": 4008,
+      "source": "data",
+      "meta": {
+        "text": "작은 새 한 마리가 나뭇가지에 앉았다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S011",
+      "path": "dictation/S011.mp3",
+      "sha256": "ccd7b854eaa5ef67f5d666a83d0e8323707284b734f475c15c1afc416dcb9855",
+      "bytes": 23904,
+      "duration_ms": 3984,
+      "source": "data",
+      "meta": {
+        "text": "엄마가 따뜻한 수프를 맛있게 끓였다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S012",
+      "path": "dictation/S012.mp3",
+      "sha256": "114d3dbe69b05bc9bd83f575f098e5cfd3477b312de99ccac1489b4e8851e58e",
+      "bytes": 22896,
+      "duration_ms": 3816,
+      "source": "data",
+      "meta": {
+        "text": "파란 하늘 위로 하얀 구름이 흘러간다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S013",
+      "path": "dictation/S013.mp3",
+      "sha256": "d2b3d4e5542c1afc1ba45fc83b7713af1e75f413c9d5f701c9a1fa24076fa0b8",
+      "bytes": 25776,
+      "duration_ms": 4296,
+      "source": "data",
+      "meta": {
+        "text": "아이들이 운동장에서 즐겁게 축구를 했다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S014",
+      "path": "dictation/S014.mp3",
+      "sha256": "d69c5bf00fa25784e6ea5b7513bc0ab431e68fb38d2ceebb766ca65aee45f27f",
+      "bytes": 25200,
+      "duration_ms": 4200,
+      "source": "data",
+      "meta": {
+        "text": "할머니가 오래된 사진첩을 천천히 넘겼다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S015",
+      "path": "dictation/S015.mp3",
+      "sha256": "434908cee107e52e819deeb8bde9046dcfa03321a6c35aad4a5b62211f78fb97",
+      "bytes": 30816,
+      "duration_ms": 5136,
+      "source": "data",
+      "meta": {
+        "text": "노란 우산을 든 소녀가 비 오는 거리를 천천히 걸어갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S016",
+      "path": "dictation/S016.mp3",
+      "sha256": "e5e93eb48e5a6cd6d35fd42fe9e4998bd320de8788aedc85e5ad9a3f34e13c82",
+      "bytes": 33984,
+      "duration_ms": 5664,
+      "source": "data",
+      "meta": {
+        "text": "커다란 배낭을 멘 등산객이 가파른 산길을 조심스럽게 올라갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S017",
+      "path": "dictation/S017.mp3",
+      "sha256": "d7773053937e939fabf20be23ebf14f02749f306d1c94f8369a0e3514180061d",
+      "bytes": 32832,
+      "duration_ms": 5472,
+      "source": "data",
+      "meta": {
+        "text": "작은 마을에 살던 소년이 처음으로 기차를 타고 도시로 떠났다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S018",
+      "path": "dictation/S018.mp3",
+      "sha256": "43e81c228ab34cdbcaffe00f3ea2988a1baad80beb535a89709f4074c65e1297",
+      "bytes": 32400,
+      "duration_ms": 5400,
+      "source": "data",
+      "meta": {
+        "text": "따뜻한 봄바람이 불자 아이들이 공원으로 나와 신나게 뛰어놀았다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S019",
+      "path": "dictation/S019.mp3",
+      "sha256": "8b3098c29052a091114ab282c1ddaf15b6c8efff2b5b1d7023c4c5cbd4cdc47a",
+      "bytes": 29952,
+      "duration_ms": 4992,
+      "source": "data",
+      "meta": {
+        "text": "늙은 어부가 낡은 배를 타고 이른 아침 바다로 나갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "S020",
+      "path": "dictation/S020.mp3",
+      "sha256": "688114abffb86dd0c5daca1727c0a8aea588b18530e808724eef909bae06aa98",
+      "bytes": 31248,
+      "duration_ms": 5208,
+      "source": "data",
+      "meta": {
+        "text": "빨간 지붕 아래 살던 가족이 새로운 집으로 이사를 갔다.",
+        "voice": "ko-KR-InJoonNeural",
+        "generated": "edge-tts",
+        "kind": "stimulus"
+      }
+    },
+    {
+      "id": "DEMO_S001",
+      "path": "demo/dictation/DEMO_S001.mp3",
+      "sha256": "78e328c6bdb72d23c4d0ec5f8223cd744168e3cd57c350999adae312bff864e3",
+      "bytes": 17280,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "작은 새가 노래한다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S002",
+      "path": "demo/dictation/DEMO_S002.mp3",
+      "sha256": "a934c2451a2a9047cb87b99d0d245bf628091324af1effc7148e1129829e5492",
+      "bytes": 17280,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "하얀 고양이가 잔다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S003",
+      "path": "demo/dictation/DEMO_S003.mp3",
+      "sha256": "37e0dc05025ba6c0172ffff84b493ee9a9820d5acbcd57ba02e4439b12beade7",
+      "bytes": 16560,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "뜨거운 물이 끓는다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S004",
+      "path": "demo/dictation/DEMO_S004.mp3",
+      "sha256": "9f59b859f653bba4d970302d8f84b269d7099ca3bf79617f8ff9e1c24a44a0a7",
+      "bytes": 20736,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "높은 나무가 바람에 흔들린다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S005",
+      "path": "demo/dictation/DEMO_S005.mp3",
+      "sha256": "efdc7645a50f2b8615c1dd9218512dd7d7239bb78a05e74431aa1bda3d2a4090",
+      "bytes": 20592,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "귀여운 아기가 엄마를 부른다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S006",
+      "path": "demo/dictation/DEMO_S006.mp3",
+      "sha256": "fa1efe517d2c01f2f33574dc813c85bef03d5bd51402392bab3f1c28b3341189",
+      "bytes": 20736,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "동그란 공이 언덕을 굴러간다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S007",
+      "path": "demo/dictation/DEMO_S007.mp3",
+      "sha256": "8d656eeff8076de4d8c74f45917ec5521a7027e6fb345ffdb70718926ff9bc71",
+      "bytes": 23616,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "친절한 아저씨가 무거운 짐을 옮긴다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S008",
+      "path": "demo/dictation/DEMO_S008.mp3",
+      "sha256": "49e779f8b4c849ce881dbbab10517cf0029edbf59d59d3ffe13e2624e652b26d",
+      "bytes": 25488,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "배고픈 강아지가 밥그릇을 천천히 비운다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S009",
+      "path": "demo/dictation/DEMO_S009.mp3",
+      "sha256": "a80a8b6882eea108598042673bdf177134e2ca96f541bfed8fa221a86e42b307",
+      "bytes": 22752,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "따뜻한 햇살이 넓은 마당을 비춘다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S010",
+      "path": "demo/dictation/DEMO_S010.mp3",
+      "sha256": "b9d34e5cbab609474ed3a874eb68cb925e3ac4f2d702c8db122a7c237f84cae5",
+      "bytes": 24336,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "작은 소녀가 예쁜 꽃을 정원에 심었다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S011",
+      "path": "demo/dictation/DEMO_S011.mp3",
+      "sha256": "07d6184f120370f857f7e204a371c339fa83d84b7e0e661ee5391a487e2f09ec",
+      "bytes": 24912,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "늦은 밤에 시원한 바람이 창문으로 들어온다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S012",
+      "path": "demo/dictation/DEMO_S012.mp3",
+      "sha256": "0d35f8a3d15665c510806dde57416fc475f073ebe42e43d899506525a43a18c9",
+      "bytes": 24336,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "씩씩한 형이 무거운 상자를 번쩍 들었다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S013",
+      "path": "demo/dictation/DEMO_S013.mp3",
+      "sha256": "4ef8418bed193134d3ac415f5317d925e327205c154ad419ff87dee2f54a98f0",
+      "bytes": 28368,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "어린 동생이 따뜻한 방에서 동화책을 조용히 읽는다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S014",
+      "path": "demo/dictation/DEMO_S014.mp3",
+      "sha256": "59aa510c2fb4018dedca7ce3b004795607ad9755f519c72394d95269834f5191",
+      "bytes": 29088,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "부지런한 농부가 이른 아침에 밭에서 감자를 캔다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    },
+    {
+      "id": "DEMO_S015",
+      "path": "demo/dictation/DEMO_S015.mp3",
+      "sha256": "7cd9eb9cb93f50816e1cd63ffc2175b741db13ca3542e89aad1df5dfa4cb1664",
+      "bytes": 26496,
+      "duration_ms": null,
+      "source": "demo_content",
+      "meta": {
+        "text": "커다란 배가 푸른 바다 위를 천천히 지나간다.",
+        "voice": "ko-KR-InJoonNeural"
+      }
+    }
+  ],
+  "collisions": [],
+  "unlisted_duplicates": []
+}

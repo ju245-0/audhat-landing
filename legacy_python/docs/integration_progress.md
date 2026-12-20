@@ -1,0 +1,18 @@
+# 통합 작업 진행 (프롬프트 11장 단계)
+- 1단계 선행 감사: 완료 (docs/integration_audit.md).
+- 2단계 계약·서비스·레지스트리·문구·분량 config: 완료 (core/integration/).
+- 3단계 dictation 어댑터: 완료 (core/integration/adapters/dictation.py, tests/test_integration_dictation_adapter.py 9 passed).
+  - 활동 코드 수정(추가형): pipeline.run_trial(abort_event), DictationSessionWorker.stop(), DictationUserWindow(batch_size, stop_session, 프로그램 stop 시 모달 없음).
+- 4단계 DailyFlow 레지스트리화 + planner + 선호 선택: 완료 (core/integration/planner.py, preference.py, bootstrap.py, ui/daily_flow/*, tests 14+7 passed).
+- 5단계 저장소/ReportRepository: 완료 (core/integration/storage.py, tests 5 passed).
+- 문서 대조: dictation_spec, counselor_ui_spec 완료. 나머지 6개 문서 대기 -> 6단계 전에 필요.
+- 6단계 이후: 대기.
+- 7단계 recall_answer 어댑터: 완료 (core/integration/adapters/recall_answer.py, tests/test_integration_recall_adapter.py 11 passed, 전체 428 passed). 활동 코드 수정은 integrated 스위치뿐.
+- 후속 처리: 홈 화면은 활동 수와 무관하게 활동별 표시(테스트 추가), dictation started_at은 start() 호출 시각, docs/manual_check.md 작성.
+- 6, 8, 9단계: 문서 도착 후 진행(대기).
+- 후속 5: planner 하한선 소수 유지 + 활성 활동 기준 테스트(활동 1~5개), docs/change_log.md 작성.
+- 6단계 상담가 화면: 완료 (dictation 골든 비교 12 passed, 구조 테스트 16 passed, 전체 464 passed). 문서 일부 미수령 상태로 프롬프트 10절 기준 진행([가정]은 conflicts 23~28).
+- 8단계 cheonggi_baekgi 어댑터: 완료 (어댑터 11 + 상담가 5 passed, 전체 525 passed). 활동 코드 수정은 지시키 누르기 본인 코드(items/config/window).
+- 9단계 voice_response 어댑터: 완료 (어댑터 12 + 상담가 5 + 4활동 흐름 1, 전체 543 passed).
+- 10단계 결과 게이트·결과 공개·전체 탭: 완료.
+- 결과 게이트 잠금 범위 변경 + 테스트 모드: 완료 (전체 566 passed).

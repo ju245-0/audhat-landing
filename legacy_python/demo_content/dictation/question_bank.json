@@ -1,0 +1,647 @@
+[
+  {
+    "sentence_id": "DEMO_S001",
+    "text": "작은 새가 노래한다.",
+    "word_count": 3,
+    "difficulty_level": 1,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "작은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "새가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "노래한다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S002",
+    "text": "하얀 고양이가 잔다.",
+    "word_count": 3,
+    "difficulty_level": 1,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "하얀",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "고양이가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "잔다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S003",
+    "text": "뜨거운 물이 끓는다.",
+    "word_count": 3,
+    "difficulty_level": 1,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "뜨거운",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "물이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "끓는다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S004",
+    "text": "높은 나무가 바람에 흔들린다.",
+    "word_count": 4,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "높은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "나무가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "바람에",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "흔들린다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S005",
+    "text": "귀여운 아기가 엄마를 부른다.",
+    "word_count": 4,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "귀여운",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "아기가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "엄마를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "부른다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S006",
+    "text": "동그란 공이 언덕을 굴러간다.",
+    "word_count": 4,
+    "difficulty_level": 2,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "동그란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "공이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "언덕을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "굴러간다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S007",
+    "text": "친절한 아저씨가 무거운 짐을 옮긴다.",
+    "word_count": 5,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "친절한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "아저씨가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "무거운",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "짐을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "옮긴다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S008",
+    "text": "배고픈 강아지가 밥그릇을 천천히 비운다.",
+    "word_count": 5,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "배고픈",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "강아지가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "밥그릇을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "천천히",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "비운다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S009",
+    "text": "따뜻한 햇살이 넓은 마당을 비춘다.",
+    "word_count": 5,
+    "difficulty_level": 3,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "따뜻한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "햇살이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "넓은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "마당을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "비춘다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S010",
+    "text": "작은 소녀가 예쁜 꽃을 정원에 심었다.",
+    "word_count": 6,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "작은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "소녀가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "예쁜",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "꽃을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "정원에",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "심었다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S011",
+    "text": "늦은 밤에 시원한 바람이 창문으로 들어온다.",
+    "word_count": 6,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "늦은",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "밤에",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "시원한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "바람이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "창문으로",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "들어온다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S012",
+    "text": "씩씩한 형이 무거운 상자를 번쩍 들었다.",
+    "word_count": 6,
+    "difficulty_level": 4,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "씩씩한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "형이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "무거운",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "상자를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "번쩍",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "들었다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S013",
+    "text": "어린 동생이 따뜻한 방에서 동화책을 조용히 읽는다.",
+    "word_count": 7,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "어린",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "동생이",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "따뜻한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "방에서",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "동화책을",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "조용히",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "읽는다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S014",
+    "text": "부지런한 농부가 이른 아침에 밭에서 감자를 캔다.",
+    "word_count": 7,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "부지런한",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "농부가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "이른",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "아침에",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "밭에서",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "감자를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "캔다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  },
+  {
+    "sentence_id": "DEMO_S015",
+    "text": "커다란 배가 푸른 바다 위를 천천히 지나간다.",
+    "word_count": 7,
+    "difficulty_level": 5,
+    "words": [
+      {
+        "word_id": "w1",
+        "surface_form": "커다란",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w2",
+        "surface_form": "배가",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w3",
+        "surface_form": "푸른",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w4",
+        "surface_form": "바다",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w5",
+        "surface_form": "위를",
+        "pos_role": "head_noun",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w6",
+        "surface_form": "천천히",
+        "pos_role": "modifier",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      },
+      {
+        "word_id": "w7",
+        "surface_form": "지나간다.",
+        "pos_role": "head_verb",
+        "phonetic_neighbors": [],
+        "semantic_neighbors": []
+      }
+    ]
+  }
+]

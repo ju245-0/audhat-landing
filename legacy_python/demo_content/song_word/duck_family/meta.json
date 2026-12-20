@@ -1,0 +1,11 @@
+{
+  "pack_id": "duck_family",
+  "version": "1",
+  "title": "오리 가족",
+  "audio_file": "오리 가족.mp3",
+  "timing_file": "timing.json",
+  "duration_ms": 45960,
+  "target_word": "오리",
+  "actual_count": 5,
+  "verified": true
+}

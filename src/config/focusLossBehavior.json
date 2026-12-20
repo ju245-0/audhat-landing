@@ -1,0 +1,5 @@
+{
+  "_comment": "Step 5 part 8. What losing the window focus (window blur) or hiding the tab (visibilitychange) does. User decisions: in test, demo AND check mode it never pauses, restarts or aborts anything (so screenshots can be taken); on every screen that is not a running activity problem it does nothing in any mode; only in regular mode, during a running activity problem, the problem is restarted and marked (the old behavior). Values: 'restart' = cut the problem short and run it again after a click (marked as an interruption); 'record' = change nothing, only write a raw event {type:'focusLoss'}; 'ignore' = nothing at all.",
+  "runningActivityProblem": { "regular": "restart", "test": "record", "demo": "record", "check": "record" },
+  "otherScreens": "ignore"
+}

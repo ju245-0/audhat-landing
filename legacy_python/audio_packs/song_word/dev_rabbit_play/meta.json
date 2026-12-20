@@ -1,0 +1,12 @@
+{
+  "pack_id": "dev_rabbit_play",
+  "version": "1",
+  "audio_file": "dev_rabbit_play.mp3",
+  "duration_ms": 41387,
+  "target_word": "토끼",
+  "target_onsets_ms": [8491, 21741, 22964, 26115, 34849],
+  "nontarget_opportunities_ms": [],
+  "nontarget_auto": {"step_ms": 1200},
+  "actual_count": 5,
+  "verified": false
+}

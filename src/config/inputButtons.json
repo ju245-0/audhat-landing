@@ -1,0 +1,15 @@
+{
+  "_comment": "The 「입력 버튼 :」 line of the activity start screen. kind 'keys' = the key ids the activity itself shows (its GUIDE_KEYS, in that order); the start screen draws them with the same key images as the activity (src/ui/keyImages.js). kind 'speech' = the text / speech activities (받아 말하기, 기억하고 답변하기, 소음 속 듣기): 「음성」 normally, 「키보드 자판」 only when src/config/inputMethod.json says the regular method is 'keyboard'. No emoji.",
+  "speechText": "음성",
+  "keyboardText": "키보드 자판",
+  "activities": {
+    "voice_reaction": { "kind": "keys", "keys": ["o", "x"] },
+    "instruction_key": { "kind": "keys", "keys": ["t", "s", "space", "enter"] },
+    "cheongbaek_flags": { "kind": "keys", "keys": ["bu", "bd", "wu", "wd"] },
+    "shape_direction_switch": { "kind": "keys", "keys": ["t", "s", "wu", "wd"] },
+    "song_word": { "kind": "keys", "keys": ["space"] },
+    "dictation": { "kind": "speech" },
+    "recall_answer": { "kind": "keyboard" },
+    "listening_in_noise": { "kind": "keyboard" }
+  }
+}

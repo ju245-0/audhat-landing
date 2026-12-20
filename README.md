@@ -6,7 +6,7 @@
 
 일상형 청각 과제로 ADHD-PI의 청각 주의력 수행을 기록하고, 전문가가 정한 점수 체계로 점수화하여 상담에 활용하는 웹 프로그램
 
-[데모 주소]([https://audhat-demo.audhat-app.workers.dev/]) · [작동 원리](#작동-원리) · [실행 방법](#실행-방법-개발용)
+[데모 주소](https://audhat-demo.audhat-app.workers.dev/) · [작동 원리](#작동-원리) · [실행 방법](#실행-방법-개발용)
 
 데모 id : audhat-client1demo
 데모 pw : kaistaudhatclient1#demo

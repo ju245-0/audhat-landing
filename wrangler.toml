@@ -8,7 +8,7 @@ compatibility_flags = ["nodejs_compat"]  # node:crypto (scrypt for passwords), n
 [assets]
 directory = "./dist"                     # npm run build (the front end)
 binding = "ASSETS"
-run_worker_first = ["/auth", "/auth/*", "/caregivers", "/caregivers/*", "/clients", "/clients/*", "/experts", "/healthz", "/links", "/links/*", "/me", "/my", "/my/*", "/notes", "/notes/*", "/records", "/settings", "/settings/*", "/subjects", "/subjects/*", "/users", "/users/*"]
+run_worker_first = ["/auth", "/auth/*", "/caregivers", "/caregivers/*", "/clients", "/clients/*", "/experts", "/guardian", "/guardian/*", "/healthz", "/links", "/links/*", "/me", "/my", "/my/*", "/notes", "/notes/*", "/records", "/settings", "/settings/*", "/subjects", "/subjects/*", "/users", "/users/*"]
 not_found_handling = "single-page-application"
 
 [[d1_databases]]

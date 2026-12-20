@@ -27,6 +27,7 @@ export function createFakeServer({ users = {}, records = [], settings = null } =
     if (url === '/my/settings') return need() ?? res(200, { settingsUsed: { ownerType: state.settings ? 'DESIGNER' : 'CONFIG', ownerId: state.settings ? 'E-0001' : null, version: state.settings?.settingsVersion ?? null, isActive: true }, document: state.settings });
     if (url === '/my/records') return need() ?? res(200, { subject: { code: me.code }, records: state.records.map((r) => ({ clientRecordId: r.id, uploadedAt: 'x', record: r })) });
     if (url === '/records') { if (!me) return res(401); if (state.uploadStatus === 201) state.records.push(body.record); return res(state.uploadStatus, {}); }
+    if (url === '/guardian/results' && method === 'GET') return need() ?? res(200, state.guardianResults ?? { subject: null, activityIds: [], days: [] });
     if (url === '/subjects' && method === 'GET') return need() ?? res(200, { subjects: state.subjects ?? [] });
     if (url === '/subjects' && method === 'POST') { return res(404, { error: 'not_found' }); } // removed: only an expert issues clients (POST /clients)
     if (url === '/users' && method === 'GET') return need() ?? res(200, { users: Object.values(state.users).map((u) => ({ code: u.code, type: u.type, modes: u.modes ?? MODES_OF[u.type], status: u.status ?? 'active', loginId: u.loginId, issuedByCode: u.issuedByCode ?? null, ...(u.type === 'client' ? { caregiverCode: u.caregiverCode ?? null } : {}), ...(u.type === 'caregiver' ? { clientCode: u.clientCode ?? null } : {}) })) });

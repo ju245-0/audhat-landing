@@ -153,5 +153,6 @@ export const SCHEMA_INDEX = {
   "body": "v21"
  },
  "GET /my/records": {},
- "GET /my/settings": {}
+ "GET /my/settings": {},
+ "GET /guardian/results": {}
 };

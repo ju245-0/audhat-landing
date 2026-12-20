@@ -29,7 +29,7 @@ const EXPECTED = {
   'POST /subjects/:code/plan/versions/:v/activate': ['designer'], 'GET /subjects/:code/plan': ['admin', 'designer'], 'GET /my/plan': ['client'],
   'GET /subjects/:code/consultations': ['admin', 'counselor'], 'POST /subjects/:code/consultations': ['counselor'],
   'POST /subjects/:code/notes': ['counselor'], 'POST /notes/:id/correct': ['counselor'],
-  'POST /records': ['client', 'admin', 'designer'], 'GET /my/records': ['client'], 'GET /my/settings': ['client'],
+  'POST /records': ['client', 'admin', 'designer'], 'GET /my/records': ['client'], 'GET /my/settings': ['client'], 'GET /guardian/results': ['caregiver'],
 };
 
 let w;
@@ -132,7 +132,8 @@ describe('the settings document (weights, connection map) does not leave through
     expect(r.body.document).toBeTruthy();
     expect((await w.S1.c.get('/my/records')).status).toBe(200);
   });
-  it('a caregiver reads nothing yet: no data route lists the caregiver mode', () => {
-    for (const r of routes().filter((x) => !x.public && x.roles.length !== ANY.length)) expect(r.roles.includes('caregiver'), `${r.method} ${r.url}`).toBe(false);
+  it('the caregiver mode is listed on exactly ONE route: GET /guardian/results (computed final results of its linked client); no raw records, no settings, no write (see guardian.test.js)', () => {
+    const listed = routes().filter((x) => !x.public && x.roles.length !== ANY.length && x.roles.includes('caregiver')).map((r) => `${r.method} ${r.url}`);
+    expect(listed).toEqual(['GET /guardian/results']);
   });
 });

@@ -90,7 +90,7 @@ describe('screens', () => {
     expect(q('h2').textContent).toBe('Results'); expect(document.body.textContent).not.toContain('연결된 참가자의 기록을 읽기만');
     q('.participant-open').click();
     await until(() => q('.top-detail'), 'subject');
-    expect(qa('.top-tab').map((b) => b.textContent)).toEqual(['Brief Report', '상세 기록']);
+    expect(qa('.top-tab').map((b) => b.textContent)).toEqual(['요약', '상세', '추이']);
     expect(q('.settings-used')).toBeNull(); expect(q('.settings-select')).toBeNull(); expect(document.body.textContent).not.toMatch(/점수 계산에 쓸 설정|정정 \d+건 반영|내장 기본값으로 계산/);
     q('.top-detail').click(); await sleep(0);
     expect(qa('.cx-day-select option').length).toBeGreaterThan(0);

@@ -141,6 +141,8 @@ export function registerRoutes(app, { svc, auth, limit, cookieOpts, ANY_MODE }) 
   app.post('/records', { onRequest: auth(['client', 'admin', 'designer']), schema: body({ record: { type: 'object' } }) }, async (req, reply) => { const r = await svc.uploadRecord(req.user, req.body); return reply.code(r.status).send(r.body); });
   app.get('/my/records', { onRequest: auth(['client']) }, async (req) => await svc.myRecords(req.user));
   app.get('/my/settings', { onRequest: auth(['client']) }, async (req) => await svc.mySettings(req.user));
+  // 보호자: ONE read route, computed results of the linked client only (no raw records, no settings, no tags, no weights; the service checks the 1:1 link and leaves excluded records out)
+  app.get('/guardian/results', { onRequest: auth(['caregiver']) }, async (req) => await svc.guardianResults(req.user));
 
   const notFound = () => { throw new HttpError(404, 'not_found', '없는 항목이에요'); };
 }

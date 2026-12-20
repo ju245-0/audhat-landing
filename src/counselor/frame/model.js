@@ -91,7 +91,7 @@ export function evaluateGroups(groups, { settings = null, excludedIds = [], sele
 
 // ---------------------------------------------------------------- 3. trend (the 추이 tab)
 export const TREND_TABS = Object.freeze([
-  { id: 'total', label: '세션 총점' }, { id: 'activity', label: '활동별 점수' }, { id: 'element', label: '청각 요소별' },
+  { id: 'element', label: '청각 요소' }, { id: 'activity', label: '활동' }, { id: 'date', label: '날짜' },
 ]);
 /** The session-total tab: the current scoring rules define NO total over activities (legacy = plain mean of activity scores). Kept, but not drawn. */
 export const TOTAL_UNAVAILABLE = '현재 채점 규칙에는 활동 점수를 합친 "세션 총점"이 정해져 있지 않아요. 활동끼리 합산하거나 순위를 매기지 않아요. 규칙이 정해지면 여기에 그려요.';

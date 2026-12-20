@@ -46,7 +46,7 @@ const EXAMPLE_TIP = '예시값(확정 전 시작값)이에요. 고치면 이 표
 const exampleBadge = () => h('span', { class: 'example-badge', title: EXAMPLE_TIP }, '예시');
 
 export function createDesignerScreens({
-  frame, store, recordsStorage, download, readFile, now = () => new Date(), onActiveChanged = () => {}, goHome = () => {},
+  frame, store, recordsStorage, download, readFile, now = () => new Date(), onActiveChanged = () => {}, goHome = () => {}, canLeave = () => true,
   preset = null, defaults = { activitiesPerDay: 3, minutes: () => 5 }, planStore = null, canWritePlans = () => true,
 }) {
   const view = { part: 'common', page: 'weights', stage: 'score', activity: ACTIVITY_IDS[0], tab: 'num' };
@@ -91,7 +91,7 @@ export function createDesignerScreens({
     frame(
       h('div', { class: 'banner banner-designer' }, '설계자 모드'),
       h('div', { class: 'designer-top' },
-        h('button', { type: 'button', class: 'designer-home link', onclick: () => { if (dirty() && !globalThis.confirm?.('저장하지 않은 변경이 있어요. 그래도 나갈까요?')) return; goHome(); } }, '← 나가기'),
+        canLeave() ? h('button', { type: 'button', class: 'designer-home link', onclick: () => { if (dirty() && !globalThis.confirm?.('저장하지 않은 변경이 있어요. 그래도 나갈까요?')) return; goHome(); } }, '← 나가기') : null,
         activeLabel, unsavedMark),
       scopeText ? h('p', { class: 'settings-scope', role: 'status' }, scopeText) : null,
       exampleCount(draft) > 0 ? h('p', { class: 'example-note', role: 'status' }, `예시 가중치로 계산됨 — 이 설정에는 확정 전 예시값 ${exampleCount(draft)}칸이 들어 있어요. 확정된 값이 아니에요.`) : null,

@@ -536,6 +536,8 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
 .cx-list td, .cx-list th { text-align: left; }
 .cx-top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .cx-top .cx-name { margin: 0; }
+.cx-top .cx-day-pick { width: auto; min-width: 16rem; }
+.cx-account-pick { display: flex; align-items: baseline; gap: 6px; }
 .cx-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
 .cx-main { min-width: 0; }
 .cx-memo { position: sticky; top: 64px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
@@ -608,3 +610,11 @@ table.score-errors th, table.score-errors td, table.score-combos th, table.score
 /* Typed-answer countdown (기억하고 답변하기, 소음 속 듣기): empties over the answer window; visual only. */
 .answer-countdown { width: 100%; max-width: 32rem; height: 0.5rem; margin: 0 auto 0.75rem; background: #e5e7eb; border-radius: 0.25rem; overflow: hidden; }
 .answer-countdown-fill { width: 100%; height: 100%; background: #4b5563; }
+
+/* ---- counselor: top bar groups (label + select on one line) and wrapped tab rows (no scrollbar) ---- */
+.cx-top { align-items: center; gap: 8px 14px; }
+.cx-top .cx-account-pick, .cx-top .cx-day-pick { display: inline-flex; align-items: center; gap: 6px; width: auto; min-width: 0; flex: 0 1 auto; }
+.cx-top .cx-account-pick label, .cx-top .cx-day-pick label { white-space: nowrap; }
+.cx-top .cx-account-select, .cx-top .cx-day-select { width: auto; min-width: 0; max-width: 17rem; }
+.frame-root .frame-right-tabs, .frame-root .frame-subtabs, .frame-root .frame-pills { flex-wrap: wrap; overflow: visible; gap: 2px 4px; }
+.frame-root .frame-right-tabs .frame-tab { padding: 0 10px; min-height: 36px; font-size: 0.92rem; }

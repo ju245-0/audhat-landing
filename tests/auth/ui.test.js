@@ -123,10 +123,10 @@ describe('screens by account type and the expert tabs', () => {
     expect(q('.export')).toBeNull(); expect(text()).not.toContain('기록 내보내기');
     expect(q('.tab-results')).not.toBeNull(); // the results tab stays
   });
-  it('a caregiver gets only a notice that the caregiver screen opens soon (no client code, no data)', async () => {
-    const { server } = open(); await login('care.one'); await until(() => q('.caregiver-pending'), 'notice');
-    expect(q('.caregiver-pending').textContent).toMatch(/곧 열려요/); expect(text()).not.toMatch(/C-\d{4}/); expect(q('.expert-tabs')).toBeNull();
-    expect(server.state.calls.filter((c) => c.url !== '/auth/login' && c.url !== '/me')).toEqual([]); // nothing is read
+  it('a caregiver opens the read-only guardian screen: with nothing linked it says so, shows no expert tabs, and asks only for its computed results', async () => {
+    const { server } = open(); await login('care.one'); await until(() => text().includes('연결된 내담자의 결과를 아직 볼 수 없어요'), 'guardian screen');
+    expect(q('.caregiver-pending')).toBeNull(); expect(q('.expert-tabs')).toBeNull();
+    expect(server.state.calls.filter((c) => c.url !== '/auth/login' && c.url !== '/me').map((c) => `${c.method} ${c.url}`)).toEqual(['GET /guardian/results']); // nothing else is read, nothing written
   });
   it('the fixed header carries ← 이전 화면 / 처음으로 / 로그아웃; screens have no back link or logout of their own; the header is absent on the login screen', async () => {
     open(); await until(() => q('.login-form'), 'login');
@@ -140,13 +140,14 @@ describe('screens by account type and the expert tabs', () => {
     open(); await login('kid.one'); await until(() => q('.app-header .logout'), 'logout'); q('.app-header .logout').click();
     await until(() => q('.login-form'), 'login again');
   });
-  it('an expert lands on 상담자 and sees the three tabs 상담자 · 설계자 · 계정 발급 in that order, every request carrying the mode of the tab', async () => {
+  it('an expert lands on 상담 모드 and sees the three tabs 상담 모드 · 설계 모드 · 계정 발급 in that order, every request carrying the mode of the tab', async () => {
     const { server } = open(); await login('exp.one'); await until(() => q('.counselor-empty'), 'counselor tab');
-    expect(qa('.expert-tabs .frame-tab').map((b) => b.textContent)).toEqual(['상담자', '설계자', '계정 발급']);
+    expect(qa('.expert-tabs .frame-tab').map((b) => b.textContent)).toEqual(['상담 모드', '설계 모드', '계정 발급']);
     expect(q('.tab-counselor').getAttribute('aria-selected')).toBe('true'); expect(q('.area-designer')).toBeNull(); // no chooser any more
     expect(server.state.calls.filter((c) => c.url === '/subjects').every((c) => c.mode === 'counselor')).toBe(true);
-    q('.tab-designer').click(); await until(() => q('.go-designer'), 'designer tab');
-    expect(q('.tab-designer').getAttribute('aria-selected')).toBe('true'); expect(q('.go-subjects')).not.toBeNull(); expect(q('.go-accounts')).toBeNull(); expect(q('.go-links')).toBeNull(); expect(q('.go-test')).not.toBeNull();
+    q('.tab-designer').click(); await until(() => q('.designer-parts'), 'designer tab');
+    expect(q('.tab-designer').getAttribute('aria-selected')).toBe('true'); expect(qa('.designer-part').map((b) => b.textContent)).toEqual(['공통 설계', '개별 설계']); expect(q('.designer-home')).toBeNull();
+    for (const c of ['.go-subjects', '.go-test', '.go-demo', '.go-check', '.go-backup', '.go-accounts', '.go-links', '.go-designer']) expect(q(c)).toBeNull();
     expect(server.state.calls.some((c) => c.url === '/settings/versions' && c.mode === 'designer')).toBe(true);
     q('.tab-issuer').click(); await until(() => q('.create-client'), 'issue tab');
     expect(server.state.calls.filter((c) => c.url === '/clients').every((c) => c.mode === 'issuer')).toBe(true);
@@ -160,22 +161,22 @@ describe('screens by account type and the expert tabs', () => {
     await login('exp.one'); await until(() => q('.counselor-empty'), 'counselor again'); expect(q('.tab-counselor').getAttribute('aria-selected')).toBe('true');
   });
   it('admin sees the accounts and shared settings, with no tabs; the expert designer tab shows its own account code', async () => {
-    open(); await login('exp.one'); await until(() => q('.tab-designer'), 'expert'); q('.tab-designer').click(); await until(() => q('.go-subjects'), 'designer tab'); expect(q('.who').textContent).toBe('E-0001');
+    open(); await login('exp.one'); await until(() => q('.tab-designer'), 'expert'); q('.tab-designer').click(); await until(() => q('.designer-parts'), 'designer tab'); expect(q('.who').textContent).toBe('E-0001');
     q('.app-header .logout').click(); await until(() => q('.login-form'), 'login');
     await login('admin.one'); await until(() => q('.go-accounts'), 'admin home'); expect(q('.go-subjects')).toBeNull(); expect(q('.go-links')).not.toBeNull(); expect(q('.expert-tabs')).toBeNull();
   });
   it('the designer screens run on the server store and say which version is in use and who it reaches', async () => {
-    const { server } = open(); await login('exp.one'); await until(() => q('.tab-designer'), 'tabs'); q('.tab-designer').click(); await until(() => q('.go-designer'), 'home'); q('.go-designer').click();
+    const { server } = open(); await login('exp.one'); await until(() => q('.tab-designer'), 'tabs'); q('.tab-designer').click();
     await until(() => q('.banner-designer'), 'designer screen');
     await until(() => q('.settings-scope'), 'scope line'); expect(q('.settings-scope').textContent).toMatch(/사용 중인 버전이 없어요|사용 중인 버전/);
     expect(server.state.calls.some((c) => c.url === '/settings/versions')).toBe(true);
   });
   it('a stale mode in an open tab: after the server refuses a mode the account is read again and the tabs follow what the account holds now', async () => {
-    const { server } = open(); await login('exp.one'); await until(() => q('.tab-designer'), 'tabs'); q('.tab-designer').click(); await until(() => q('.go-designer'), 'designer tab');
+    const { server } = open(); await login('exp.one'); await until(() => q('.tab-designer'), 'tabs'); await until(() => q('.tab-counselor'), 'tabs');
     server.state.users['E-0001'] = { ...server.state.users['E-0001'], modes: ['counselor'] }; server.state.refuseMode = 'designer'; // changed behind the page
-    q('.go-designer').click(); // the next request in the designer mode is refused (403)
+    q('.tab-designer').click(); // the next request in the designer mode is refused (403)
     await until(() => !q('.tab-designer') && q('.counselor-empty'), 'tabs follow the account');
-    expect(qa('.expert-tabs .frame-tab').map((b) => b.textContent)).toEqual(['상담자']);
+    expect(qa('.expert-tabs .frame-tab').map((b) => b.textContent)).toEqual(['상담 모드']);
   });
 });
 
@@ -260,16 +261,9 @@ describe('management screens', () => {
     expect(qa('.once-code .code-value').map((x) => x.textContent)).toContain('ONE-TIME-NEW-CAREGIVER-CODE');
     q('.copy-code').click(); await until(() => q('.copied').textContent, 'copied'); expect(copied).toHaveLength(1);
   });
-  it('expert, 설계자 tab: only a read-only list of own participants and the disclosure switch (no create, no codes, no links)', async () => {
-    const { server } = open();
-    server.state.subjects = [{ code: 'C-0001', status: 'active', resultDisclosure: false, ownerDesignerCode: 'E-0001', settingsSource: { ownerType: 'DESIGNER', version: 1 } }];
-    await login('exp.one'); await until(() => q('.tab-designer'), 'tabs'); q('.tab-designer').click(); await until(() => q('.go-subjects'), 'home'); q('.go-subjects').click();
-    await until(() => q('tr[data-code="C-0001"]'), 'subjects');
-    expect(q('.create-subject')).toBeNull(); expect(q('.create-subject-form')).toBeNull(); expect(q('.reset-code')).toBeNull(); expect(q('.manage-links')).toBeNull(); expect(q('.owner-select')).toBeNull();
-    expect(text()).toContain('「계정 발급」');
-    expect(q('table.subjects').textContent).not.toMatch(/kid\.one|loginId/);
-    q('tr[data-code="C-0001"] .disclosure').click(); await until(() => server.state.subjects[0].resultDisclosure === true, 'disclosure');
-    expect(server.state.calls.some((c) => /reset-code|counselors|\/designer$/.test(c.url) || (c.method === 'POST' && c.url === '/subjects'))).toBe(false);
+  it('expert, 설계 모드: no participant list, no test/demo/check entries; admin keeps its own home', async () => {
+    open(); await login('exp.one'); await until(() => q('.tab-designer'), 'tabs'); q('.tab-designer').click(); await until(() => q('.designer-parts'), 'designer');
+    expect(qa('.designer-part').map((b) => b.textContent)).toEqual(['공통 설계', '개별 설계']); expect(q('.go-subjects')).toBeNull(); expect(q('.go-test')).toBeNull();
   });
 });
 
@@ -384,6 +378,6 @@ describe('participant UI text round: login keyboard, sync notice, account code',
     expect(q('.who').textContent).toBe('A-0001'); expect(q('.sync-slot').hidden).toBe(false);
     q('.logout').click(); await until(() => q('.login-form'), 'login');
     await login('exp.one'); await until(() => text().includes('Results'), 'counselor tab'); expect(q('.who')).toBeNull(); expect(text()).not.toContain('E-0001'); // the counselor list no longer shows the account code
-    q('.tab-designer').click(); await until(() => q('.go-subjects'), 'designer tab'); expect(q('.who').textContent).toBe('E-0001');
+    q('.tab-designer').click(); await until(() => q('.designer-parts'), 'designer tab'); expect(q('.who').textContent).toBe('E-0001');
   });
 });

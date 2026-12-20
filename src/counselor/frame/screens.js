@@ -1,28 +1,30 @@
-// The counselor subject frame, following the old desktop app (docs/legacy_counselor_ui_reference.md):
-//   top tabs (일반 / 테스트 / 시연 기록) -> left lists (참가자, 세션) -> right tabs 세션 기록 | 활동별 결과 | 추이.
+// The counselor subject frame, following the old desktop app (docs/legacy_counselor_ui_reference.md), now laid out as 상세 (세션 기록 | 결과 | 비교) and 추이.
 // Pure drawing: the numbers come from ./model.js (buildReport helpers). Nothing here stores a score; sections the web data cannot support stay in the
-// navigation marked "준비 중" with a one-line reason. Below ~900px the two lists become selects and the sidebar becomes a select (CSS only shows one of each).
+// navigation marked "준비 중" with a one-line reason. The day picker is built here but placed by the caller (the top bar shared by all tabs).
 import { h } from '../../ui/dom.js';
 import { ACTIVITY_NAMES } from '../../designer/dictionary.js';
 import { EXAMPLE_NOTE } from '../../designer/evaluate.js';
 import { barChart, lineChart } from '../../results/charts.js';
 import { participationText } from '../data.js';
 import { dayOptionText } from '../consult/model.js';
-import { ELEMENT_BARS, EMPTY_ELEMENT_NOTICE, STATUS_LABEL, TOTAL_UNAVAILABLE, TREND_TABS, blockStats, elementsEmpty, evaluateGroups, exampleUsed, flagText, groupDaySessions, monthsOf, rawTable, smallNOf, seriesTable, sessionKpis, sessionsOfActivity, tagDistribution, trendSeries, trialTable, weeklyActivityTrend } from './model.js';
+import { ELEMENT_BARS, EMPTY_ELEMENT_NOTICE, STATUS_LABEL, TREND_TABS, blockStats, elementsEmpty, evaluateGroups, exampleUsed, flagText, groupDaySessions, monthsOf, rawTable, smallNOf, seriesTable, sessionKpis, sessionsOfActivity, tagDistribution, trendSeries, trialTable, weeklyActivityTrend } from './model.js';
 import { MARKER_LEGEND, dashOf, lineColor, trendChart } from './trendChart.js';
 import { instructionItems, songItems, timelineChart, voiceItems } from './timelineChart.js';
+import { recordDrawing } from './recordViews.js';
+import { createComparePanel } from './comparePanel.js';
+import { createPivotPanel } from './pivotPanel.js';
+import { countsText, rawDataRows, resultText } from './rawData.js';
 import { NO_DOCUMENT_NOTE, READ_ONLY_NOTE, weightsStatus } from './weightsStatus.js';
 import { PREDICATE_NOTE, SONG_PRESS_KINDS, WORD_STATE_LABEL, instructionTable, songTable, visualFor, voiceTable } from './visuals.js';
 
-export const RIGHT_TABS = Object.freeze([{ id: 'records', label: '세션 기록' }, { id: 'results', label: '활동별 결과' }, { id: 'trend', label: '추이' }]);
-/** The 활동별 결과 sidebar (old order). `ready:false` sections stay in the list with the reason. */
-export const SIDEBAR = Object.freeze([
-  { id: 'overview', label: '세션 개요', ready: true }, { id: 'raw', label: '원자료 보기', ready: true }, { id: 'list', label: '문항 목록', ready: true },
-  { id: 'detail', label: '문항 상세', ready: true }, { id: 'blocks', label: '블록별 수행', ready: true }, { id: 'errors', label: '오류 · 난이도 분석', ready: true },
-  { id: 'deep', label: '세부 분석', ready: true }, { id: 'quality', label: '데이터 품질', ready: true }, { id: 'period', label: '기간별 추이', ready: true },
-  { id: 'traits', label: '수행 특성 요약', ready: false, why: '수행 특성을 말로 풀어 주는 문구 틀이 아직 정해지지 않았어요. 문구는 해석 가드를 통과한 것만 쓸 수 있어요.' },
-  { id: 'memo', label: '상담가 메모', ready: true }, { id: 'draft', label: '채점 결과 (참고용 초안)', ready: true },
-  { id: 'compare', label: '세션 간 비교', ready: false, why: '옛 앱에서도 준비 중이던 항목이에요.' },
+/** 상세 tab: its three sub-tabs. (요약 and 추이 are the other top tabs of the counselor screen; see consult/screens.js.) */
+export const DETAIL_TABS = Object.freeze([{ id: 'records', label: '세션 기록' }, { id: 'results', label: '결과' }, { id: 'compare', label: '비교' }]);
+/** 상세 > 결과: the sub-tabs (the old left menu, same ids and same panels). `ready:false` sections stay in the list with the reason. */
+export const RESULT_TABS = Object.freeze([
+  { id: 'overview', label: '개요', ready: true }, { id: 'raw', label: 'raw data', ready: true }, { id: 'blocks', label: '블록별 수행', ready: true }, { id: 'errors', label: '오류 유형 분포', ready: true },
+  { id: 'traits', label: '수행 특성', ready: false, why: '수행 특성을 말로 풀어 주는 문구 틀이 아직 정해지지 않았어요. 문구는 해석 가드를 통과한 것만 쓸 수 있어요.' },
+  { id: 'list', label: '문항 목록', ready: true }, { id: 'detail', label: '문항 상세', ready: true }, { id: 'deep', label: '세부 분석', ready: true }, { id: 'quality', label: '데이터 품질', ready: true },
+  { id: 'period', label: '기간별 추이', ready: true }, { id: 'memo', label: '상담가 메모', ready: true }, { id: 'draft', label: '채점 결과 (참고용 초안)', ready: true },
 ]);
 const LIMITS = '이 화면의 수치는 이 기록 하나에서 계산한 참고 값이에요. 진단·판단의 근거가 아니고, 문항 수가 적으면 우연의 영향이 커요. 난이도와 환경에 따라 달라질 수 있어요.';
 const DISCLAIMER = '이 화면은 기록된 원자료를 정리해 보여 줘요. 장애를 확정하거나 치료 효과를 입증하지 않아요.';
@@ -57,8 +59,9 @@ export function chartWithTable({ chart, head, rows, caption, cls = '' }) {
 }
 
 /**
- * 상세 기록: the old detail view of one participant (세션 기록 | 활동별 결과 | 추이), now ONE tab of the counselor screen. It has no participant list, no test / demo tabs and no settings picker:
- * the day is chosen in the 「날짜 선택」 box (one option per DAY) and the scores use the settings in force. Returns the root element (the caller mounts it).
+ * The detail view of one participant: 상세 (세션 기록 | 결과 | 비교) and 추이. It has no participant list, no test / demo tabs and no settings picker:
+ * the day is chosen in the 「날짜 선택」 box (one option per DAY; `dayPick`, placed by the caller in the shared top bar) and the scores use the settings in force.
+ * Returns { root, dayPick, show(top) }: show('detail' | 'trend') picks what the root shows and returns the root (the caller mounts it).
  * @param {object} o  { code, bundle: {records, log, settings}, st, ui, hooks: { again, print, exclude, revoke, addNote, settingsLabel } }
  */
 export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
@@ -71,6 +74,8 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
   const smallN = smallNOf(doc);
   const ensure = () => {
     if (!egroups.some((g) => g.id === ui.groupId)) ui.groupId = egroups.at(-1)?.id ?? null; // newest first by default
+    if (ui.top !== 'trend') ui.top = 'detail';
+    if (ui.tab !== 'records' && ui.tab !== 'results' && ui.tab !== 'compare') ui.tab = 'records';
     if (ui.activity !== 'all' && ui.activity !== 'weights' && !(ui.activity in ACTIVITY_NAMES)) ui.activity = 'all';
   };
   const cur = () => egroups.find((g) => g.id === ui.groupId) ?? null;
@@ -90,10 +95,11 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
   }
 
   // ---- right
-  const rightTabs = h('div', { class: 'frame-right-tabs', role: 'tablist', 'aria-label': '보기' });
+  const rightTabs = h('div', { class: 'frame-right-tabs', role: 'tablist', 'aria-label': '상세 보기' });
   const body = h('div', { class: 'frame-body' });
   function drawRightTabs() {
-    rightTabs.replaceChildren(...RIGHT_TABS.map((t) => h('button', { type: 'button', class: `frame-tab right-tab right-${t.id}`, role: 'tab', 'aria-selected': String(ui.tab === t.id), onclick: () => { ui.tab = t.id; drawAll(); } }, t.label)));
+    rightTabs.hidden = ui.top === 'trend';
+    rightTabs.replaceChildren(...DETAIL_TABS.map((t) => h('button', { type: 'button', class: `frame-tab right-tab right-${t.id}`, role: 'tab', 'aria-selected': String(ui.tab === t.id), onclick: () => { ui.tab = t.id; drawAll(); } }, t.label)));
   }
 
   // ---------------------------------------------------------------- 세션 기록
@@ -124,6 +130,7 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
           h('h3', {}, `[${r.data?.flow?.order ?? i + 1}] ${nameOf(r.activityId)} - ${STATUS_LABEL[r.data?.status === 'in_progress' ? 'in_progress' : (r.partial || (r.data?.status && r.data.status !== 'completed') ? 'interrupted' : 'completed')]}${excludedSet.has(r.id) ? ' · 제외됨' : ''}`),
           excludedSet.has(r.id) ? h('p', { class: 'excluded-badge note' }, `제외됨 · ${exInfo.get(r.id)?.counselorCode ?? '-'} · ${(exInfo.get(r.id)?.createdAt ?? '').replace('T', ' ').slice(0, 16)} · ${exInfo.get(r.id)?.reason ?? ''}`) : null,
           excludeControls({ record: r }),
+          recordDrawing(r, { chartWithTable }), // the 5 timeline activities get their own drawing above the trial table (practice items are not drawn)
           rows.length ? table(['번호', '블록', '자극', '응답', '반응시간(ms)', '결과', '값', '태그', '비고'], rows.map((x) => [x.n, x.block, x.stimulus, x.response, x.rt, x.result, x.value, x.tags, x.note]), 'raw-trials') : h('p', { class: 'empty' }, '문항 기록이 없어요.'),
           h('p', { class: 'frame-participation' }, `참여도 평가: ${participationText(part)}`));
       }),
@@ -161,14 +168,11 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
   function exampleNoteFor(g, d) { return g.evals.some((s) => exampleUsed(d, s.record.activityId)) ? h('p', { class: 'note example-note' }, EXAMPLE_NOTE) : null; }
   function scoreText(g, a, d) { const v = g.scores[a]; if (!v || v.status === 'none') return '기록 없음'; if (v.status === 'unset') return '가중치 미설정'; return `${Math.round(v.value)}점${exampleUsed(d, a) ? ' (예시 가중치로 계산됨)' : ''}`; }
 
-  function sidebarNav() {
-    const nav = h('nav', { class: 'frame-sidebar frame-wide', 'aria-label': '결과 항목' }, h('p', { class: 'frame-brand' }, 'AUDHAT · 상담가 모드'), h('ul', { class: 'frame-side-list' }, SIDEBAR.map((s) => h('li', {}, h('button', {
-      type: 'button', class: `frame-side-item side-${s.id}`, 'data-section': s.id, disabled: !s.ready && s.id === 'compare', 'aria-current': String(ui.section === s.id), title: s.ready ? null : s.why,
-      onclick: () => { ui.section = s.id; drawAll(); },
-    }, s.ready ? s.label : `${s.label} (준비 중)`)))));
-    const sel = h('select', { class: 'frame-section-select frame-narrow', 'aria-label': '결과 항목', onchange: (e) => { ui.section = e.target.value; drawAll(); } },
-      SIDEBAR.map((s) => h('option', { value: s.id, selected: ui.section === s.id, disabled: s.id === 'compare' }, s.ready ? s.label : `${s.label} (준비 중)`)));
-    return [nav, sel];
+  function resultTabsRow() {
+    return h('div', { class: 'frame-right-tabs result-tabs', role: 'tablist', 'aria-label': '결과 항목' }, RESULT_TABS.map((t) => h('button', {
+      type: 'button', class: `frame-tab frame-side-item side-${t.id}`, role: 'tab', 'data-section': t.id, 'aria-selected': String(ui.section === t.id), 'aria-current': String(ui.section === t.id), title: t.ready ? null : t.why,
+      onclick: () => { ui.section = t.id; drawAll(); },
+    }, t.ready ? t.label : `${t.label} (준비 중)`)));
   }
 
   function activityPanel(g, activityId) {
@@ -177,7 +181,7 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
     if (ui.which >= list.length) ui.which = 0;
     const s = list[ui.which];
     const picker = list.length > 1 ? h('label', { class: 'frame-which' }, '이 세션의 활동 기록 ', h('select', { class: 'which-select', onchange: (e) => { ui.which = Number(e.target.value); drawAll(); } }, list.map((x, i) => h('option', { value: i, selected: i === ui.which }, `${i + 1}번째 · ${x.record.recordedAt.slice(11, 16)}`)))) : null;
-    const sec = SIDEBAR.find((x) => x.id === ui.section) ?? SIDEBAR[0];
+    const sec = RESULT_TABS.find((x) => x.id === ui.section) ?? RESULT_TABS[0];
     const panel = sec.ready ? sectionPanel(g, s, sec.id) : notReady(sec.label, sec.why);
     return h('div', { class: 'frame-section', 'data-section': sec.id }, h('h3', {}, `${nameOf(activityId)} · ${sec.label}`), picker, panel);
   }
@@ -186,7 +190,7 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
     const k = sessionKpis(s, g, smallN);
     const trials = () => trialTable(s.record);
     if (id === 'overview') return overviewPanel(g, s, k);
-    if (id === 'raw') { const rows = rawTable(s.record); return rows.length ? h('div', {}, h('p', { class: 'note' }, '분석 정보(태그·오류 유형)는 보이지 않는 원자료예요.'), table(['순번', '시각(ms)', '종류', '내용'], rows.map((r) => [r.n, r.at, r.type, r.detail]))) : h('p', { class: 'empty' }, '원자료 기록이 없어요(합성·옛 기록이면 비어 있을 수 있어요).'); }
+    if (id === 'raw') return rawPanel(s.record);
     if (id === 'list') { const rows = trials(); return rows.length ? table(['번호', '블록', '자극', '응답', '반응시간(ms)', '결과', '태그', '비고'], rows.map((x) => [x.n, x.block, x.stimulus, x.response, x.rt, x.result, x.tags, x.note])) : h('p', { class: 'empty' }, '문항 기록이 없어요.'); }
     if (id === 'detail') return detailPanel(s);
     if (id === 'blocks') return blocksPanel(s);
@@ -230,6 +234,20 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
       d.presses.length ? h('div', {}, h('h4', {}, '입력 시점'), table(['키', '첫 소리부터(ms)'], d.presses.map((p) => [p.name, p.atMs ?? '-']))) : null,
       d.sounds.length ? h('div', {}, h('h4', {}, '소리'), table(['소리', '시작(ms)'], d.sounds.map((x) => [x.roleKo, x.atMs ?? '-']))) : null,
       a ? h('div', {}, h('h4', {}, '말한 내용 / 판정'), table(['항목', '내용'], [['입력 방식', a.inputModeKo], ['받아쓴 글', a.text || '-'], a.original ? ['원문', a.original] : null, a.questionText ? ['질문', a.questionText] : null, a.match ? ['판정', `${a.match.status} ${a.match.errorType ?? ''}`.trim()] : null, a.errors?.length ? ['오류', a.errors.map((e) => `${e.type}${e.subType ? `/${e.subType}` : ''}: ${e.original ?? ''} → ${e.said ?? ''}`).join(' · ')] : null].filter(Boolean))) : null);
+  }
+
+  // 결과 > raw data: per-activity compact table (사용자 입력 | 정답 | 정오답 결과 | RT), grouped by block / trial with the tag counts in each group header; the old event list stays below.
+  function rawPanel(record) {
+    const d = rawDataRows(record);
+    const events = rawTable(record);
+    const eventList = events.length ? h('details', { class: 'frame-raw-events' }, h('summary', {}, `원자료 사건 목록 (${events.length}개)`), h('p', { class: 'note' }, '분석 정보(태그·오류 유형)는 보이지 않는 원자료예요.'), table(['순번', '시각(ms)', '종류', '내용'], events.map((r) => [r.n, r.at, r.type, r.detail]))) : null;
+    if (!d.available) return h('div', {}, h('p', { class: 'empty' }, '원자료 기록이 없어요(합성·옛 기록이면 비어 있을 수 있어요).'), eventList);
+    return h('div', { class: 'frame-raw' },
+      h('p', { class: 'frame-raw-head' }, h('strong', {}, `${nameOf(record.activityId)} · 전체 ${d.rows.length}개`), ` — ${countsText(d.rows)}`),
+      d.groups.map((g) => h('section', { class: 'frame-raw-group', 'data-group': g.group },
+        h('h4', {}, `${g.group} · ${g.rows.length}개`), h('p', { class: 'note frame-raw-counts' }, countsText(g.rows)),
+        table(['번호', '사용자 입력', '정답', '정오답 결과', 'RT(ms)'], g.rows.map((r) => [r.trialId, r.input, r.expected, resultText(r.tags), r.rtMs ?? '-'])))),
+      eventList);
   }
 
   function blocksPanel(s) {
@@ -364,12 +382,10 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
   }
 
   function resultsPanel(g) {
-    const oneScreen = ui.activity === 'all' || ui.activity === 'weights';
-    const sidebar = oneScreen ? null : sidebarNav();
     return h('div', { class: 'frame-results' }, resultsHeader(g), pillsRow(g),
       ui.activity === 'all' ? h('div', { class: 'frame-results-main' }, overviewAll(g))
         : ui.activity === 'weights' ? h('div', { class: 'frame-results-main' }, weightsPanel(g))
-        : h('div', { class: 'frame-results-split' }, h('div', { class: 'frame-side-wrap' }, sidebar), h('div', { class: 'frame-results-main' }, g ? activityPanel(g, ui.activity) : h('p', { class: 'empty' }, '세션을 골라 주세요.'))));
+        : h('div', { class: 'frame-results-main' }, resultTabsRow(), g ? activityPanel(g, ui.activity) : h('p', { class: 'empty' }, '세션을 골라 주세요.')));
   }
 
   // ---------------------------------------------------------------- 추이
@@ -386,14 +402,17 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
         ui.period === 'month' && months.length ? [h('button', { type: 'button', class: 'month-prev', disabled: mIdx <= 0, onclick: () => { ui.month = months[mIdx - 1]; drawAll(); } }, '◀ 이전 달'),
           h('select', { class: 'month-select', 'aria-label': '년/월', onchange: (e) => { ui.month = e.target.value; drawAll(); } }, months.map((m) => h('option', { value: m, selected: m === ui.month }, m.replace('-', '년 ') + '월'))),
           h('button', { type: 'button', class: 'month-next', disabled: mIdx >= months.length - 1, onclick: () => { ui.month = months[mIdx + 1]; drawAll(); } }, '다음 달 ▶')] : null),
-      h('div', { class: 'frame-ctrl frame-subtabs', role: 'tablist', 'aria-label': '추이 종류' }, TREND_TABS.map((t) => h('button', { type: 'button', class: `frame-tab sub-tab sub-${t.id}`, role: 'tab', 'aria-selected': String(ui.sub === t.id), onclick: () => { ui.sub = t.id; drawAll(); } }, t.id === 'total' ? `${t.label} (준비 중)` : t.label))));
+      h('div', { class: 'frame-ctrl frame-subtabs', role: 'tablist', 'aria-label': '추이 종류' }, TREND_TABS.map((t) => h('button', { type: 'button', class: `frame-tab sub-tab sub-${t.id}`, role: 'tab', 'aria-selected': String(ui.sub === t.id), onclick: () => { ui.sub = t.id; drawAll(); } }, t.label))));
     const legend = h('ul', { class: 'marker-legend', 'aria-label': '표식 설명' }, MARKER_LEGEND.map((m) => h('li', {}, h('span', { class: 'mk', 'aria-hidden': 'true' }, m.symbol), ` ${m.text}`)));
     const noGroups = egroups.length === 0;
     let content;
     if (noGroups) content = h('p', { class: 'empty' }, '이 참가자에게는 아직 기록이 없어요.');
-    else if (ui.sub === 'total') content = notReady('세션 총점', TOTAL_UNAVAILABLE);
     else if (tr.xs.length === 0) content = h('p', { class: 'empty' }, '이 기간에는 점수가 있는 세션이 없어요.');
-    else content = ui.sub === 'activity' ? lineBlock(tr, tr.activity, '활동별 점수', 'activity', 100, '') : elementBlock(tr);
+    else {
+      const inPeriod = period ? egroups.filter((g) => g.day.startsWith(period)) : egroups;
+      const pivotBlock = createPivotPanel({ egroups: inPeriod, links: doc?.activityElementLinks ?? null, ui, chartWithTable, redraw: () => drawAll() });
+      content = ui.sub === 'activity' ? activityTrend(tr, pivotBlock) : ui.sub === 'date' ? dateTrend(tr, pivotBlock, inPeriod) : elementBlock(tr, pivotBlock);
+    }
     return h('div', { class: 'frame-trend' }, controls, legend, content);
   }
   function lineBlock(tr, series, title, kind, yMax, unit) {
@@ -411,25 +430,41 @@ export function createSubjectDetail({ code, bundle, st, ui, hooks }) {
     draw();
     return h('section', { class: `frame-trend-block trend-${kind}` }, h('h3', {}, title), legend, holder);
   }
-  function elementBlock(tr) {
+  function elementBlock(tr, pivotBlock) {
     const approx = tr.reaction.some((s) => s.name.includes('근사값'));
     const noElements = elementsEmpty(tr.element);
     return h('div', { class: 'frame-element-trend' }, noElements ? h('p', { class: 'frame-notice element-empty', role: 'status' }, EMPTY_ELEMENT_NOTICE) : lineBlock(tr, tr.element, '청각 요소별 점수(정확도형, 높을수록 좋음)', 'element', 100, ''),
       h('p', { class: 'note' }, '정보처리속도(반응시간)는 비율 점수와 섞지 않고 아래 따로 그려요.'),
-      lineBlock(tr, tr.reaction.filter((s) => s.hasRecords), '반응시간(ms) · 활동별 중앙값', 'reaction', Math.max(1000, ...tr.reaction.flatMap((s) => s.points.map((p) => p.value))), ' ms'),
+      pivotBlock({ kind: 'element-rt', title: '요소별 반응시간', defaults: { row: 'day', col: 'element', measure: 'median' } }),
       approx ? h('p', { class: 'note' }, '(근사값) 표시 활동은 반응시간이 소리 길이 등으로 다듬어진 값이에요.') : null);
+  }
+  function activityTrend(tr, pivotBlock) {
+    return h('div', { class: 'frame-activity-trend' }, lineBlock(tr, tr.activity, '활동별 점수', 'activity', 100, ''),
+      lineBlock(tr, tr.reaction.filter((s) => s.hasRecords), '반응시간(ms) · 활동별 중앙값', 'reaction', Math.max(1000, ...tr.reaction.flatMap((s) => s.points.map((p) => p.value))), ' ms'),
+      pivotBlock({ kind: 'activity-rt', title: '활동별 반응시간 비교', defaults: { row: 'activity', col: 'none', measure: 'median' } }));
+  }
+  function dateTrend(tr, pivotBlock, inPeriod) {
+    const acts = tr.activity.map((s) => s.id);
+    const weekly = acts.map((a) => ({ a, w: weeklyActivityTrend(inPeriod, a).weeks }));
+    const nWeeks = Math.max(0, ...weekly.flatMap((x) => x.w.map((q) => q.week)));
+    const xs = Array.from({ length: nWeeks }, (_, i) => ({ label: `${i + 1}주차`, empty: false }));
+    const series = weekly.map((x) => ({ id: x.a, name: nameOf(x.a), hasRecords: x.w.length > 0, unset: false, points: x.w.map((q) => ({ i: q.week - 1, value: q.value, flags: {}, tip: `${q.week}주차 · ${nameOf(x.a)} ${Math.round(q.value)}점 (${q.n}일 평균)` })) }));
+    return h('div', { class: 'frame-date-trend' }, nWeeks ? lineBlock({ xs }, series, '주차별 활동 점수(그 주의 평균)', 'date-score', 100, '') : h('p', { class: 'empty' }, '이 기간에는 점수가 있는 주가 없어요.'),
+      h('p', { class: 'note' }, '같은 설정으로 계산한 기록만 주차로 묶어 평균 냈어요. 활동끼리 합산하지 않아요.'),
+      pivotBlock({ kind: 'date-rt', title: '날짜별 반응시간', defaults: { row: 'week', col: 'activity', measure: 'median' } }));
   }
 
   // ---------------------------------------------------------------- the whole screen
+  const comparePanel = createComparePanel({ egroups, ui, cur, drawAll: () => drawAll(), chartWithTable, lineBlock });
   function drawBody() {
     const g = cur();
-    body.replaceChildren(ui.tab === 'records' ? recordsPanel(g) : ui.tab === 'results' ? resultsPanel(g) : trendPanel());
+    body.replaceChildren(ui.top === 'trend' ? trendPanel() : ui.tab === 'records' ? recordsPanel(g) : ui.tab === 'results' ? resultsPanel(g) : comparePanel());
   }
   function drawAll() { ensure(); drawLeft(); drawRightTabs(); drawBody(); }
 
   // 제외 표시 반영하기 stays (the counselor's own control); everything else of the old top bar (report / CSV / print buttons, settings picker, 정정 line) is gone
   const exclusionToggle = h('label', { class: 'toggle no-print' }, h('input', { type: 'checkbox', class: 'toggle-exclusions', checked: st.applyExclusions, onchange: (e) => { st.applyExclusions = e.target.checked; hooks.again(); } }), ' 제외 표시 반영하기');
-  root.append(exclusionToggle, h('div', { class: 'frame-main cx-detail-main' }, left, h('div', { class: 'frame-right' }, rightTabs, body)));
+  root.append(exclusionToggle, h('div', { class: 'cx-detail-main' }, h('div', { class: 'frame-right' }, rightTabs, body)));
   drawAll();
-  return root;
+  return { root, dayPick: left, show: (top) => { ui.top = top === 'trend' ? 'trend' : 'detail'; drawAll(); return root; } };
 }

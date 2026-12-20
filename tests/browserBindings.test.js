@@ -99,7 +99,7 @@ describe('default dependencies are bound correctly', () => {
 });
 
 describe('the whole app with the PRODUCTION defaults (no injected wait / clock) on strict globals', () => {
-  it('cheongbaek in test mode reaches the practice answers: nothing fails with "Illegal invocation"', async () => {
+  it('cheongbaek in test mode starts the first block after the guide (no practice): nothing fails with "Illegal invocation"', async () => {
     strictTimers();
     let t = 1000;
     vi.stubGlobal('performance', strictPerformance(() => (t += 40)));
@@ -132,7 +132,7 @@ describe('the whole app with the PRODUCTION defaults (no injected wait / clock) 
     await until(() => q('.guide-ok') || q('.error-next'), 'guide');
     expect(q('.error-next'), q('.error-detail')?.textContent).toBeNull();
     q('.guide-ok').click();
-    await until(() => q('.practice-ok') || q('.error-next'), 'practice answers');
+    await until(() => audioContext.started.length > 0 || q('.error-next'), 'first block sound');
     expect(q('.error-next'), q('.error-detail')?.textContent).toBeNull();
     expect(audioContext.started.length).toBeGreaterThan(0); // sounds were scheduled through the strict AudioContext
     app.dispose();

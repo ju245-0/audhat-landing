@@ -16,7 +16,7 @@ import { MEMO_LABELS, createTodayMemo } from './todayMemo.js';
 
 export const TEXT = Object.freeze({
   title: 'Results', search: '이름, 생년월일, 사용자번호로 찾기', open: '열기', noSubjects: '아직 연결된 참가자가 없어요. 설계자나 관리자가 참가자를 연결하면 여기에 나타나요.', noMatch: '찾는 참가자가 없어요.',
-  cols: ['이름', '생년월일', '사용자번호', '지난 상담 일자'], tabs: { brief: 'Brief Report', detail: '상세 기록' },
+  cols: ['이름', '생년월일', '사용자번호', '지난 상담 일자'], tabs: { brief: '요약', detail: '상세', trend: '추이' }, account: '계정 선택',
   lastConsult: '지난 상담 일자', lastMemo: '지난 상담 메모', noLastMemo: '지난 상담 기록이 없습니다.', noDays: '기간에 해당하는 날이 없습니다.',
   elementChange: '지난 상담 대비 요소 점수 변화', counts: '활동별 완료·중단 횟수', answers: '하루 평가·불편감 응답', inner: { activity: '활동별', element: '요소별' }, labels: { activity: '활동 종류', element: '요소 종류' },
 });
@@ -29,7 +29,7 @@ const kindIds = (store) => Object.keys(ACTIVITY_NAMES).filter((a) => store.has(a
 export const containerFrame = (container) => (...nodes) => container.replaceChildren(...nodes.flat().filter(Boolean));
 export const settingsLabel = (u) => (!u || u.ownerType === 'CONFIG' || u.version === null || u.version === undefined ? '내장 기본값' : `${({ DESIGNER: '설계자', SYSTEM: '시스템' })[u.ownerType] ?? u.ownerType} 설정 버전 ${u.version}`);
 
-const newDetailUi = () => ({ tab: 'records', groupId: null, activity: 'all', section: 'overview', which: 0, trial: 0, vt: 0, view: 'active', period: 'all', month: null, sub: 'activity', on: {} });
+const newDetailUi = () => ({ top: 'detail', tab: 'records', groupId: null, activity: 'all', section: 'overview', which: 0, trial: 0, vt: 0, view: 'active', period: 'all', month: null, sub: 'element', on: {}, pivot: {} });
 const newUi = () => ({ tab: 'brief', inner: 'activity', quick: 'since', from: null, to: null, on: {}, detail: newDetailUi(), st: { applyExclusions: true, reasonFor: null, message: '' } });
 
 /**
@@ -90,9 +90,9 @@ export function createCounselorModule({ frame, data, now = () => new Date().toIS
     let loaded;
     try {
       const [records, log, settings, consults, subjects] = await Promise.all([data.records(code, { fresh }), data.log(code), data.settings(code, null), data.consultations(code), data.subjects()]);
-      loaded = { records, log, settings, consults, subject: subjects.find((s) => s.code === code) ?? { code, profile: null } };
+      loaded = { records, log, settings, consults, subject: subjects.find((s) => s.code === code) ?? { code, profile: null }, subjects };
     } catch (e) { failure(e, () => showSubject(code, { fresh }), showList); return; }
-    const { records, log, settings, consults, subject } = loaded;
+    const { records, log, settings, consults, subject, subjects } = loaded;
     const again = () => showSubject(code);
     if (!knowns.has(code)) knowns.set(code, new Map());
     const known = knowns.get(code); // kept up to date when the memo saves (the brief report reads it)
@@ -108,18 +108,18 @@ export function createCounselorModule({ frame, data, now = () => new Date().toIS
     const scores = M.dayScores(egroups); const reaction = M.dayReaction(egroups); const dayInfo = M.dayMap(groups);
 
     const body = h('div', { class: 'cx-body' });
-    const drawBody = () => { tabs.replaceChildren(...tabButtons()); body.replaceChildren(u.tab === 'brief' ? brief() : detail()); };
+    const drawBody = () => { tabs.replaceChildren(...tabButtons()); body.replaceChildren(u.tab === 'brief' ? brief() : view.show(u.tab)); };
     const setTab = async (t) => { await memo.flush(); u.tab = t; drawBody(); };
     const tabButton = (id) => h('button', { type: 'button', class: `frame-tab top-tab top-${id}`, role: 'tab', 'aria-selected': String(u.tab === id), onclick: () => setTab(id) }, TEXT.tabs[id]);
-    const tabButtons = () => [tabButton('brief'), tabButton('detail')];
+    const tabButtons = () => [tabButton('brief'), tabButton('detail'), tabButton('trend')];
     const tabs = h('div', { class: 'frame-top-tabs cx-top-tabs', role: 'tablist', 'aria-label': '보기' });
 
-    // ---------------------------------------------------------- 상세 기록
-    const detail = () => h('div', { class: 'cx-detail' }, createSubjectDetail({
+    // ---------------------------------------------------------- 상세 (세션 기록 | 결과 | 비교) and 추이: one view, its 날짜 선택 sits in the top bar shared by all tabs
+    const view = createSubjectDetail({
       code, bundle: { records, log, settings }, st: u.st, ui: u.detail,
       hooks: { again, print: () => print(), settingsLabel,
         exclude: async (recordId, reason) => { await data.exclude(code, recordId, reason); await again(); }, revoke: async (recordId) => { await data.revoke(code, recordId); await again(); }, addNote: async (text) => { await data.addNote(code, text); await again(); } },
-    }));
+    });
 
     // ---------------------------------------------------------- Brief Report
     function brief() {
@@ -247,8 +247,12 @@ export function createCounselorModule({ frame, data, now = () => new Date().toIS
 
     // ---------------------------------------------------------- the screen
     const backButton = h('button', { type: 'button', class: 'back link', onclick: async () => { await memo.flush(); showList(); } }, '← 참가자 목록');
+    // 계정 선택: one select of the linked participants (the open one included); a new choice opens that participant (the Today Memo is saved first)
+    const accountPick = h('div', { class: 'cx-account-pick' }, h('label', { for: 'cx-account-select' }, TEXT.account),
+      h('select', { id: 'cx-account-select', class: 'cx-account-select', onchange: async (e) => { await memo.flush(); showSubject(e.target.value); } },
+        (subjects.some((x) => x.code === code) ? subjects : [subject, ...subjects]).map((x) => h('option', { value: x.code, selected: x.code === code }, x.profile?.name ? `${x.profile.name} (${x.code})` : x.code))));
     const root = h('div', { class: 'frame-root cx-root', 'data-code': code },
-      h('div', { class: 'cx-top' }, backButton, h('h2', { class: 'cx-name' }, M.nameOfSubject(subject))),
+      h('div', { class: 'cx-top' }, backButton, h('h2', { class: 'cx-name' }, M.nameOfSubject(subject)), accountPick, view.dayPick),
       h('div', { class: 'cx-layout' }, h('div', { class: 'cx-main' }, tabs, body), memo.el));
     drawBody();
     frame(root);

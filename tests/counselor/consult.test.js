@@ -96,7 +96,7 @@ describe('list', () => {
 describe('Brief Report', () => {
   it('opens first with the right sections, participation bar and M/N, last consultation memo, five elements, default period and quick buttons', async () => {
     const m = setup(fakeApi()); await m.showSubject('S-0001');
-    expect(qa('.top-tab').map((b) => b.textContent)).toEqual(['Brief Report', '상세 기록']); expect(q('.top-brief').getAttribute('aria-selected')).toBe('true');
+    expect(qa('.top-tab').map((b) => b.textContent)).toEqual(['요약', '상세', '추이']); expect(q('.top-brief').getAttribute('aria-selected')).toBe('true');
     expect(q('.cx-name').textContent).toBe('가상 참가자 하나');
     expect(q('.f-code').textContent).toBe('S-0001'); expect(q('.f-last').textContent).toBe('2026-11-29'); expect(q('.f-period').textContent).toBe('2026-11-30 ~ 2026-12-02');
     expect(q('.read-story').textContent).toBe('이야기 예시'); expect(q('.read-prescription').textContent).toBe('처방 예시');

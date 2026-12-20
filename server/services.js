@@ -7,6 +7,7 @@ import { parseSettingsJson } from '../src/designer/io.js';
 import { validatePlan } from '../src/designer/individual.js';
 import { resolveSettings } from '../src/designer/resolveSettings.js';
 import { retagRecord } from '../src/designer/retag.js';
+import { buildGuardianResults } from '../src/guardian/results.js';
 import { evaluateWithSettings } from '../src/designer/evaluate.js';
 import { ACCOUNT_TYPES, MODES_OF, MODES, ROLES, PREFIX, CODE_PATTERN, MODE_HEADER, INVITE_MS, RESET_MS, SESSION_MS, LOCK_MS, MAX_FAILURES, REGULAR_MODE, HttpError } from './common.js';
 export { ACCOUNT_TYPES, MODES_OF, MODES, ROLES, PREFIX, CODE_PATTERN, MODE_HEADER, INVITE_MS, RESET_MS, SESSION_MS, LOCK_MS, MAX_FAILURES, REGULAR_MODE, HttpError };
@@ -626,6 +627,17 @@ export function createServices({ db: given, now = () => new Date(), crypto: cr =
     const used = (await all('SELECT uploadedUnderSettings AS u, COUNT(*) AS n FROM records WHERE subjectId = ? GROUP BY uploadedUnderSettings ORDER BY MIN(id)', s.id)).map((r) => ({ ...JSON.parse(r.u), records: r.n }));
     return { subject: { code: s.code }, active: await publicSettingsUsed((await settingsFor(s)).settingsUsed), used, selected: { settingsUsed: await publicSettingsUsed(selected.settingsUsed), document: selected.document } };
   }
+  /** 보호자: computed FINAL results of the one client this caregiver is linked to (src/guardian/results.js). Records the counselor excluded are left out. No tags, weights, links or settings are sent. */
+  async function guardianResults(user) {
+    if (user.mode !== 'caregiver') fail(403, 'forbidden', '권한이 없어요');
+    const id = await clientOfCaregiver(user.id); const s = id === null ? null : await userById(id);
+    if (!s) return { subject: null, activityIds: [], days: [] };
+    const notes = await all("SELECT recordRef, entryType FROM counselor_notes WHERE subjectId = ? AND entryType IN ('exclusion', 'exclusion_revoked') ORDER BY id", s.id);
+    const hidden = new Set(excludedNow(notes.map((n) => ({ entryType: n.entryType, recordRef: n.recordRef }))));
+    const records = (await all('SELECT clientRecordId, raw FROM records WHERE subjectId = ? ORDER BY id', s.id)).filter((r) => !hidden.has(r.clientRecordId)).map((r) => JSON.parse(r.raw));
+    await audit(user.code, 'results.read', s.code, 'caregiver');
+    return { subject: { code: s.code }, ...buildGuardianResults(records, (await settingsFor(s)).document) };
+  }
   /** The subject's own raw records (no scores), for local history / allocation. Not tied to resultDisclosure. */
   async function myRecords(user) {
     if (user.mode !== 'client') fail(403, 'forbidden', '내담자만 볼 수 있어요');
@@ -769,7 +781,7 @@ export function createServices({ db: given, now = () => new Date(), crypto: cr =
   return {
     purgeExpired, audit, userByCode, userById, createExpert, issueClient, issueCaregiver, listOwnClients, disableUser, issueResetCode, activate, resetPassword, login, userForSession, logout,
     listSubjects, readProfile, setProfile, readConsultations, saveConsultation, listPlanVersions, getPlanVersion, createPlanVersion, activatePlanVersion, readActivePlan, myPlan, link, unlink, setDisclosure, setOwnerDesigner, subjectOrThrow, canManageSubject, canReadSubject, createVersion, activateVersion, listVersions, getVersion, settingsFor,
-    uploadRecord, listLinks, publicUsed: publicSettingsUsed, readSubjectRecords, readRawRecords, readSubjectSettings, readLog, myRecords, mySettings, enableUser, addNote, correctNote, listNotes, listUsers, userView, me, createAdmin, SYSTEM_OWNER,
+    uploadRecord, listLinks, publicUsed: publicSettingsUsed, readSubjectRecords, readRawRecords, readSubjectSettings, readLog, guardianResults, myRecords, mySettings, enableUser, addNote, correctNote, listNotes, listUsers, userView, me, createAdmin, SYSTEM_OWNER,
     db,
   };
 }

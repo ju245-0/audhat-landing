@@ -9,6 +9,9 @@ import { rescoreUnits as instructionUnits } from '../../activities/instructionKe
 import { PAD_OF, parseDsl } from '../../activities/instructionKey/items.js';
 import { onsetsOf, pressesOf } from '../../activities/common.js';
 import { classifyTrialErrors } from '../../activities/dictation/classify.js';
+import { rescoreUnits as flagUnits } from '../../activities/cheongbaekFlags/activity.js';
+import { rescoreUnits as shapeUnits } from '../../activities/shapeDirectionSwitch/activity.js';
+import { rescoreStoryUnits } from '../../activities/qa/storyActivity.js';
 import { KEY_NAMES } from '../../ui/keyImages.js';
 import { tagLabel } from '../../report/buildReport.js';
 
@@ -74,14 +77,18 @@ export function voiceMap(record) {
       if (onsets.length !== pr.utterances.length || !onsets.every(Number.isFinite)) continue;
       const t0 = onsets[0];
       const byIdx = new Map(units.filter((u) => u.attrs?.trialId === pr.trialId).map((u) => [u.attrs.utteranceIndex, u]));
+      const w = record.data.settings.windows;
       const utterances = pr.utterances.map((u, i) => {
         const unit = byIdx.get(u.index);
+        const cap = i + 1 < onsets.length && Number.isFinite(w.nextUtteranceMarginMs) ? onsets[i + 1] - onsets[i] - w.nextUtteranceMarginMs : Infinity; // the scorer's own cap: the window ends before the next utterance
         return { index: u.index, speaker: u.speaker ?? null, atMs: round(onsets[i] - t0), durationMs: round(u.durationMs), isTransition: Boolean(u.isTransition), correctAnswer: u.correctAnswer ?? null,
+          hitEndMs: Number.isFinite(w.hitEndMs) ? round(Math.min(w.hitEndMs, cap)) : null, lateEndMs: Number.isFinite(w.lateEndMs) ? round(Math.min(w.lateEndMs, cap)) : null,
           tags: unit?.tags ?? [], answer: unit?.attrs?.answer ?? null, rtMs: round(unit?.measures?.rt_ms), respondedAtMs: Number.isFinite(unit?.measures?.rt_ms) ? round(onsets[i] - t0 + unit.measures.rt_ms) : null };
       });
       const presses = pressesOf(raw, pr.trialId).sort((a, b) => a.timeStamp - b.timeStamp)
         .map((p) => ({ atMs: round(p.timeStamp - t0), key: p.key, answer: p.key === 't' ? 'O' : (p.key === 's' ? 'X' : null) }));
-      trials.push({ trialId: pr.trialId, utterances, presses, lengthMs: Math.max(0, ...utterances.map((u) => u.atMs + (u.durationMs ?? 0)), ...presses.map((p) => p.atMs)) + 500 });
+      const problemLengthMs = Math.max(0, ...utterances.map((u) => u.atMs + (u.durationMs ?? 0)));
+      trials.push({ trialId: pr.trialId, utterances, presses, problemLengthMs, speakerChanges: utterances.filter((u) => u.isTransition).length, lengthMs: Math.max(problemLengthMs, ...presses.map((p) => p.atMs)) + 500 });
     }
     return trials.length ? { available: true, trials } : none;
   });
@@ -133,7 +140,7 @@ export function dictationChips(record) {
         trialId: p.trialId, original: p.sentence.text ?? p.sentence.words.map((w) => w.surface_form).join(' '), said: a.text,
         words: p.sentence.words.map((w) => ({ id: w.word_id, text: w.surface_form, role: w.pos_role ?? null, state: stateOf.get(w.word_id) ?? 'ok' })),
         inserted: errors.filter((e) => e.error_type === 'insertion').map((e) => ({ text: e.response_form, position: e.word_position_ratio })),
-        errors: errors.map((e) => ({ type: e.error_type, subType: e.sub_type ?? null, text: e.surface_form ?? e.response_form ?? '', position: e.word_position_ratio ?? null })),
+        errors: errors.map((e) => ({ type: e.error_type, subType: e.sub_type ?? null, text: e.surface_form ?? e.response_form ?? '', said: e.response_form ?? null, position: e.word_position_ratio ?? null })),
       });
     }
     if (!trials.length) return none;
@@ -141,6 +148,185 @@ export function dictationChips(record) {
     for (const t of trials) for (const e of t.errors) { if (dist[e.position] !== undefined) dist[e.position] += 1; byType[e.type] = (byType[e.type] ?? 0) + 1; }
     return { available: true, trials, positions: Object.entries(dist).map(([key, count]) => ({ key, label: POSITION_LABEL[key], count })), byType, errorCount: trials.reduce((n, t) => n + t.errors.length, 0) };
   });
+}
+
+// ---------------------------------------------------------------- 5. 청기백기 / 모양 방향 바꾸기: one block = several items on one time axis
+// Times are ms from the first sound of the block (the lead-in before it is given as leadInMs). Nothing here is classified again: tags come from the scorer's own
+// rescoreUnits, windows come from what the session saved (intervalMs / windowLensMs / settings.responseWindowMs).
+const indexed = (presented, trialId, role) => presented.filter((p) => p.trialId === trialId && p.role === role).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
+const atOf = (p) => (p ? (p.onsetPerfMs ?? p.scheduledMs) : null);
+const sortedPresses = (raw, trialId, t0) => pressesOf(raw, trialId).sort((a, b) => a.timeStamp - b.timeStamp).map((p) => ({ atMs: round(p.timeStamp - t0), key: p.key, name: keyLabel(p.key) }));
+
+/**
+ * 청기백기, per block: { trialId, practice, leadInMs, intervalMs, items: [{ index, itemId, kind, text, expected, forbidden, atMs (instruction onset), windowEndMs (onset + its window),
+ * windowMs, decisionMs (per part, from the onset; null when not saved), decisionSource, pressed, tags, rtMs }], presses: [{ atMs, key, name, itemIndex }], lengthMs }.
+ * `itemIndex` = the instruction that was current when the key was pressed (null before the first one). The clip length is not saved: the band is the answer window.
+ */
+export function flagsTimeline(record) {
+  return guard(() => {
+    const raw = rawOf(record); const presented = presentedOf(record);
+    const blocks = raw.filter((r) => r.type === 'block' && Array.isArray(r.items) && Array.isArray(r.windowLensMs));
+    if (!blocks.length || !record?.data?.settings || typeof record.data.settings !== 'object') return none;
+    const units = flagUnits(record);
+    const trials = [];
+    for (const b of blocks) {
+      const onsets = indexed(presented, b.trialId, 'instruction').map(atOf);
+      if (onsets.length !== b.items.length || !onsets.every(Number.isFinite)) continue;
+      const t0 = onsets[0];
+      const items = b.items.map((it, i) => {
+        const u = units.find((x) => x.id === `${b.trialId}:i${i}`);
+        return {
+          index: i, itemId: it.itemId ?? null, kind: it.kind ?? null, text: it.text ?? '', expected: it.expected ?? [], forbidden: it.forbidden ?? [],
+          atMs: round(onsets[i] - t0), windowEndMs: round(onsets[i] - t0 + b.windowLensMs[i]), windowMs: round(b.windowLensMs[i]),
+          decisionMs: Array.isArray(it.decisionMs) ? it.decisionMs.map(round) : null, decisionSource: it.decisionSource ?? null,
+          pressed: u?.attrs?.pressed ?? [], tags: u?.tags ?? [], rtMs: round(u?.measures?.rt_ms),
+        };
+      });
+      const presses = sortedPresses(raw, b.trialId, t0).map((p) => ({ ...p, itemIndex: items.reduce((k, it, i) => (it.atMs <= p.atMs ? i : k), null) }));
+      trials.push({ trialId: b.trialId, practice: Boolean(b.practice), leadInMs: b.leadInMs ?? null, intervalMs: b.intervalMs ?? null, items, presses,
+        lengthMs: Math.max(0, ...items.map((i) => i.windowEndMs), ...presses.map((x) => x.atMs)) + 500 });
+    }
+    return trials.length ? { available: true, trials } : none;
+  });
+}
+
+/**
+ * 모양 방향 바꾸기, per block: { trialId, practice, items: [{ index, rule, cueRule, cueType, position, phase, stimulus, correctKey, cueAtMs (null = no cue), stimAtMs,
+ * ruleWordAtMs (stimulus onset + the rule word's onset inside the clip; null when not saved), windowStartMs, windowEndMs, responseFromMs, responseToMs (the answer band:
+ * stimulus onset + settings.responseWindowMs), pressed, tags, rtMs (from the rule word), rtStimMs (from the stimulus onset) }], presses, lengthMs }.
+ */
+export function shapeTimeline(record) {
+  return guard(() => {
+    const raw = rawOf(record); const presented = presentedOf(record); const rw = record?.data?.settings?.responseWindowMs;
+    const blocks = raw.filter((r) => r.type === 'block' && Array.isArray(r.trials) && Array.isArray(r.windowLensMs));
+    if (!blocks.length || !Array.isArray(rw) || !rw.every(Number.isFinite)) return none;
+    const units = shapeUnits(record);
+    const trials = [];
+    for (const b of blocks) {
+      const stim = indexed(presented, b.trialId, 'stimulus').map(atOf);
+      if (stim.length !== b.trials.length || !stim.every(Number.isFinite)) continue;
+      const cue = b.trials.map((_, i) => atOf(indexed(presented, b.trialId, 'cue').find((p) => p.index === i)));
+      const first = b.trials.map((_, i) => (Number.isFinite(cue[i]) ? cue[i] : stim[i]));
+      const t0 = Math.min(...first);
+      const items = b.trials.map((t, i) => {
+        const u = units.find((x) => x.id === `${b.trialId}:t${t.index}`);
+        const word = t.rule === 'shape' ? t.wordOnsets?.shapeMs : t.wordOnsets?.directionMs;
+        return {
+          index: t.index, rule: t.rule, cueRule: t.cueRule ?? null, cueType: t.cueType ?? null, position: t.position ?? null, phase: t.phase ?? null, stimulus: t.stimulusWord ?? '', correctKey: t.correct ?? null,
+          cueAtMs: Number.isFinite(cue[i]) ? round(cue[i] - t0) : null, stimAtMs: round(stim[i] - t0), ruleWordAtMs: Number.isFinite(word) ? round(stim[i] - t0 + word) : null,
+          windowStartMs: round(first[i] - t0), windowEndMs: round((i + 1 < first.length ? first[i + 1] : first[i] + b.windowLensMs[i]) - t0),
+          responseFromMs: round(stim[i] - t0 + rw[0]), responseToMs: round(stim[i] - t0 + rw[1]),
+          pressed: u?.attrs?.pressed ?? null, tags: u?.tags ?? [], rtMs: round(u?.measures?.rt_ms), rtStimMs: round(u?.measures?.rt_stim_ms),
+        };
+      });
+      const presses = sortedPresses(raw, b.trialId, t0);
+      trials.push({ trialId: b.trialId, practice: Boolean(b.practice), items, presses, lengthMs: Math.max(0, ...items.map((i) => i.windowEndMs), ...presses.map((x) => x.atMs)) + 500 });
+    }
+    return trials.length ? { available: true, trials } : none;
+  });
+}
+
+// ---------------------------------------------------------------- 6. 기억하고 답변하기 / 소음 속 듣기: one story + its questions
+export const STORY_NOTE = '이야기 소리는 한 덩어리로만 보여 줘요. 이야기 안의 문장별 시각은 기록에 없어요.';
+/**
+ * Per story: { storyId, text, note, story: { atMs (the story clip onset), clipId, durationMs: null (the clip length is not saved: the renderer can look it up by clipId), beepAtMs },
+ * noise (소음 속 듣기 only): { seed, snrDbTarget, snrDbMeasured, talkers, leadInMs, tailMs, targetRmsDbfs, babble }, questions: [{ trialId, index, questionId, questionText, questionType,
+ * nextAtMs, beepAtMs, atMs (question clip onset), endMs (question end = answer window start), answerWindow: { openMs, endMs, lengthMs (settings.answerWindowS) },
+ * answer: { inputMode, text, scoredText, submitBy, submitMs, autoSubmitted, firstKeyMs, keyMs: [...every typed input], endedMs },
+ * expected: [{ unitId, canonical, accepted, tags }], status, tags, rtMs }], lengthMs }. Times are ms from the story's first sound (its beep).
+ */
+export function storyTimeline(activityId, record) {
+  return guard(() => {
+    const raw = rawOf(record); const presented = presentedOf(record); const settings = record?.data?.settings;
+    const problems = raw.filter((r) => r.type === 'problem' && r.snapshot?.question && r.snapshot?.story);
+    if (!problems.length || !Number.isFinite(settings?.answerWindowS)) return none;
+    const units = rescoreStoryUnits(activityId, record);
+    const answers = new Map(raw.filter((r) => r.type === 'answer').map((r) => [r.trialId, r]));
+    const noises = new Map(raw.filter((r) => r.type === 'noise').map((r) => [r.trialId, r]));
+    const first = (trialId, role) => presented.find((p) => p.trialId === trialId && p.role === role);
+    const baseOf = (trialId) => /^(.*)q\d+$/.exec(trialId)?.[1] ?? null;
+    const byBase = new Map();
+    for (const q of problems) { const base = baseOf(q.trialId); if (base) byBase.set(base, [...(byBase.get(base) ?? []), q]); }
+    const trials = [];
+    for (const [base, qs] of byBase) {
+      const sTrial = `${base}:story`; const beep = first(sTrial, 'story_beep'); const clip = first(sTrial, 'story');
+      const firstQ = first(qs[0].trialId, 'question_beep');
+      const t0 = [atOf(beep), atOf(clip), atOf(firstQ)].find(Number.isFinite);
+      if (!Number.isFinite(t0)) continue;
+      const rel = (v) => (Number.isFinite(v) ? round(v - t0) : null);
+      const nz = noises.get(sTrial);
+      const questions = qs.sort((a, b) => a.trialId.localeCompare(b.trialId)).map((q, k) => {
+        const a = answers.get(q.trialId); const mine = units.filter((u) => u.attrs?.trialId === q.trialId);
+        const qq = first(q.trialId, 'question'); const open = Number.isFinite(a?.openedMs) ? a.openedMs : a?.stimulusEndMs;
+        const t = a?.timing ?? null;
+        return {
+          trialId: q.trialId, index: k, questionId: q.questionId, questionText: q.snapshot.question.question_text ?? '', questionType: q.snapshot.question.question_type ?? null,
+          nextAtMs: rel(atOf(first(q.trialId, 'next_question'))), beepAtMs: rel(atOf(first(q.trialId, 'question_beep'))), atMs: rel(atOf(qq)), endMs: rel(a?.stimulusEndMs),
+          answerWindow: { openMs: rel(open), endMs: Number.isFinite(open) ? rel(open + settings.answerWindowS * 1000) : null, lengthMs: round(settings.answerWindowS * 1000) },
+          answer: a ? {
+            inputMode: a.inputMode ?? null, text: a.text ?? '', scoredText: a.scoredText ?? null, submitBy: a.submitBy ?? null, submitMs: rel(a.submitMs), autoSubmitted: Boolean(a.autoSubmitted),
+            firstKeyMs: rel(t?.firstKeydownMs), keyMs: Array.isArray(t?.inputEvents) ? t.inputEvents.map((e) => rel(e.timeStamp)) : [], endedMs: rel(t?.endedMs),
+          } : null,
+          expected: q.snapshot.question.units.map((u) => ({ unitId: u.unit_id, canonical: u.canonical, accepted: u.accepted ?? [], tags: mine.find((x) => x.attrs?.unitId === u.unit_id)?.tags ?? [] })),
+          status: mine[0]?.attrs?.status ?? null, tags: [...new Set(mine.flatMap((u) => u.tags))], rtMs: round(mine.map((u) => u.measures?.rt_ms).find(Number.isFinite)),
+        };
+      });
+      const story = { atMs: rel(atOf(clip)), clipId: clip?.clipId ?? null, durationMs: null, beepAtMs: rel(atOf(beep)) };
+      trials.push({
+        storyId: qs[0].snapshot.story.story_id, text: qs[0].snapshot.story.text ?? '', note: STORY_NOTE, story,
+        ...(activityId === 'listening_in_noise' && nz ? { noise: { seed: nz.noiseSeed ?? null, snrDbTarget: nz.snr_db_target ?? null, snrDbMeasured: round2(nz.snr_db_measured), talkers: nz.talkers ?? null, leadInMs: nz.lead_in_ms ?? null, tailMs: nz.tail_ms ?? null, targetRmsDbfs: nz.target_rms_dbfs ?? null, babble: nz.noise ?? null } } : {}),
+        questions, lengthMs: Math.max(0, story.atMs ?? 0, ...questions.flatMap((q) => [q.endMs, q.answerWindow.endMs, q.answer?.submitMs]).filter(Number.isFinite)) + 500,
+      });
+    }
+    return trials.length ? { available: true, trials } : none;
+  });
+}
+const round2 = (v) => (Number.isFinite(v) ? Math.round(v * 100) / 100 : null);
+
+/** The new timeline models by activity id ({ kind, available, trials } or null). The older visualFor (below) is unchanged: these have no drawing yet. */
+export function timelineModelFor(activityId, record) {
+  if (activityId === 'cheongbaek_flags') return { kind: 'flags', ...flagsTimeline(record) };
+  if (activityId === 'shape_direction_switch') return { kind: 'shape', ...shapeTimeline(record) };
+  if (activityId === 'recall_answer' || activityId === 'listening_in_noise') return { kind: 'story', ...storyTimeline(activityId, record) };
+  return null;
+}
+
+// ---------------------------------------------------------------- 세션 기록 drawings: result classes, summaries and the tables behind the charts
+/** The result class of one item from its tags (null = no tag at all): 'none' = no key pressed, 'late', 'right', else 'wrong'. */
+export function outcomeOf(tags) {
+  const t = tags ?? [];
+  if (!t.length) return null;
+  if (t.includes('OMI')) return 'none';
+  if (t.includes('LAT')) return 'late';
+  if (t.some((g) => g === 'COR' || g === 'CRJ' || g === 'HIT')) return 'right';
+  return 'wrong';
+}
+/** 노래 속 단어 찾기 summary: M (targets pressed in time, HIT) of N (all target words) and how many were late. */
+export function songSummary(trials) {
+  const targets = trials.flatMap((t) => t.targets);
+  return { hit: targets.filter((x) => (x.tags ?? []).includes('HIT')).length, late: targets.filter((x) => (x.tags ?? []).includes('LAT') && !(x.tags ?? []).includes('HIT')).length, total: targets.length };
+}
+export function songRowsTable(trials) {
+  return { head: ['노래(제시어)', '구분', '시각', '내용'], rows: trials.flatMap((t) => songTable(t).rows.map((r) => [`${t.trialId} (${t.targetWord})`, ...r])) };
+}
+const shortSecs = (ms) => (Number.isFinite(ms) ? `${(ms / 1000).toFixed(2)}초` : '-');
+const rtText = (v) => (Number.isFinite(v) ? v : '-');
+export function flagsTable(t) {
+  return { head: ['번호', '지시', '기대 키', '금지 키', '누른 키', '결과', '반응시간(ms)'], rows: t.items.map((it, i) => [i + 1, it.text || '-',
+    it.expected.length ? it.expected.map(keyLabel).join(' → ') : '누르지 않기', it.forbidden.length ? it.forbidden.map(keyLabel).join(', ') : '-',
+    t.presses.filter((p) => p.itemIndex === i).map((p) => `${p.name} (${shortSecs(p.atMs)})`).join(', ') || '-', tagsText(it.tags), rtText(it.rtMs)]) };
+}
+const RULE_KO = Object.freeze({ shape: '모양', direction: '방향' });
+export function shapeTable(t) {
+  return { head: ['번호', '규칙', '단서', '자극', '정답 키', '누른 키', '결과', '반응시간(ms)'], rows: t.items.map((it, i) => [i + 1, RULE_KO[it.rule] ?? '-',
+    it.cueAtMs === null ? '없음' : `${RULE_KO[it.cueRule] ?? ''} 단서 (${shortSecs(it.cueAtMs)})`, it.stimulus || '-', it.correctKey ? keyLabel(it.correctKey) : '-',
+    t.presses.filter((p) => p.atMs >= it.windowStartMs && p.atMs < it.windowEndMs).map((p) => `${p.name} (${shortSecs(p.atMs)})`).join(', ') || '-', tagsText(it.tags), rtText(it.rtMs)]) };
+}
+/** 지시키 누르기, one row per instruction sentence: the sentence put into words from its DSL (the spoken text itself is not saved), expected vs pressed keys, the result of each instruction. */
+export function instructionRows(trials) {
+  const words = (ins) => `${ins.keyName} ${ins.negated ? '누르지 않기' : `${ins.count}번`}`;
+  return { head: ['번호', '지시(말로 풀어 씀)', '기대', '누른 키', '결과'], rows: trials.filter((t) => !t.practice).map((t, i) => [i + 1, t.instructions.map(words).join(', '), t.instructions.map((ins) => (ins.negated ? '(누르지 않음)' : Array(ins.count).fill(ins.keyName).join(' '))).join(' → '),
+    t.presses.filter((p) => p.inTrial).map((p) => p.name).join(', ') || '-', t.instructions.map((x) => tagsText(x.tags)).join(' / ')]) };
 }
 
 /** The right model for an activity id (null when the activity has no special view). */
